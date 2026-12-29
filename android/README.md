@@ -1,4 +1,4 @@
-# AoSorter 桌面 · Android 0.2.7
+# AoSorter 桌面 · Android 0.2.8
 
 AoSorter 是一款独立的 Android 启动器，最低支持 Android 8.0。它使用手机上各应用的图标，在本机整理布局。安装后可以从应用列表打开试用，原厂桌面仍保留原来的排列。厂商系统对默认桌面、壁纸和通知面板的支持各有差异。
 
@@ -12,6 +12,14 @@ AoSorter 是一款独立的 Android 启动器，最低支持 Android 8.0。它�
 
 布局备份只包含图标位置和整理规则。移出桌面的图标可从回收区移回，卸载应用则需要 Android 系统确认，布局备份无法恢复应用或数据。清除启动器数据或卸载启动器会删除它在本机保存的布局和备份。
 
+## 更新官网版
+
+官网 0.2.7 首次升级需要从[官网下载 APK](https://sorter.aoke.work/#download) 直接覆盖安装。请先保存编辑，保留旧版和应用数据。部分 Android 10 设备覆盖后可能暂时无法联网，如遇此情况可重启手机一次再检查。
+
+从 0.2.8 起，官网版默认每天在使用桌面时检查一次。发现新版本后，可点桌面顶部的提示查看更新内容。长按桌面，点「整理」→ 右上角「•••」→「软件更新」，可以手动检查或关闭自动检查。关闭后仍可手动检查。
+
+点「下载更新」后，应用会核验安装包。如果系统提示需要授权，请先确认安装来源，授权后返回，点「安装更新」并在系统安装器中确认。不会静默安装。不同签名的开发版不能直接覆盖官网版。
+
 ## 从源码构建
 
 从仓库根目录进入 `android/`。构建需要 Python 3.10 或更高版本、JDK 17 和 Android SDK。设置 `JAVA_HOME` 指向 JDK 根目录，`ANDROID_HOME` 指向 SDK 根目录。通过 SDK Manager 安装 Android SDK Platform 35 和 Build-Tools 35.0.0。
@@ -21,7 +29,7 @@ cd android
 python build.py
 ```
 
-脚本只使用 Python 标准库和 JDK、SDK 自带工具。它编译资源和 Java 源码，生成 DEX，打包仓库 [LICENSE](../LICENSE)，对齐并验证调试签名。输出位于 `build/AoSorter-Home-0.2.7-debug.apk`，不会自动安装或改动手机。
+脚本只使用 Python 标准库和 JDK、SDK 自带工具。它编译资源和 Java 源码，生成 DEX，打包仓库 [LICENSE](../LICENSE)，对齐并验证调试签名。输出位于 `build/AoSorter-Home-0.2.8-debug.apk`，不会自动安装或改动手机。
 
 源码版使用中性网格图标。首次构建会生成此工作副本专用的 `build/debug.keystore`，采用 Android 通用调试口令，仅供开发。不同密钥签名的同包名应用无法相互覆盖安装。需要保留已有布局时，请使用独立模拟器测试。请勿提交密钥、安装包、设备清单或真实布局。
 
@@ -40,5 +48,7 @@ python build.py test
 
 - [Home](src/Home.java) 管理桌面生命周期和应用列表。[Workspace](src/Workspace.java) 处理翻页、拖放和文件夹。[Planner](src/Planner.java) 连接整理设置、预览和保存。
 - [Arrangement](src/Arrangement.java)、[Board](src/Board.java) 和 [Layout](src/Layout.java) 负责排版和规则。[AppClassifier](src/AppClassifier.java) 使用 [离线词库](assets/) 与 Android 的本地元数据。详见 [分类回归说明](tests/分类回归.md)。
-- [清单](AndroidManifest.xml) 声明网络状态、展开系统面板和请求卸载三项权限。网络状态用于显示连接类型，启动器没有申请联网权限或通知读取权限。常用优先参考从本桌面打开应用的次数。
+- [清单](AndroidManifest.xml) 声明网络状态、展开系统面板及请求卸载等权限。网络状态用于显示连接类型。常用优先参考从本桌面打开应用的次数。没有读取通知的权限。
+- 官网版另有联网和请求安装应用权限，仅用于用户可控的软件更新。默认的源码构建会移除这两项权限，保持离线。检查更新不上传应用列表、使用记录、设备标识或桌面布局。
+- [UpdateFeed](src/UpdateFeed.java) 用已安装应用的签名证书验证更新清单。[UpdateClient](src/UpdateClient.java) 仅从指定的 HTTPS 地址下载，拒绝重定向，并核对包名、版本名、版本号、大小、SHA-256 和签名证书。[UpdateProvider](src/UpdateProvider.java) 只向系统安装器临时授予已验证 APK 的读取权限。
 - 本目录遵循仓库的 [AoSorter Source-Available License 1.0](../LICENSE)，第三方工具与测试依赖遵循各自许可。

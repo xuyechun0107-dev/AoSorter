@@ -69,6 +69,7 @@ final class Workspace extends FrameLayout {
     void previewLimit(int limit){previewLimit=limit;}
     void original(boolean value){original=value;}
     boolean editing(){return editing;}
+    boolean idleDesktop(){return !editing&&folder==null&&!tracking&&!swiping&&!dragging;}
     Board pendingBoard(){return board.copy();}
     void restyle(){
         dockGlass=new Glass(h,Glass.DOCK);
@@ -680,6 +681,7 @@ final class Workspace extends FrameLayout {
     @Override public boolean dispatchTouchEvent(MotionEvent e){
         int what=e.getActionMasked();
         if(what==MotionEvent.ACTION_DOWN){
+            h.hideUpdateHint();
             if(tracking)cancelTouch();
             x=x0=e.getX();y=y0=e.getY();
             if(grid==null||inside(header,x,y)||inside(indicator,x,y))return super.dispatchTouchEvent(e);

@@ -68,8 +68,14 @@ def build(tmp):
     framework = platform()
     if os.name == "nt" and framework.drive == ROOT.drive:
         framework = os.path.relpath(framework, ROOT)
+    # A source build has its own signing identity. Keep it entirely offline.
+    for permission in manifest.findall("uses-permission"):
+        if permission.get(ANDROID + "name") in {"android.permission.INTERNET", "android.permission.REQUEST_INSTALL_PACKAGES"}:
+            manifest.remove(permission)
+    ET.register_namespace("android", ANDROID[1:-1])
+    ET.ElementTree(manifest).write(tmp / "AndroidManifest.xml", encoding="utf-8")
     run(aapt, "compile", "--dir", "res", "-o", tmp / "res.zip")
-    run(aapt, "link", "-o", base, "-I", framework, "--manifest", "AndroidManifest.xml",
+    run(aapt, "link", "-o", base, "-I", framework, "--manifest", tmp / "AndroidManifest.xml",
         "-A", "assets", tmp / "res.zip")
     compile_java(tmp / "classes", [platform()], (ROOT / "src").glob("*.java"))
     run(jdk("jar"), "cf", tmp / "code.jar", "-C", tmp / "classes", ".")
@@ -103,9 +109,10 @@ def test(tmp):
     classes = tmp / "ui"
     compile_java(classes, [platform(), deps / "*"],
                  [*(ROOT / "src").glob("*.java"), *(ROOT / "tests" / "ui").glob("*.java")])
-    run(jdk("java"), "-Dfile.encoding=UTF-8", "-Duser.language=en", "-Drobolectric.offline=true",
+    # Robolectric's ParcelFileDescriptor shadow needs access to FileDescriptor on JDK 17.
+    run(jdk("java"), "--add-opens=java.base/java.io=ALL-UNNAMED", "-Dfile.encoding=UTF-8", "-Duser.language=en", "-Drobolectric.offline=true",
         f"-Drobolectric.dependency.dir={TESTS}", "-cp", os.pathsep.join(map(str, [classes, deps / "*", platform()])),
-        "org.junit.runner.JUnitCore", "com.aosorter.home.TouchTest")
+        "org.junit.runner.JUnitCore", "com.aosorter.home.TouchTest", "com.aosorter.home.UpdateTest")
 
 
 if __name__ == "__main__":

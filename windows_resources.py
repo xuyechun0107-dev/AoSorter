@@ -1,6 +1,6 @@
-"""Stage the shared application icon and Win32 File/Details metadata."""
+"""Generate a neutral grid icon and Win32 File/Details metadata."""
 from pathlib import Path
-from shutil import copyfile
+from PIL import Image, ImageDraw
 
 
 def windows_version(version):
@@ -30,6 +30,12 @@ if __name__ == '__main__':
     root = Path(__file__).resolve().parent
     build = root/'build'
     build.mkdir(exist_ok=True)
-    copyfile(root/'设计素材'/'AoSorter.ico', build/'AoSorter.ico')
+    icon = Image.new('RGBA', (256, 256))
+    draw = ImageDraw.Draw(icon)
+    for x in (24, 144):
+        for y in (24, 144):
+            draw.rounded_rectangle((x, y, x + 87, y + 87), radius=16,
+                                   fill='#64748b', outline='#cbd5e1', width=4)
+    icon.save(build/'AoSorter.ico', sizes=[(n, n) for n in (16, 24, 32, 48, 64, 128, 256)])
     current = (root/'src'/'VERSION').read_text(encoding='ascii').strip()
     (build/'AoSorter.version').write_text(windows_version(current), encoding='utf8')

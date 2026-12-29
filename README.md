@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="设计素材/AoSorter.svg" width="88" alt="AoSorter">
+  <img src="https://sorter.aoke.work/logo.svg" width="88" alt="AoSorter">
   <h1>AoSorter</h1>
   <p>在电脑上整理 iPhone 和 iPad 主屏幕。先看效果，再决定是否写入设备。</p>
   <p><a href="https://sorter.aoke.work/"><strong>官网与下载</strong></a> · <a href="https://sorter.aoke.work/#windows">Windows 安装说明</a> · <a href="#从源码运行">从源码运行</a> · <a href="#english">English</a></p>
@@ -63,7 +63,7 @@ python3.12 -m venv .venv
 .venv/bin/python src/main.py
 ```
 
-本次公开的源码快照在 Windows 上验证。macOS 提供源码运行方式，未包含官方签名和公证流程。Windows x64 在干净的工作副本中运行 `build-win.cmd` 可生成本地安装包，输出位于 `dist/`。自行构建的版本不具备官方发布签名。
+本次公开的源码快照在 Windows 上验证。macOS 提供源码运行方式，未包含官方签名和公证流程。Windows x64 在干净的工作副本中运行 `build-win.cmd` 可生成本地安装包，输出位于 `dist/`。自行构建的版本不具备官方发布签名。源码版使用中性网格图标，本文引用的官网标志和演示仅用于展示，不随源码分发。
 
 ## 开发与隐私
 

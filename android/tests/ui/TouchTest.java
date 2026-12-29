@@ -493,6 +493,14 @@ public class TouchTest {
         pressAndRelease("demo1");go("整理");go("桌面设置");inPanel("使用说明");
         assertNotNull(find(panel(),"AoSorter 桌面 1.2.3-test"));
     }
+    @Test public void sourceBuildUpdateSheetRemainsOfflineAndKeepsTheEditor(){
+        String before=h.layout.snapshot();
+        pressAndRelease("demo1");go("整理");go("桌面设置");inPanel("软件更新");
+        assertNotNull(find(panel(),"这是独立签名的源码构建，不连接官网更新服务。请使用原签名构建新版本。"));
+        assertNull(find(panel(),"下载更新"));assertNull(find(panel(),"自动检查更新"));
+        inPanel("完成");get("预览布局");
+        assertEquals(before,h.layout.snapshot());
+    }
     @Test public void organizerToolbarStaysVisibleAndAppearanceDoesNotInterruptSelection(){
         String before=h.layout.snapshot();
         pressAndRelease("demo1");go("整理");checkOrganizerHeader();

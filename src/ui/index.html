@@ -1,0 +1,128 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>AoSorter</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>/*STYLE*/</style></head>
+<body><header><div class="brand"><svg xmlns="http://www.w3.org/2000/svg" class="brandIcon" width="36" height="36" aria-hidden="true" viewBox="0 0 220 220"><defs><linearGradient id="aoSorterBlue" x2=".5" y2="1"><stop stop-color="#438aff"/><stop offset="1" stop-color="#153be3"/></linearGradient></defs><rect width="220" height="220" rx="50" fill="url(#aoSorterBlue)"/><path d="M34 161L95 51Q108 29 123 51L185 161H150L109 88L68 161Z" fill="white"/><path fill="#95ffee" d="M109 123l23 38H86Z"/><path fill="#ffdf6c" d="M165 27Q169 54 194 57Q169 62 165 87Q160 62 136 57Q160 53 165 27"/></svg>AoSorter <small id="ver"></small></div>
+<div class="editActions serviceActions">
+<button id="checkRelease" title="检查更新" aria-label="检查更新" aria-expanded="false" aria-controls="releaseBox"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 17V7m-4 4 4-4 4 4"/></svg></button>
+<button id="feedbackBtn" title="意见反馈" aria-label="意见反馈"><svg viewBox="0 0 24 24"><path d="M6 4h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-7l-6 4v-4a3 3 0 0 1-2-3V7a3 3 0 0 1 3-3Z"/><path d="M8 9h8m-8 4h5"/></svg></button>
+</div><span id="status">正在载入</span><div class="grow"></div><div class="editActions">
+<button id="undo" aria-label="撤销" title="撤销桌面编辑 ⌘Z / Ctrl+Z"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 10l6 6M3 10h11a7 7 0 0 1 7 7v2"/></svg></button>
+<button id="redo" aria-label="恢复" title="恢复桌面编辑 ⇧⌘Z / Ctrl+Y"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4 6 6-6 6M21 10H10a7 7 0 0 0-7 7v2"/></svg></button>
+</div>
+<label class="language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></svg>
+<select id="language" aria-label="界面语言" title="界面语言">
+<option value="zh">简体中文</option><option value="zh-Hant">繁體中文</option><option value="en">English</option>
+<option value="fr">Français</option><option value="ru">Русский</option><option value="es">Español</option>
+<option value="pt">Português</option><option value="ko">한국어</option><option value="ja">日本語</option>
+</select></label>
+<select id="channel" aria-label="连接方式"><option value="Network">Wi-Fi</option><option value="USB">USB</option><option value="demo">示例</option><option value="refresh">↻ 刷新设备</option></select><button id="load">读取设备</button><button id="apply" class="primary">写入 iPhone</button></header>
+<main><aside><div id="configScroll">
+<div id="settings">
+<h3>桌面整理 <small id="screenCount"></small></h3>
+<div id="modes"></div>
+<label class="setting">收纳方式<select id="packing"><option value="rows">左夹右三</option><option value="pairs">双类并排</option><option value="mixed">按常用混排</option><option value="folders">同类放入夹</option><option value="none">全部平铺</option></select></label>
+<label class="setting" hidden>收纳方式<select id="colorPacking"><option value="none">全部平铺</option><option value="colors">同色入夹</option></select></label>
+<label class="setting">常用排序<select id="favoriteOrder">
+<option value="high">使用频率顺序</option><option value="low">使用频率逆序</option>
+<option value="az">首字母顺序</option><option value="za">首字母逆序</option>
+<option value="group">同类连排</option></select></label>
+<label class="setting" hidden>起始颜色<select id="firstColor"><option value="auto">默认渐变</option><option value="红色" data-swatch="#ef4444">红色</option><option value="橙色" data-swatch="#ff8822">橙色</option><option value="黄色" data-swatch="#f2c327">黄色</option><option value="绿色" data-swatch="#26ae64">绿色</option><option value="青色" data-swatch="#20bbc6">青色</option><option value="蓝色" data-swatch="#397ded">蓝色</option><option value="紫色" data-swatch="#9259cf">紫色</option><option value="粉色" data-swatch="#ef74ab">粉色</option><option value="黑色" data-swatch="#1b2028">黑色</option><option value="灰色" data-swatch="#9199a4">灰色</option><option value="白色" data-swatch="#ffffff">白色</option></select></label>
+<p id="orderHint"></p>
+<label class="setting">屏幕数量<select id="target"><option value="0">自动紧凑</option></select></label>
+<div class="line"></div>
+<label class="setting">首屏<select id="home"><option value="keep">保留原布局</option><option value="auto">自定义常用</option></select></label>
+<button id="groupSystem" class="wide" hidden>切换为自定义首屏并归集系统应用</button>
+<div id="customHome">
+<label class="setting">系统夹上限<select id="tops"><option>0</option><option>1</option><option>2</option><option selected>3</option></select></label>
+<label class="setting">首屏应用数<select id="limit"></select></label>
+
+</div>
+<p id="markCounts"></p><div id="extra">
+<div class="line"></div><h3>独立页面 <small>可选</small></h3>
+<div id="targets"></div>
+<div class="row"><select id="newPage" aria-label="专页分类"></select><button id="addScene" title="＋ 添加" aria-label="＋ 添加">＋</button></div>
+<input id="sceneName" maxlength="8" placeholder="输入新分类名称" hidden>
+</div>
+<details id="folderRules" hidden></details><p id="rules"></p>
+</div>
+<button class="wide primary" id="generate">生成预览</button>
+<div id="shelfTools"><button id="shelfToggle" class="wide"></button><button id="dedupe" class="wide" hidden></button></div>
+<button class="wide" id="freq">读取本机频率估算</button>
+<p id="tabletHint" hidden></p><p id="freqHint"></p>
+<button id="freqHelp" hidden>打开权限引导</button>
+<dialog id="freqDialog" aria-labelledby="freqTitle">
+<h3 id="freqTitle">允许读取本机活动记录？</h3>
+<p>估算使用频率需要「完全磁盘访问权限」。这项权限也允许 AoSorter 读取其他受保护的文件。你可以跳过，继续手动标记常用。</p>
+<ol><li>点击下方按钮，在访达中找到已选中的 AoSorter。</li>
+<li>把它拖到系统设置的「完全磁盘访问权限」列表中，打开开关并按提示确认。</li>
+<li>先保留手动调整，再重启 AoSorter，读取设备后重新估算。未保存的预览会在退出时丢失。</li></ol>
+<div><button id="freqSkip">暂不授权</button><button id="freqSettings">打开系统设置并定位 AoSorter</button></div>
+</dialog>
+<div class="line"></div><h3>布局备份</h3>
+<input id="backupLabel" maxlength="48" placeholder="备份名称（选填）" aria-label="备份名称（选填）" autocomplete="off">
+<div class="row"><button id="save">备份原布局</button><button id="history">预览与管理</button></div>
+<p>仅保存排列，不含应用数据。</p>
+</div>
+</aside>
+<div id="dropRail">
+<div id="shelf" data-shelf hidden>
+<strong>回收区</strong><small>拖回桌面</small><div id="shelfList"></div><small id="shelfInfo">不卸载</small>
+</div>
+<div id="builder" data-builder>
+<button id="bundleIcon" title="逐个拖入应用，再把文件夹拖到桌面" aria-label="新建文件夹" aria-controls="bundleEditor" aria-expanded="false"></button>
+<span id="bundleCount" hidden></span>
+<div id="bundleEditor" hidden><input id="bundleName" aria-label="新文件夹名称" maxlength="32" placeholder="新建文件夹" autocomplete="off"><small id="bundleHint"></small></div>
+</div>
+</div>
+<section><div class="tools"><button id="reset">重置</button><div class="views"><button id="one">单屏</button><button id="many">多屏并排</button><button id="allScreens" hidden>全部同显</button></div><button type="button" id="rotatePad" hidden><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2"/><path d="M11 17h2"/></svg><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12a10 10 0 0 1 4-8M2 8v4h3M22 12a10 10 0 0 1-4 8m4-4v-4h-3"/></svg></button><span id="changes"></span><button id="compare">查看原图</button></div>
+<div class="stage"><div id="phone" class="phone"><div class="top"><b>9:41</b><b class="island"></b><b>••• ▰</b></div><div class="grid" id="grid"></div><div class="dots" id="dots"></div><div class="dock" id="dock"></div></div></div>
+<div id="overview" hidden></div><div id="dockTools"><button type="button" id="systemDock" title="电话、Safari、信息、音乐">恢复系统四项</button><button type="button" id="readDock">恢复读取时底栏</button><span id="newScreen" data-new-screen>拖到此处新建一屏</span></div><div class="pager"><button id="prev">‹</button><span id="pos"></span><button id="next">›</button></div><div id="folderLayer" hidden>
+<div id="folderPanel" role="group" aria-label="文件夹">
+<form id="folderForm"><input id="folderTitle" aria-label="文件夹名称" maxlength="32" autocomplete="off" required><button type="submit" id="renameFolder">改名</button></form><div id="folderGrid"></div>
+<div id="folderPages"></div><div id="quickSlots"></div><small id="folderHelp"></small></div></div></section>
+<aside class="right"><div id="picker" hidden><div class="row"><strong id="pickName"></strong><div class="grow"></div><button id="finish">完成</button></div>
+<input id="search" placeholder="搜索应用或文件夹" type="search"><div class="row"><button id="clear">清空选择</button><button id="remove">移除专页</button></div>
+<p id="pageGuide"></p><div id="choices"></div></div><div id="inspector"><h3>图标详情</h3><div id="details"></div><div class="line"></div>
+<h3>应用分类 <small id="total"></small></h3>
+<div id="categoryMode" class="views" role="group" aria-label="应用分类">
+<button data-mode="compact" aria-pressed="false">精简分类</button><button data-mode="detailed" aria-pressed="false">详细分类</button>
+</div>
+<p>含文件夹内应用，待确认的建议也会参与排版。</p>
+<div id="stats"></div>
+<button id="autoStore" role="switch" aria-checked="false" hidden><span>App Store 自动补全</span><i aria-hidden="true"></i></button>
+<small id="autoStoreStatus" role="status" hidden></small>
+<button class="wide" id="completeStore" hidden>用 App Store 补全</button>
+<div id="review"></div><div id="groups"></div></div></aside></main>
+<dialog id="archive" aria-labelledby="archiveTitle">
+<header><strong id="archiveTitle">布局备份</strong><span id="archiveCount"></span><button id="archiveClose">返回整理</button></header>
+<div class="archiveBody"><div class="archiveSide">
+<label>自动备份保留 <select id="archiveLimit"><option value="5">最近 5 份</option><option value="10">最近 10 份</option><option value="20">最近 20 份</option><option value="0">全部保留</option></select></label>
+<p>自动清理仅针对未命名的自动备份。</p>
+<div id="archiveList"></div>
+<div class="row"><button id="archiveOlder">勾选旧备份</button><button id="archiveDelete" disabled>删除所选</button></div>
+</div><div class="archivePreview">
+<div id="archiveHeading"><strong id="archiveDate"></strong>
+<form id="archiveNaming"><input id="archiveLabel" maxlength="48" placeholder="备份名称（选填）" aria-label="备份名称（选填）" autocomplete="off"><button type="submit" id="archiveRename">保存名称</button></form></div><p id="archiveInfo"></p>
+<div id="archivePages"></div><div id="archiveChildren"></div>
+</div></div>
+<div class="archiveBottom"><span id="archiveStatus" role="status"></span><button id="restore" disabled>恢复此备份…</button></div>
+</dialog>
+<div id="releaseBox" hidden>
+<strong id="releaseVersion" role="status"></strong><p id="releaseNotes"></p>
+<p id="updateHint" hidden>点击「更新并重启」安装。未保存的预览会丢失。</p>
+<div class="serviceButtons"><button id="later">关闭</button><button id="installNow" class="primary" hidden>更新并重启</button></div>
+</div>
+<dialog id="feedbackBox" aria-labelledby="feedbackTitle">
+<strong id="feedbackTitle">意见反馈</strong><p>请至少填写 10 个字符，不要包含密码或隐私信息。</p>
+<textarea id="feedbackText" aria-labelledby="feedbackTitle" rows="6" maxlength="4000"></textarea>
+<div class="serviceButtons"><small id="feedbackCount"></small><button id="cancelFeedback">取消</button><button id="sendFeedback" class="primary" disabled>提交反馈</button></div>
+<div id="feedbackState" role="status"></div>
+</dialog>
+<footer><div id="appleStatus" hidden><span id="appleMessage" role="status"></span>
+<button id="appleAction" class="primary"></button><button id="appleRetry">重试</button>
+<button id="appleClose" aria-label="关闭" title="关闭">×</button></div><span id="note">正在准备本地示例</span><button id="connectionHelp">连接帮助</button></footer>
+<dialog id="connectionBox" aria-labelledby="connectionTitle">
+<h3 id="connectionTitle"></h3><ol id="connectionSteps"></ol><small id="connectionCode"></small>
+<div id="usbPanel" hidden><div id="usbText" role="status"></div><button id="usbAction" hidden></button></div>
+<div class="row"><button id="connectionClose">关闭</button><button id="connectionUSB">USB</button><button id="connectionRetry" class="primary"></button></div>
+</dialog>
+<div id="busy" hidden><div><i></i><span id="msg"></span></div></div>
+<script>/*APP*/</script></body></html>

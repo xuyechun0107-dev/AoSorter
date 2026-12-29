@@ -1,0 +1,16 @@
+{
+"意见反馈":["Feedback","意見回饋","Commentaires","Обратная связь","Comentarios","Opinião","의견 보내기","フィードバック"],
+"检查更新":["Check for updates","檢查更新","Rechercher des mises à jour","Проверить обновления","Buscar actualizaciones","Buscar atualizações","업데이트 확인","更新を確認"],
+"正在检查更新…":["Checking for updates…","正在檢查更新…","Recherche en cours…","Проверка…","Buscando…","Buscando…","확인 중…","確認中…"],
+"正在更新，请稍候…":["Updating, please wait…","正在更新，請稍候…","Mise à jour en cours…","Обновление…","Actualizando…","Atualizando…","업데이트 중…","更新中…"],
+"关闭":["Close","關閉","Fermer","Закрыть","Cerrar","Fechar","닫기","閉じる"],
+"连接失败，请稍后重试":["Connection failed. Try again later.","連線失敗，請稍後再試","Connexion impossible. Réessayez plus tard.","Ошибка сети. Повторите позже.","Error de conexión. Inténtalo más tarde.","Falha de conexão. Tente novamente.","연결 실패. 나중에 다시 시도하세요.","接続できません。後でもう一度お試しください。"],
+"发现新版本":["Update available","有新版本","Mise à jour disponible","Доступно обновление","Nueva versión","Nova versão","새 버전","新しいバージョン"],
+"已是最新版本":["Up to date","已是最新版本","À jour","Установлена последняя версия","Al día","Versão atualizada","최신 버전","最新版です"],
+"点击「更新并重启」安装。未保存的预览会丢失。":["Select Update and Restart to install. Unsaved previews will be lost.", "按「更新並重新啟動」安裝。未儲存的預覽會遺失。", "Utilisez le bouton de mise à jour et de redémarrage. Les aperçus non enregistrés seront perdus.", "Для установки нажмите кнопку обновления и перезапуска. Несохранённые макеты будут потеряны.", "Pulsa el botón de actualizar y reiniciar. Se perderán las vistas previas sin guardar.", "Use o botão de atualizar e reiniciar. As prévias não salvas serão perdidas.", "업데이트 및 재시작 버튼을 누르면 설치됩니다. 저장하지 않은 미리보기는 사라집니다.", "更新して再起動するボタンでインストールします。未保存のプレビューは失われます。"],
+"更新并重启":["Update and restart","更新並重啟","Mettre à jour et relancer","Обновить и перезапустить","Actualizar y reiniciar","Atualizar e reiniciar","업데이트 및 재시작","更新して再起動"],
+"更新失败，已保留原版本":["Update failed. Current version retained.","更新失敗，已保留原版本","Échec. Version actuelle conservée.","Ошибка. Текущая версия сохранена.","Error. Se conservó la versión actual.","Falha. Versão atual mantida.","실패했습니다. 기존 버전을 유지합니다.","更新できません。現行版を維持します。"],
+"请至少填写 10 个字符，不要包含密码或隐私信息。":["Enter at least 10 characters. Omit passwords and personal data.","請至少輸入 10 個字元，請勿提供密碼或個資。","Au moins 10 caractères, sans mot de passe ni donnée personnelle.","От 10 символов. Не вводите пароли и личные данные.","Mínimo 10 caracteres. Omite contraseñas y datos personales.","Mínimo de 10 caracteres. Não informe senhas ou dados pessoais.","10자 이상 입력하세요. 비밀번호와 개인정보는 제외하세요.","10文字以上で入力し、パスワードや個人情報は含めないでください。"],
+"提交反馈":["Send feedback","送出回饋","Envoyer","Отправить","Enviar","Enviar","보내기","送信"],
+"反馈已提交，谢谢":["Thanks for your feedback","感謝您的回饋","Merci pour votre avis","Спасибо за отзыв","Gracias por tus comentarios","Obrigado pelo feedback","의견 감사합니다","送信しました。ありがとうございます"]
+}

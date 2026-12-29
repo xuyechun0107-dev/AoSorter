@@ -1,0 +1,122 @@
+{
+ "Apple 移动设备服务已禁用。启用后改为手动启动，可能需要两次授权。": [
+  "Apple Mobile Device Service is disabled. Enabling it sets startup to Manual and may require two approvals.",
+  "Apple 行動裝置服務已停用。啟用後改為手動啟動，可能需要兩次授權。",
+  "Le service Apple Mobile Device est désactivé. Le démarrage passera en mode manuel. Deux autorisations peuvent être nécessaires.",
+  "Служба Apple Mobile Device отключена. Тип запуска изменится на ручной. Могут понадобиться два подтверждения.",
+  "El servicio Apple Mobile Device está deshabilitado. Se activará en modo manual y puede requerir dos autorizaciones.",
+  "O serviço Apple Mobile Device está desativado. A inicialização será manual e poderá exigir duas autorizações.",
+  "Apple Mobile Device 서비스가 비활성화되어 있습니다. 수동 시작으로 변경하며 승인이 두 번 필요할 수 있습니다.",
+  "Apple Mobile Device サービスは無効です。手動起動に変更します。承認が2回必要な場合があります。"
+ ],
+ "启动 Apple 移动设备服务需要管理员授权。": [
+  "Starting Apple Mobile Device Service requires administrator approval.",
+  "啟動 Apple 行動裝置服務需要管理員授權。",
+  "Le démarrage du service Apple Mobile Device nécessite une autorisation administrateur.",
+  "Для запуска службы Apple Mobile Device нужны права администратора.",
+  "Se requiere autorización de administrador para iniciar el servicio Apple Mobile Device.",
+  "É necessária autorização de administrador para iniciar o serviço Apple Mobile Device.",
+  "Apple Mobile Device 서비스 시작에 관리자 승인이 필요합니다.",
+  "Apple Mobile Device サービスの起動には管理者の承認が必要です。"
+ ],
+ "已取消授权。仍可使用示例。": [
+  "Approval cancelled. The demo is still available.",
+  "已取消授權。仍可使用範例。",
+  "Autorisation annulée. La démo reste disponible.",
+  "Подтверждение отменено. Демо доступно.",
+  "Autorización cancelada. La demo sigue disponible.",
+  "Autorização cancelada. A demonstração continua disponível.",
+  "승인이 취소되었습니다. 데모는 계속 사용할 수 있습니다.",
+  "承認をキャンセルしました。デモは引き続き利用できます。"
+ ],
+ "未找到 Apple 移动设备服务。请安装或修复 Apple 设备应用。": [
+  "Service not found. Install or repair the Apple Devices app.",
+  "找不到 Apple 行動裝置服務。請安裝或修復 Apple 裝置 App。",
+  "Service introuvable. Installez ou réparez l’app Appareils Apple.",
+  "Служба не найдена. Установите или восстановите приложение «Устройства Apple».",
+  "No se encontró el servicio. Instala o repara la app Dispositivos Apple.",
+  "Serviço não encontrado. Instale ou repare o app Dispositivos Apple.",
+  "서비스가 없습니다. Apple 기기 앱을 설치하거나 복구하세요.",
+  "サービスが見つかりません。Apple デバイスアプリをインストールまたは修復してください。"
+ ],
+ "Apple 移动设备服务已暂停，请在 Windows 服务中恢复。": [
+  "Apple Mobile Device Service is paused. Resume it in Windows Services.",
+  "Apple 行動裝置服務已暫停，請在 Windows 服務中繼續。",
+  "Le service Apple Mobile Device est en pause. Relancez-le dans Services Windows.",
+  "Служба Apple Mobile Device приостановлена. Возобновите работу в службах Windows.",
+  "Servicio Apple Mobile Device en pausa. Reanúdalo en Servicios de Windows.",
+  "Serviço Apple Mobile Device pausado. Retome nos Serviços do Windows.",
+  "Windows 서비스에서 Apple Mobile Device 서비스를 다시 시작하세요.",
+  "Windows のサービスで Apple Mobile Device サービスを再開してください。"
+ ],
+ "Apple 移动设备服务正在切换状态，请稍后重试。": [
+  "Apple Mobile Device Service is changing state. Try again shortly.",
+  "Apple 行動裝置服務正在切換狀態，請稍後重試。",
+  "Le service Apple Mobile Device change d’état. Réessayez dans un instant.",
+  "Служба Apple Mobile Device меняет состояние. Повторите позже.",
+  "El servicio Apple Mobile Device está cambiando de estado. Vuelve a intentarlo.",
+  "O serviço Apple Mobile Device está mudando de estado. Tente de novo em instantes.",
+  "서비스 상태가 변경 중입니다. 잠시 후 다시 시도하세요.",
+  "サービスの状態が変わるまでしばらくお待ちください。"
+ ],
+ "无法启动 Apple 移动设备服务，请检查权限或修复 Apple 设备应用。": [
+  "Cannot start Apple Mobile Device Service. Check permissions or repair Apple Devices.",
+  "無法啟動 Apple 行動裝置服務，請檢查權限或修復 Apple 裝置 App。",
+  "Démarrage impossible. Vérifiez les autorisations ou réparez Appareils Apple.",
+  "Не удалось запустить службу. Проверьте права или восстановите «Устройства Apple».",
+  "No se puede iniciar el servicio. Revisa los permisos o repara Dispositivos Apple.",
+  "Falha ao iniciar o serviço. Verifique as permissões ou repare Dispositivos Apple.",
+  "서비스를 시작할 수 없습니다. 권한을 확인하거나 Apple 기기 앱을 복구하세요.",
+  "起動できません。権限を確認するか Apple デバイスアプリを修復してください。"
+ ],
+ "安装 Apple 设备": [
+  "Get Apple Devices",
+  "安裝 Apple 裝置",
+  "Installer Appareils Apple",
+  "Установить «Устройства Apple»",
+  "Instalar Dispositivos Apple",
+  "Instalar Dispositivos Apple",
+  "Apple 기기 설치",
+  "Apple デバイスを入手"
+ ],
+ "启用并启动": [
+  "Enable and start",
+  "啟用並啟動",
+  "Activer et démarrer",
+  "Включить и запустить",
+  "Habilitar e iniciar",
+  "Ativar e iniciar",
+  "활성화 및 시작",
+  "有効にして起動"
+ ],
+ "授权启动": [
+  "Allow startup",
+  "授權啟動",
+  "Autoriser le démarrage",
+  "Разрешить запуск",
+  "Autorizar inicio",
+  "Autorizar início",
+  "시작 허용",
+  "起動を許可"
+ ],
+ "服务已就绪，请点击「读取设备」。": [
+  "Service ready. Click Read Device.",
+  "服務已就緒，請點選「讀取裝置」。",
+  "Service prêt. Cliquez sur Lire l’appareil.",
+  "Служба запущена. Нажмите «Прочитать устройство».",
+  "Servicio listo. Pulsa Leer dispositivo.",
+  "Serviço pronto. Clique em Ler dispositivo.",
+  "서비스가 준비되었습니다. 기기 읽기를 누르세요.",
+  "準備ができました。デバイスの読み取りをクリックしてください。"
+ ],
+ "已安装 Apple 设备，但连接组件尚未就绪。请打开「Apple 设备」，稍后重试。": [
+  "Apple Devices is installed but not ready. Open Apple Devices and retry shortly.",
+  "已安裝 Apple 裝置，但連線元件尚未就緒。請開啟「Apple 裝置」，稍後重試。",
+  "Appareils Apple est installé mais pas encore prêt. Ouvrez-le et réessayez dans un instant.",
+  "«Устройства Apple» установлены, но ещё не готовы. Откройте приложение и повторите попытку чуть позже.",
+  "Dispositivos Apple está instalado pero aún no está listo. Ábrelo y vuelve a intentarlo en unos instantes.",
+  "Dispositivos Apple está instalado, mas ainda não está pronto. Abra o aplicativo e tente novamente em instantes.",
+  "Apple 기기 앱은 설치되어 있지만 아직 준비되지 않았습니다. 앱을 열고 잠시 후 다시 시도하세요.",
+  "Apple デバイスはインストール済みですが、接続の準備ができていません。アプリを開いてから再試行してください。"
+ ]
+}

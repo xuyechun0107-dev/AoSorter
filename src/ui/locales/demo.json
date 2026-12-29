@@ -1,0 +1,19 @@
+{
+  "相机": ["Camera", "相機", "Appareil photo", "Камера", "Cámara", "Câmera", "카메라", "カメラ"],
+  "钱包": ["Wallet", "錢包", "Cartes", "Wallet", "Cartera", "Carteira", "지갑", "ウォレット"],
+  "设置": ["Settings", "設定", "Réglages", "Настройки", "Ajustes", "Ajustes", "설정", "設定"],
+  "时钟": ["Clock", "時鐘", "Horloge", "Часы", "Reloj", "Relógio", "시계", "時計"],
+  "提醒事项": ["Reminders", "提醒事項", "Rappels", "Напоминания", "Recordatorios", "Lembretes", "미리 알림", "リマインダー"],
+  "健康": ["Health", "健康", "Santé", "Здоровье", "Salud", "Saúde", "건강", "ヘルスケア"],
+  "文件": ["Files", "檔案", "Fichiers", "Файлы", "Archivos", "Arquivos", "파일", "ファイル"],
+  "查找": ["Find My", "尋找", "Localiser", "Локатор", "Buscar", "Buscar", "나의 찾기", "探す"],
+  "家庭": ["Home", "家庭", "Maison", "Дом", "Casa", "Casa", "홈", "ホーム"],
+  "指南针": ["Compass", "指南針", "Boussole", "Компас", "Brújula", "Bússola", "나침반", "コンパス"],
+  "快捷指令": ["Shortcuts", "捷徑", "Raccourcis", "Команды", "Atajos", "Atalhos", "단축어", "ショートカット"],
+  "语音备忘录": ["Voice Memos", "語音備忘錄", "Dictaphone", "Диктофон", "Notas de voz", "Gravador", "음성 메모", "ボイスメモ"],
+  "股市": ["Stocks", "股市", "Bourse", "Акции", "Bolsa", "Bolsa", "주식", "株価"],
+  "提示": ["Tips", "提示", "Astuces", "Советы", "Consejos", "Dicas", "팁", "ヒント"],
+  "播客": ["Podcasts", "Podcast", "Podcasts", "Подкасты", "Podcasts", "Podcasts", "팟캐스트", "ポッドキャスト"],
+  "图书": ["Books", "書籍", "Livres", "Книги", "Libros", "Livros", "도서", "ブック"],
+  "邮件": ["Mail", "郵件", "Mail", "Почта", "Mail", "Mail", "메일", "メール"]
+}

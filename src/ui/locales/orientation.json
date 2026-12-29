@@ -1,0 +1,7 @@
+{
+ "切换到横屏":["Switch to landscape","切換到橫向","Passer en paysage","Альбомная ориентация","Cambiar a horizontal","Usar paisagem","가로로 전환","横向きに切り替え"],
+ "切换到竖屏":["Switch to portrait","切換到直向","Passer en portrait","Книжная ориентация","Cambiar a vertical","Usar retrato","세로로 전환","縦向きに切り替え"],
+ "左夹右五":["Folder + 5","左夾右五","Dossier + 5","Папка + 5","Carpeta + 5","Pasta + 5","폴더 + 5","フォルダ＋5"],
+ "每行两类，每类左夹右二。":["Two categories per row, each with a folder and two apps.","每列兩類，每類左夾右二。","Deux catégories par ligne, chacune avec un dossier et deux apps.","Две категории в строке, в каждой папка и два приложения.","Dos categorías por fila, cada una con una carpeta y dos apps.","Duas categorias por linha, cada uma com uma pasta e dois apps.","한 줄에 두 분류, 각각 폴더와 앱 두 개를 배치합니다.","1行に2分類、各分類にフォルダとアプリ2個を配置します。"],
+ "五个常用可独占一行。":["Five favorites can fill a row with their folder.","五個常用可獨占一列。","Cinq favoris et leur dossier occupent une ligne.","Пять избранных с папкой занимают строку.","Cinco favoritos y su carpeta ocupan una fila.","Cinco favoritos e sua pasta ocupam uma linha.","즐겨찾기 5개와 폴더를 한 줄에 배치합니다.","お気に入り5個とフォルダを1行に配置します。"]
+}

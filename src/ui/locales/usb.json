@@ -1,0 +1,122 @@
+{
+ "正在检查 USB 驱动…": [
+  "Checking the USB driver…",
+  "正在檢查 USB 驅動程式…",
+  "Vérification du pilote USB…",
+  "Проверка драйвера USB…",
+  "Comprobando el controlador USB…",
+  "Verificando o driver USB…",
+  "USB 드라이버 확인 중…",
+  "USB ドライバーを確認中…"
+ ],
+ "驱动冲突：{0} → Apple USB {1}": [
+  "Driver conflict: {0} → Apple USB {1}",
+  "驅動程式衝突：{0} → Apple USB {1}",
+  "Conflit de pilotes : {0} → Apple USB {1}",
+  "Конфликт драйверов: {0} → Apple USB {1}",
+  "Conflicto de controladores: {0} → Apple USB {1}",
+  "Conflito de drivers: {0} → Apple USB {1}",
+  "드라이버 충돌: {0} → Apple USB {1}",
+  "ドライバーの競合：{0} → Apple USB {1}"
+ ],
+ "没有匹配的 Apple USB 驱动，请安装或修复 Apple 设备。": [
+  "No matching Apple USB driver. Install or repair Apple Devices.",
+  "沒有相符的 Apple USB 驅動程式，請安裝或修復 Apple 裝置。",
+  "Pilote USB Apple introuvable. Installez ou réparez Appareils Apple.",
+  "Нет подходящего драйвера Apple USB. Установите или восстановите «Устройства Apple».",
+  "Falta el controlador USB de Apple. Instala o repara Dispositivos Apple.",
+  "Falta o driver USB da Apple. Instale ou repare Dispositivos Apple.",
+  "일치하는 Apple USB 드라이버가 없습니다. Apple 기기 앱을 설치하거나 복구하세요.",
+  "対応する Apple USB ドライバーがありません。Apple デバイスをインストールまたは修復してください。"
+ ],
+ "USB 已连接，请解锁并信任电脑后重试读取。": [
+  "USB connected. Unlock the phone, trust this PC and retry reading.",
+  "USB 已連線，請解鎖並信任電腦後重試讀取。",
+  "USB connecté. Déverrouillez l’iPhone, approuvez ce PC et réessayez.",
+  "USB подключён. Разблокируйте телефон, доверьтесь ПК и повторите чтение.",
+  "USB conectado. Desbloquea el iPhone, confía en el PC y vuelve a leer.",
+  "USB conectado. Desbloqueie o iPhone, confie no PC e tente ler novamente.",
+  "USB 연결됨. 잠금을 해제하고 PC를 신뢰한 후 다시 읽으세요.",
+  "USB 接続済みです。ロックを解除し、この PC を信頼して再度読み込んでください。"
+ ],
+ "驱动已切换，请重新插拔数据线后重试。": [
+  "Driver changed. Reconnect the cable and retry.",
+  "驅動程式已切換，請重新插拔傳輸線後重試。",
+  "Pilote modifié. Rebranchez le câble et réessayez.",
+  "Драйвер изменён. Переподключите кабель и повторите попытку.",
+  "Controlador cambiado. Reconecta el cable y reintenta.",
+  "Driver alterado. Reconecte o cabo e tente de novo.",
+  "드라이버가 변경되었습니다. 케이블을 다시 연결하고 재시도하세요.",
+  "ドライバーを変更しました。ケーブルを接続し直して再試行してください。"
+ ],
+ "Windows 提示需要重启电脑。": [
+  "Windows reports that a restart is required.",
+  "Windows 提示需要重新啟動電腦。",
+  "Windows indique qu’un redémarrage est nécessaire.",
+  "Windows требует перезагрузки.",
+  "Windows indica que es necesario reiniciar.",
+  "O Windows indica que é preciso reiniciar.",
+  "Windows에서 다시 시작해야 한다고 알렸습니다.",
+  "Windows を再起動する必要があります。"
+ ],
+ "驱动安装中，请稍后重新检查。": [
+  "Driver installation in progress. Check again later.",
+  "驅動程式安裝中，請稍後重新檢查。",
+  "Installation en cours. Vérifiez à nouveau plus tard.",
+  "Идёт установка. Проверьте позже.",
+  "Instalación en curso. Comprueba más tarde.",
+  "Instalação em andamento. Verifique mais tarde.",
+  "드라이버 설치 중입니다. 나중에 다시 확인하세요.",
+  "インストール中です。後で再確認してください。"
+ ],
+ "设备或驱动已变化，请重新检查。": [
+  "Device or driver changed. Check again.",
+  "裝置或驅動程式已變更，請重新檢查。",
+  "Appareil ou pilote modifié. Vérifiez à nouveau.",
+  "Устройство или драйвер изменились. Проверьте ещё раз.",
+  "Cambió el dispositivo o controlador. Comprueba de nuevo.",
+  "Dispositivo ou driver alterado. Verifique novamente.",
+  "기기 또는 드라이버가 변경되었습니다. 다시 확인하세요.",
+  "デバイスまたはドライバーが変わりました。再確認してください。"
+ ],
+ "请在设备管理器中检查 iPhone 驱动。": [
+  "Check the iPhone driver in Device Manager.",
+  "請在裝置管理員中檢查 iPhone 驅動程式。",
+  "Vérifiez le pilote de l’iPhone dans le Gestionnaire de périphériques.",
+  "Проверьте драйвер iPhone в диспетчере устройств.",
+  "Revisa el controlador del iPhone en el Administrador de dispositivos.",
+  "Verifique o driver do iPhone no Gerenciador de Dispositivos.",
+  "장치 관리자에서 iPhone 드라이버를 확인하세요.",
+  "デバイス マネージャーで iPhone ドライバーを確認してください。"
+ ],
+ "恢复 Apple 驱动": [
+  "Restore Apple driver",
+  "還原 Apple 驅動程式",
+  "Rétablir le pilote Apple",
+  "Вернуть драйвер Apple",
+  "Restaurar controlador Apple",
+  "Restaurar driver Apple",
+  "Apple 드라이버 복원",
+  "Apple ドライバーに戻す"
+ ],
+ "恢复 Apple USB 驱动？": [
+  "Restore the Apple USB driver?",
+  "還原 Apple USB 驅動程式？",
+  "Rétablir le pilote USB Apple ?",
+  "Вернуть драйвер Apple USB?",
+  "¿Restaurar el controlador USB de Apple?",
+  "Restaurar o driver USB da Apple?",
+  "Apple USB 드라이버를 복원할까요?",
+  "Apple USB ドライバーに戻しますか？"
+ ],
+ "USB 会短暂断开，其他 USB 工具可能无法继续使用。请先结束同步和传输。保留旧驱动，不写入手机。": [
+  "USB will disconnect briefly. Other USB tools may stop working. Finish syncing and transfers first. The old driver stays installed. Nothing is written to the phone.",
+  "USB 會短暫中斷，其他 USB 工具可能無法使用。請先結束同步與傳輸。保留舊驅動程式，不寫入手機。",
+  "La connexion USB sera interrompue brièvement. D’autres outils USB risquent de ne plus fonctionner. Terminez les transferts et la synchronisation. L’ancien pilote reste installé. Aucune écriture sur le téléphone.",
+  "USB ненадолго отключится. Другие программы USB могут перестать работать. Завершите синхронизацию и передачу данных. Старый драйвер сохранится. Записи на телефон не будет.",
+  "El USB se desconectará un momento. Otras herramientas USB podrían dejar de funcionar. Termina la sincronización y las transferencias. Se conserva el controlador anterior. No se escribe en el teléfono.",
+  "O USB será desconectado por instantes. Outras ferramentas USB podem parar de funcionar. Conclua a sincronização e as transferências. O driver anterior será mantido. Nada será gravado no telefone.",
+  "USB 연결이 잠시 끊어지며 다른 USB 도구가 작동하지 않을 수 있습니다. 동기화와 전송을 먼저 끝내세요. 기존 드라이버는 유지되며 휴대폰에는 쓰지 않습니다.",
+  "USB が一時的に切断され、他の USB ツールが使えなくなる場合があります。同期と転送を先に終了してください。旧ドライバーは保持され、端末には書き込みません。"
+ ]
+}

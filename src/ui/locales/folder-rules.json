@@ -1,0 +1,122 @@
+{
+ "文件夹排布": [
+  "Folder layout",
+  "檔案夾排列",
+  "Disposition du dossier",
+  "Вид папки",
+  "Diseño de carpeta",
+  "Layout da pasta",
+  "폴더 배치",
+  "フォルダの配置"
+ ],
+ "跟随全局": [
+  "Automatic",
+  "跟隨全域",
+  "Automatique",
+  "Авто",
+  "Automático",
+  "Automático",
+  "자동",
+  "自動"
+ ],
+ "普通文件夹": [
+  "Folder only",
+  "一般檔案夾",
+  "Dossier seul",
+  "Только папка",
+  "Solo carpeta",
+  "Só pasta",
+  "폴더만",
+  "フォルダのみ"
+ ],
+ "收纳方式选「{0}」后生效。": [
+  "Select {0} in layout settings.",
+  "收納方式選「{0}」後生效。",
+  "Choisissez {0} dans les réglages.",
+  "Выберите режим «{0}».",
+  "Elige {0} en los ajustes.",
+  "Selecione {0} nos ajustes.",
+  "배치에서 {0}을 선택하세요.",
+  "収納方法で「{0}」を選んでください。"
+ ],
+ "首屏已保留 · 改为自定义首屏后生效。": [
+  "Customize the first page to apply.",
+  "首屏已保留，改為自訂後生效。",
+  "Personnalisez la première page pour appliquer.",
+  "Для применения настройте первый экран.",
+  "Personaliza la primera página para aplicar.",
+  "Personalize a primeira tela para aplicar.",
+  "첫 화면을 사용자 지정하세요.",
+  "適用するには最初のページをカスタマイズしてください。"
+ ],
+ "还差 {0} 个应用，夹内至少保留两个。": [
+  "Add {0} more. At least two apps stay inside.",
+  "還差 {0} 個 App，夾內至少保留兩個。",
+  "Ajoutez encore {0} apps. Deux restent dans le dossier.",
+  "Добавьте ещё {0}. Два приложения останутся в папке.",
+  "Añade {0} más. Al menos dos quedan dentro.",
+  "Adicione mais {0}. Duas ficam na pasta.",
+  "앱 {0}개가 더 필요합니다. 폴더에 두 개 이상 남깁니다.",
+  "あと{0}個必要です。フォルダには2個以上残します。"
+ ],
+ "常用优先放右侧。普通文件夹收回右侧应用。": [
+  "Favorites go on the right. Folder only brings them back inside.",
+  "常用優先放右側。一般檔案夾收回右側 App。",
+  "Favoris à droite. Dossier seul les remet dedans.",
+  "Частые справа. «Только папка» вернёт их внутрь.",
+  "Favoritas a la derecha. Solo carpeta las reúne dentro.",
+  "Favoritos à direita. Só pasta os traz de volta.",
+  "자주 쓰는 앱은 오른쪽에 놓고 폴더만 선택하면 안으로 넣습니다.",
+  "よく使うアプリは右側に配置し、フォルダのみで中に戻します。"
+ ],
+ "左夹右一": [
+  "Folder + 1",
+  "左夾右一",
+  "Dossier + 1",
+  "Папка + 1",
+  "Carpeta + 1",
+  "Pasta + 1",
+  "폴더 + 1",
+  "フォルダ＋1"
+ ],
+ "左夹右二": [
+  "Folder + 2",
+  "左夾右二",
+  "Dossier + 2",
+  "Папка + 2",
+  "Carpeta + 2",
+  "Pasta + 2",
+  "폴더 + 2",
+  "フォルダ＋2"
+ ],
+ "按每页列数拼行，放不下的常用留在夹内。": [
+  "Groups fit each page. Extra favorites stay inside.",
+  "依每頁欄數排列，多出的常用項目留在夾內。",
+  "Les favoris en trop restent dans le dossier selon la largeur de la page.",
+  "Лишние приложения остаются в папке, если ряд короче.",
+  "Si la fila es corta, las favoritas restantes se quedan dentro.",
+  "Se faltar espaço na linha, os outros favoritos ficam na pasta.",
+  "열 수에 맞추고 남은 앱은 폴더에 둡니다.",
+  "列数に合わせ、入りきらないアプリはフォルダに残します。"
+ ],
+ "右一优先并排，普通文件夹放在末尾。": [
+  "Pair Folder + 1 groups first. Plain folders go last.",
+  "右一優先並排，一般檔案夾放在最後。",
+  "Dossiers + 1 côte à côte en priorité. Dossiers simples à la fin.",
+  "Сначала пары «Папка + 1», обычные папки в конце.",
+  "Primero se emparejan las carpetas + 1. Las normales van al final.",
+  "Pastas + 1 lado a lado primeiro. Pastas comuns no fim.",
+  "폴더 + 1을 먼저 짝지어 놓고 일반 폴더는 끝에 둡니다.",
+  "フォルダ＋1を優先して並べ、通常のフォルダは最後に置きます。"
+ ],
+ "左夹右五仅可在横屏设置。": [
+  "Folder + 5 can only be set in landscape.",
+  "左夾右五僅可在橫向模式設定。",
+  "Dossier + 5 est disponible uniquement en mode paysage.",
+  "«Папка + 5» доступна только в альбомной ориентации.",
+  "Carpeta + 5 solo se puede elegir en horizontal.",
+  "Pasta + 5 só pode ser escolhida no modo paisagem.",
+  "폴더 + 5는 가로 모드에서만 설정할 수 있습니다.",
+  "フォルダ＋5は横向きでのみ設定できます。"
+ ]
+}

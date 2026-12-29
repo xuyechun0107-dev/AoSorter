@@ -1,0 +1,172 @@
+{
+  "允许读取本机活动记录？": [
+    "Allow access to activity on this Mac?",
+    "允許讀取本機活動記錄？",
+    "Autoriser la lecture de l’activité de ce Mac ?",
+    "Разрешить чтение истории активности на этом Mac?",
+    "¿Permitir la lectura de la actividad de este Mac?",
+    "Permitir a leitura da atividade deste Mac?",
+    "이 Mac의 활동 기록을 읽도록 허용할까요?",
+    "このMacのアクティビティ履歴の読み取りを許可しますか？"
+  ],
+  "估算使用频率需要「完全磁盘访问权限」。这项权限也允许 AoSorter 读取其他受保护的文件。你可以跳过，继续手动标记常用。": [
+    "Estimating usage requires Full Disk Access. This also lets AoSorter read other protected files. You can skip this step and keep marking favorites manually.",
+    "估算使用頻率需要「完整磁碟取用權」。此權限也允許 AoSorter 讀取其他受保護的檔案。你可以略過此步驟，繼續手動標記常用 App。",
+    "Pour estimer la fréquence d’utilisation, AoSorter doit disposer de l’accès complet au disque. Cela lui permet aussi de lire d’autres fichiers protégés. Vous pouvez ignorer cette étape et continuer à marquer vos favoris manuellement.",
+    "Для оценки частоты использования нужен полный доступ к диску. Это также позволит AoSorter читать другие защищённые файлы. Можно пропустить этот шаг и отмечать частые приложения вручную.",
+    "Para estimar la frecuencia de uso se necesita acceso total al disco. Esto también permite que AoSorter lea otros archivos protegidos. Puedes omitir este paso y seguir marcando las apps frecuentes a mano.",
+    "Estimar a frequência de uso requer Acesso Total ao Disco. Isso também permite que o AoSorter leia outros arquivos protegidos. Você pode pular esta etapa e marcar os apps frequentes manualmente.",
+    "사용 빈도를 추정하려면 전체 디스크 접근 권한이 필요합니다. 이 권한을 부여하면 AoSorter에서 다른 보호된 파일도 읽을 수 있습니다. 이 단계를 건너뛰고 자주 쓰는 앱을 직접 표시해도 됩니다.",
+    "使用頻度の推定には「フルディスクアクセス」が必要です。この権限を許可すると、AoSorterはほかの保護されたファイルも読み取れるようになります。この手順をスキップして、引き続きよく使うアプリを手動で指定できます。"
+  ],
+  "点击下方按钮，在访达中找到已选中的 AoSorter。": [
+    "Click the button below to reveal AoSorter in Finder.",
+    "按下方按鈕，在 Finder 中找到已選取的 AoSorter。",
+    "Cliquez sur le bouton ci-dessous pour sélectionner AoSorter dans le Finder.",
+    "Нажмите кнопку ниже. В Finder будет выделено приложение AoSorter.",
+    "Pulsa el botón de abajo para localizar AoSorter en el Finder.",
+    "Clique no botão abaixo para localizar o AoSorter no Finder.",
+    "아래 버튼을 누르면 Finder에서 AoSorter가 선택됩니다.",
+    "下のボタンをクリックすると、FinderでAoSorterが選択されます。"
+  ],
+  "把它拖到系统设置的「完全磁盘访问权限」列表中，打开开关并按提示确认。": [
+    "Drag it to the Full Disk Access list in System Settings. Turn it on and confirm when prompted.",
+    "將它拖到「系統設定」的「完整磁碟取用權」列表，開啟開關並依提示確認。",
+    "Faites glisser l’app dans la liste « Accès complet au disque » des Réglages Système. Activez l’accès et confirmez à l’invite.",
+    "Перетащите его в список «Полный доступ к диску» в Системных настройках. Включите доступ и подтвердите действие по запросу.",
+    "Arrástrala a la lista «Acceso total al disco» en Ajustes del Sistema. Activa el permiso y confirma cuando se te indique.",
+    "Arraste o app para a lista de Acesso Total ao Disco nos Ajustes do Sistema. Ative a permissão e confirme quando solicitado.",
+    "시스템 설정의 ‘전체 디스크 접근 권한’ 목록으로 앱을 드래그한 뒤 스위치를 켜고 안내에 따라 확인하세요.",
+    "「システム設定」の「フルディスクアクセス」リストにドラッグし、スイッチをオンにして画面の指示に従って確認してください。"
+  ],
+  "先保留手动调整，再重启 AoSorter，读取设备后重新估算。未保存的预览会在退出时丢失。": [
+    "Keep a copy of your manual changes first. Restart AoSorter, read the device and estimate usage again. Unsaved previews are lost when you quit.",
+    "先保留手動調整，再重新啟動 AoSorter，讀取裝置後重新估算。結束時會遺失未儲存的預覽。",
+    "Conservez vos modifications manuelles avant de relancer AoSorter. Relisez l’appareil et relancez l’estimation. Tout aperçu non enregistré sera perdu à la fermeture.",
+    "Сначала сохраните ручные изменения. Перезапустите AoSorter, прочитайте данные устройства и повторите оценку. При выходе несохранённый предварительный просмотр будет потерян.",
+    "Conserva los cambios manuales antes de reiniciar AoSorter. Vuelve a leer el dispositivo y repite la estimación. Al salir se perderán las vistas previas sin guardar.",
+    "Preserve os ajustes manuais antes de reiniciar o AoSorter. Leia o dispositivo e refaça a estimativa. As prévias não salvas serão perdidas ao sair.",
+    "직접 조정한 내용을 먼저 보관하세요. AoSorter를 재시작하고 기기를 읽은 뒤 다시 추정하세요. 종료 시 저장하지 않은 미리보기는 사라집니다.",
+    "手動での変更を保存してからAoSorterを再起動し、デバイスを読み込んで再度推定してください。終了すると未保存のプレビューは失われます。"
+  ],
+  "暂不授权": [
+    "Not now",
+    "暫不授權",
+    "Plus tard",
+    "Не сейчас",
+    "Ahora no",
+    "Agora não",
+    "나중에",
+    "今はしない"
+  ],
+  "打开系统设置并定位 AoSorter": [
+    "Open Settings & Show AoSorter",
+    "開啟系統設定並顯示 AoSorter",
+    "Ouvrir les réglages et afficher AoSorter",
+    "Открыть настройки и показать AoSorter",
+    "Abrir ajustes y mostrar AoSorter",
+    "Abrir ajustes e mostrar AoSorter",
+    "설정 열고 AoSorter 찾기",
+    "設定を開いてAoSorterを表示"
+  ],
+  "布局备份": [
+    "Layout backups",
+    "佈局備份",
+    "Sauvegardes de la disposition",
+    "Копии макета",
+    "Copias del diseño",
+    "Backups do layout",
+    "레이아웃 백업",
+    "配置のバックアップ"
+  ],
+  "返回整理": [
+    "Back to editor",
+    "返回整理",
+    "Retour à l’éditeur",
+    "К редактору",
+    "Volver al editor",
+    "Voltar ao editor",
+    "편집으로 돌아가기",
+    "編集に戻る"
+  ],
+  "自动备份保留": [
+    "Auto backups",
+    "自動備份保留",
+    "Sauvegardes auto",
+    "Автокопии",
+    "Copias automáticas",
+    "Backups automáticos",
+    "자동 백업 보관",
+    "自動バックアップの保持"
+  ],
+  "全部保留": [
+    "Keep all",
+    "全部保留",
+    "Tout garder",
+    "Хранить все",
+    "Guardar todas",
+    "Manter todos",
+    "모두 보관",
+    "すべて保持"
+  ],
+  "下次写入并核对成功后清理。手动、历史备份不自动删除。": [
+    "Cleanup runs after the next successful write and verification. Manual and legacy backups are kept.",
+    "下次寫入並核對成功後清理。手動與歷史備份不會自動刪除。",
+    "Nettoyage après la prochaine écriture vérifiée. Les sauvegardes manuelles et celles des anciennes versions sont conservées.",
+    "Очистка после следующей успешной записи и проверки. Копии, созданные вручную или в старых версиях, сохраняются.",
+    "La limpieza se hará tras la siguiente escritura verificada. Se conservan las copias manuales y las de versiones anteriores.",
+    "Limpeza após a próxima gravação e verificação bem-sucedidas. Backups manuais e de versões anteriores são mantidos.",
+    "다음 쓰기와 검증이 모두 성공하면 정리합니다. 수동 백업과 이전 버전의 백업은 자동으로 삭제하지 않습니다.",
+    "次回の書き込みと検証が成功した後に整理します。手動および旧バージョンのバックアップは自動削除しません。"
+  ],
+  "勾选旧备份": [
+    "Select older",
+    "勾選舊備份",
+    "Sélectionner les anciennes",
+    "Выбрать старые",
+    "Marcar antiguas",
+    "Marcar antigos",
+    "이전 백업 선택",
+    "古いものを選択"
+  ],
+  "恢复此备份…": [
+    "Restore this backup…",
+    "還原此備份…",
+    "Restaurer cette sauvegarde…",
+    "Восстановить из копии…",
+    "Restaurar esta copia…",
+    "Restaurar este backup…",
+    "이 백업 복원…",
+    "このバックアップを復元…"
+  ],
+  "最近 5 份": [
+    "Last 5",
+    "最近 5 份",
+    "5 dernières",
+    "Последние 5",
+    "Últimas 5",
+    "Últimos 5",
+    "최근 5개",
+    "最新5件"
+  ],
+  "最近 10 份": [
+    "Last 10",
+    "最近 10 份",
+    "10 dernières",
+    "Последние 10",
+    "Últimas 10",
+    "Últimos 10",
+    "최근 10개",
+    "最新10件"
+  ],
+  "最近 20 份": [
+    "Last 20",
+    "最近 20 份",
+    "20 dernières",
+    "Последние 20",
+    "Últimas 20",
+    "Últimos 20",
+    "최근 20개",
+    "最新20件"
+  ]
+}

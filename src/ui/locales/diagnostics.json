@@ -1,0 +1,232 @@
+{
+  "连接帮助": [
+    "Connection help",
+    "連線說明",
+    "Aide à la connexion",
+    "Помощь с подключением",
+    "Ayuda de conexión",
+    "Ajuda de ligação",
+    "연결 도움말",
+    "接続ガイド"
+  ],
+  "连接 iPhone": [
+    "Connect iPhone",
+    "連接 iPhone",
+    "Connecter l’iPhone",
+    "Подключение iPhone",
+    "Conectar iPhone",
+    "Ligar iPhone",
+    "iPhone 연결",
+    "iPhone を接続"
+  ],
+  "重试": [
+    "Retry",
+    "重試",
+    "Réessayer",
+    "Повторить",
+    "Reintentar",
+    "Tentar novamente",
+    "다시 시도",
+    "再試行"
+  ],
+  "读取设备失败": [
+    "Could not read the device",
+    "無法讀取裝置",
+    "Lecture impossible",
+    "Не удалось прочитать устройство",
+    "No se pudo leer el dispositivo",
+    "Falha na leitura",
+    "기기 읽기 실패",
+    "デバイスを読み取れません"
+  ],
+  "本地数据无法读写": [
+    "Local data unavailable",
+    "無法讀寫本機資料",
+    "Données locales indisponibles",
+    "Локальные данные недоступны",
+    "Datos locales no disponibles",
+    "Dados locais indisponíveis",
+    "로컬 데이터에 접근할 수 없음",
+    "ローカルデータにアクセスできません"
+  ],
+  "未找到 iPhone": [
+    "No iPhone found",
+    "找不到 iPhone",
+    "Aucun iPhone détecté",
+    "iPhone не найден",
+    "No se encontró un iPhone",
+    "iPhone não encontrado",
+    "iPhone을 찾을 수 없음",
+    "iPhone が見つかりません"
+  ],
+  "检测到多台设备，请只保留一台": [
+    "Multiple devices detected. Keep just one connected.",
+    "偵測到多部裝置，請只連接一部",
+    "Ne laissez qu’un appareil connecté",
+    "Оставьте подключённым одно устройство",
+    "Deja conectado un solo dispositivo",
+    "Ligue apenas um dispositivo",
+    "한 대만 연결하세요",
+    "接続は 1 台だけにしてください"
+  ],
+  "请先解锁 iPhone": [
+    "Unlock your iPhone first",
+    "請先解鎖 iPhone",
+    "Déverrouillez l’iPhone",
+    "Разблокируйте iPhone",
+    "Desbloquea el iPhone",
+    "Desbloqueie o iPhone",
+    "먼저 iPhone 잠금 해제",
+    "iPhone のロックを解除してください"
+  ],
+  "尚未获得 iPhone 的信任": [
+    "Trust this computer on your iPhone",
+    "請在 iPhone 上信任這部電腦",
+    "Autorisez cet ordinateur sur l’iPhone",
+    "Подтвердите доверие на iPhone",
+    "Autoriza el ordenador en el iPhone",
+    "Autorize o computador no iPhone",
+    "iPhone에서 컴퓨터를 신뢰하세요",
+    "iPhone でパソコンを信頼してください"
+  ],
+  "读取超时": [
+    "Read timed out",
+    "讀取逾時",
+    "Délai de lecture dépassé",
+    "Время чтения истекло",
+    "Tiempo de lectura agotado",
+    "Tempo de leitura esgotado",
+    "읽기 시간 초과",
+    "読み取りがタイムアウトしました"
+  ],
+  "设备连接已中断": [
+    "Device disconnected",
+    "裝置連線中斷",
+    "Appareil déconnecté",
+    "Устройство отключено",
+    "Dispositivo desconectado",
+    "Dispositivo desligado",
+    "연결 끊김",
+    "接続が切れました"
+  ],
+  "无法启动 iPhone 桌面服务": [
+    "iPhone Home Screen service could not start",
+    "無法啟動 iPhone 主畫面服務",
+    "Le service d’écran d’accueil ne démarre pas",
+    "Служба экрана «Домой» не запустилась",
+    "No se inició el servicio de pantalla de inicio",
+    "Falha no serviço do ecrã principal",
+    "홈 화면 서비스 시작 실패",
+    "ホーム画面サービスを起動できません"
+  ],
+  "设备访问被拒绝": [
+    "Device access denied",
+    "裝置拒絕存取",
+    "Accès à l’appareil refusé",
+    "Доступ к устройству запрещён",
+    "Acceso al dispositivo denegado",
+    "Acesso ao dispositivo negado",
+    "기기 접근 거부됨",
+    "アクセスが拒否されました"
+  ],
+  "未能读取应用清单，回收区可能不完整": [
+    "App list unavailable. Shelf may be incomplete.",
+    "無法讀取 App 清單，回收區可能不完整",
+    "Liste des apps indisponible. Réserve incomplète.",
+    "Список приложений недоступен. Полка может быть неполной.",
+    "No se leyó la lista de apps. La bandeja puede estar incompleta.",
+    "Sem lista de apps. A bandeja pode estar incompleta.",
+    "앱 목록을 읽지 못해 보관함이 불완전할 수 있습니다",
+    "アプリ一覧を取得できず、一部が非表示の可能性があります"
+  ],
+  "首次连接请用 USB，解锁并信任电脑。无线设置见「连接帮助」。": [
+    "First connection: use USB, unlock and trust this computer. See Connection help for Wi-Fi.",
+    "首次請用 USB，解鎖並信任電腦。Wi-Fi 設定見連線說明。",
+    "Première connexion par USB. Déverrouillez et autorisez l’ordinateur. Voir l’aide pour le Wi-Fi.",
+    "Сначала подключите по USB, разблокируйте и подтвердите доверие. Wi-Fi см. в справке.",
+    "Usa USB primero, desbloquea y confía en el ordenador. Consulta la ayuda para Wi-Fi.",
+    "Use USB primeiro, desbloqueie e autorize o computador. Consulte a ajuda para Wi-Fi.",
+    "처음에는 USB로 연결하고 잠금 해제 후 신뢰하세요. Wi-Fi는 연결 도움말을 참조하세요.",
+    "初回は USB で接続し、ロックを解除して信頼してください。Wi-Fi は接続ガイドへ。"
+  ],
+  "用数据线连接一台 iPhone，解锁并保持亮屏。在电脑和手机上确认信任，输入手机锁屏密码。": [
+    "Connect one iPhone by USB. Keep it unlocked. Confirm Trust on both devices and enter the passcode on the phone.",
+    "用 USB 連接一部 iPhone，保持解鎖，在兩端確認信任並在手機輸入密碼。",
+    "Branchez un iPhone en USB. Gardez-le déverrouillé, confirmez la confiance des deux côtés et saisissez le code sur l’iPhone.",
+    "Подключите один iPhone по USB. Разблокируйте его, подтвердите доверие на обоих устройствах и введите код на телефоне.",
+    "Conecta un iPhone por USB. Déjalo desbloqueado, confirma la confianza en ambos e introduce el código en el teléfono.",
+    "Ligue um iPhone por USB. Mantenha-o desbloqueado, confirme a confiança nos dois dispositivos e insira o código no iPhone.",
+    "iPhone 한 대를 USB로 연결하고 잠금 해제 상태에서 양쪽 모두 신뢰를 누른 뒤 iPhone에 암호를 입력하세요.",
+    "iPhone 1 台を USB 接続し、ロックを解除したまま双方で信頼を選び、iPhone にパスコードを入力します。"
+  ],
+  "在访达侧边栏选择 iPhone → 通用，勾选「接入 Wi-Fi 时显示此 iPhone」，点击「应用」。两台设备连接同一 Wi-Fi 后再拔线。": [
+    "In Finder, select iPhone → General → Show this iPhone when on Wi-Fi. Click Apply. Join the same Wi-Fi before unplugging.",
+    "在 Finder 選 iPhone → 一般，勾選「連上 Wi-Fi 時顯示此 iPhone」，按「套用」。兩端連同一 Wi-Fi 再拔線。",
+    "Finder → iPhone → Général. Cochez Afficher cet iPhone en Wi-Fi, puis Appliquer. Utilisez le même Wi-Fi avant de débrancher.",
+    "В Finder выберите iPhone → Основные → Показывать этот iPhone при подключении к Wi-Fi. Нажмите «Применить». До отключения кабеля подключитесь к одной сети.",
+    "Finder → iPhone → General → Mostrar este iPhone al estar en Wi-Fi. Pulsa Aplicar. Usa la misma red antes de desconectar.",
+    "Finder → iPhone → Geral → Mostrar este iPhone em Wi-Fi. Clique em Aplicar. Use a mesma rede antes de desligar o cabo.",
+    "Finder → iPhone → 일반에서 Wi-Fi 연결 시 이 iPhone 보기를 켜고 적용하세요. 같은 Wi-Fi에 연결 후 케이블을 빼세요.",
+    "Finder → iPhone → 一般で「Wi-Fi がオンのときにこの iPhone を表示」を選択して適用。同じ Wi-Fi に接続してからケーブルを外します。"
+  ],
+  "在 Apple 设备或 iTunes 中开启 Wi-Fi 同步并应用。电脑和手机连接同一 Wi-Fi 后再拔线。": [
+    "Enable Wi-Fi sync in Apple Devices or iTunes and apply. Join the same Wi-Fi before unplugging.",
+    "在 Apple 裝置或 iTunes 開啟 Wi-Fi 同步並套用，連到同一網路後拔線。",
+    "Activez et appliquez la synchro Wi-Fi dans Appareils Apple ou iTunes. Utilisez le même réseau avant de débrancher.",
+    "Включите и примените синхронизацию по Wi-Fi в «Устройствах Apple» или iTunes. Подключитесь к одной сети до отключения кабеля.",
+    "Activa y aplica la sincronización Wi-Fi en Dispositivos Apple o iTunes. Usa la misma red antes de desconectar.",
+    "Ative e aplique a sincronização Wi-Fi em Dispositivos Apple ou iTunes. Use a mesma rede antes de desligar.",
+    "Apple 기기 또는 iTunes에서 Wi-Fi 동기화를 적용하고 같은 네트워크 연결 후 분리하세요.",
+    "Apple デバイスまたは iTunes で Wi-Fi 同期を適用。同じネットワークに接続してからケーブルを外します。"
+  ],
+  "确认访达能看到 iPhone，退出主屏幕编辑，再拔插数据线。仍失败时重启手机和 Mac。": [
+    "Check that Finder sees your iPhone. Exit Home Screen editing and reconnect USB. If needed, restart iPhone and Mac.",
+    "確認 Finder 看得到 iPhone，退出主畫面編輯並重接 USB。仍失敗請重啟手機和 Mac。",
+    "Vérifiez l’iPhone dans Finder. Quittez l’édition de l’écran d’accueil et rebranchez le câble. Au besoin, redémarrez les deux appareils.",
+    "Проверьте iPhone в Finder. Завершите правку экрана «Домой» и переподключите USB. При необходимости перезапустите iPhone и Mac.",
+    "Comprueba el iPhone en Finder. Sal de la edición de inicio y reconecta el USB. Si falla, reinicia ambos.",
+    "Confirme o iPhone no Finder. Saia da edição do ecrã e volte a ligar o USB. Se necessário, reinicie ambos.",
+    "Finder에서 iPhone을 확인하고 홈 화면 편집 종료 후 USB를 다시 연결하세요. 필요시 둘 다 재시동하세요.",
+    "Finder で iPhone を確認し、ホーム画面の編集を終了して USB を接続し直します。必要なら両方を再起動します。"
+  ],
+  "在 Apple 设备或 iTunes 中确认能看到手机。检查 Apple Mobile Device Service 是否运行，缺失时修复或重新安装 Apple 设备。": [
+    "Check for your phone in Apple Devices or iTunes. Check Apple Mobile Device Service. If missing, repair or reinstall Apple Devices.",
+    "確認 Apple 裝置或 iTunes 能看到手機。檢查 Apple Mobile Device Service，缺少時修復或重裝 Apple 裝置。",
+    "Vérifiez l’iPhone dans Appareils Apple ou iTunes et le service Apple Mobile Device Service. Si absent, réparez ou réinstallez Appareils Apple.",
+    "Проверьте iPhone в «Устройствах Apple» или iTunes и службу Apple Mobile Device Service. Если её нет, восстановите или переустановите «Устройства Apple».",
+    "Comprueba el iPhone en Dispositivos Apple o iTunes y Apple Mobile Device Service. Si falta, repara o reinstala Dispositivos Apple.",
+    "Confira o iPhone em Dispositivos Apple ou iTunes e o Apple Mobile Device Service. Se faltar, repare ou reinstale Dispositivos Apple.",
+    "Apple 기기 또는 iTunes에서 iPhone과 Apple Mobile Device Service를 확인하고 서비스가 없으면 Apple 기기를 복구하거나 다시 설치하세요.",
+    "Apple デバイスか iTunes で iPhone を確認。Apple Mobile Device Service がない場合は Apple デバイスを修復か再インストールします。"
+  ],
+  "退出其他 AoSorter 窗口，检查用户目录的写入权限和剩余空间。请保留原数据，仍失败时联系支持。": [
+    "Close other AoSorter windows. Check home folder permissions and free space. Keep your files and contact support if needed.",
+    "關閉其他 AoSorter 視窗，檢查使用者目錄權限和空間。保留原檔，仍失敗請聯絡支援。",
+    "Fermez les autres fenêtres AoSorter. Vérifiez les droits du dossier personnel et l’espace libre. Conservez les fichiers et contactez l’assistance si besoin.",
+    "Закройте другие окна AoSorter. Проверьте права домашней папки и свободное место. Сохраните файлы и обратитесь в поддержку.",
+    "Cierra otras ventanas. Comprueba permisos y espacio en la carpeta de usuario. Conserva los archivos y contacta con soporte si persiste.",
+    "Feche outras janelas. Verifique permissões e espaço na pasta pessoal. Preserve os ficheiros e contacte o suporte se necessário.",
+    "다른 창을 닫고 사용자 폴더 권한과 공간을 확인하세요. 파일은 보관하고 필요시 지원팀에 문의하세요.",
+    "ほかのウインドウを閉じ、ユーザフォルダの権限と空き容量を確認してください。ファイルは保持し、必要ならサポートに連絡してください。"
+  ],
+  "已进入安全模式，只能试排示例。修复后重试，原设置和备份不会被覆盖。": [
+    "Safe mode only allows sample previews. Retry after fixing access. Your settings and backups stay untouched.",
+    "安全模式只能預覽範例。修復後重試，原設定與備份不會被覆寫。",
+    "Mode sans échec limité aux exemples. Réessayez après réparation. Réglages et sauvegardes préservés.",
+    "Безопасный режим доступен только для примера. Повторите после исправления. Настройки и копии сохранятся.",
+    "El modo seguro solo permite ejemplos. Reintenta tras la reparación. Se conservan ajustes y copias.",
+    "Modo seguro apenas para exemplos. Tente após a reparação. Definições e cópias preservadas.",
+    "안전 모드에서는 예시만 가능합니다. 복구 후 다시 시도하세요. 설정과 백업은 유지됩니다.",
+    "セーフモードではサンプルのみ利用できます。修復後に再試行してください。設定とバックアップは保持されます。"
+  ],
+  "选择与连接方式一致的 USB 或 Wi-Fi，再读取设备。重新读取会替换当前预览。": [
+    "Select USB or Wi-Fi to match your connection, then read again. This replaces the preview.",
+    "依連線選 USB 或 Wi-Fi 再讀取，會取代目前預覽。",
+    "Choisissez USB ou Wi-Fi puis relisez l’appareil. L’aperçu sera remplacé.",
+    "Выберите USB или Wi-Fi и повторите чтение. Текущий просмотр заменится.",
+    "Elige USB o Wi-Fi y vuelve a leer. Se sustituirá la vista previa.",
+    "Selecione USB ou Wi-Fi e leia novamente. A pré-visualização será substituída.",
+    "USB 또는 Wi-Fi 선택 후 다시 읽으세요. 미리보기가 교체됩니다.",
+    "接続に合わせ USB または Wi-Fi を選び再読込してください。プレビューは置き換わります。"
+  ]
+}

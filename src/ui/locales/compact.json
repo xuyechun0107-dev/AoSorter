@@ -1,0 +1,67 @@
+{
+  "精简分类": ["Compact", "精簡分類", "Simplifiée", "Кратко", "Simple", "Simples", "간편 분류", "大分類"],
+  "详细分类": ["Detailed", "詳細分類", "Détaillée", "Подробно", "Detallada", "Detalhada", "상세 분류", "詳細分類"],
+  "社交通讯": ["Social & Chat", "社交通訊", "Réseaux et chat", "Связь и соцсети", "Redes y chat", "Redes e chat", "소셜 및 소통", "SNS・連絡"],
+  "影音娱乐": ["Entertainment", "影音娛樂", "Divertissement", "Развлечения", "Ocio y medios", "Entretenimento", "미디어 및 오락", "エンタメ"],
+  "工作效率": ["Productivity", "工作效率", "Productivité", "Работа", "Productividad", "Produtividade", "생산성", "仕事効率化"],
+  "阅读学习": ["Books & Study", "閱讀學習", "Lecture et étude", "Чтение и учёба", "Leer y estudiar", "Leitura e estudo", "독서 및 학습", "読書・学習"],
+  "购物消费": ["Shopping", "購物消費", "Achats", "Покупки", "Compras", "Compras", "쇼핑", "ショッピング"],
+  "财务金融": ["Finance", "財務金融", "Finances", "Финансы", "Finanzas", "Finanças", "금융", "ファイナンス"],
+  "生活服务": ["Daily Life", "生活服務", "Vie quotidienne", "На каждый день", "Vida diaria", "Dia a dia", "생활 서비스", "暮らし"],
+  "实用工具": ["Utilities", "工具程式", "Utilitaires", "Утилиты", "Utilidades", "Utilitários", "유틸리티", "ユーティリティ"],
+  "★ 常用优先直达，同类可在一屏排多行。": [
+    "★ Favorites stay in easy reach. One category can span several rows per page.",
+    "★ 常用 App 優先顯示在資料夾外，同類可在一頁排多列。",
+    "★ Les favoris restent accessibles. Une catégorie peut occuper plusieurs lignes par page.",
+    "★ Избранное всегда под рукой. Категория может занимать несколько рядов на одном экране.",
+    "★ Las favoritas quedan a mano. Una categoría puede ocupar varias filas por página.",
+    "★ Os favoritos ficam à mão. Uma categoria pode ocupar várias linhas por página.",
+    "★ 즐겨찾기를 폴더 밖에 우선 배치합니다. 한 화면에 같은 분류를 여러 줄로 배치할 수 있습니다.",
+    "★ よく使うアプリは優先してフォルダの外に配置します。同じカテゴリを1画面に複数行並べられます。"
+  ],
+  "用 App Store 补全": ["Fill in from App Store", "從 App Store 補齊", "Compléter via l’App Store", "Дополнить из App Store", "Completar con App Store", "Completar pela App Store", "App Store에서 보완", "App Store で補完"],
+  "向 Apple 查询 {0} 款应用？": ["Look up {0} apps with Apple?", "向 Apple 查詢 {0} 個 App？", "Rechercher ces apps auprès d’Apple ({0}) ?", "Запросить данные приложений у Apple ({0})?", "¿Consultar estas apps con Apple ({0})?", "Consultar estes apps na Apple ({0})?", "Apple에 앱 {0}개의 정보를 요청할까요?", "{0}個のアプリについて Apple に問い合わせますか？"],
+  "仅发送待确认或未识别应用的标识符，查询中国和美国商店。Apple 可据此知道这些应用。匹配的分类在本机缓存 30 天，不发送设备信息、桌面布局或使用记录。": [
+    "Only identifiers for unrecognized apps and apps awaiting review are sent to the Chinese and US stores. Apple can identify these apps. Matching categories are cached locally for 30 days. No device details, Home Screen layout or usage history are sent.",
+    "只將待確認或無法辨識的 App 識別碼傳送至中國和美國商店查詢。Apple 可藉此得知有哪些 App。符合的分類會在本機快取 30 天。裝置資訊、主畫面配置和使用記錄都不會傳送。",
+    "Seuls les identifiants des apps à vérifier ou non reconnues sont envoyés aux boutiques chinoise et américaine. Apple peut ainsi identifier ces apps. Les catégories trouvées sont conservées en cache local pendant 30 jours. Aucune information sur l’appareil, la disposition de l’écran d’accueil ou l’historique d’utilisation n’est envoyée.",
+    "В магазины Китая и США отправляются только идентификаторы нераспознанных приложений и тех, что требуют проверки. Apple может определить, какие это приложения. Найденные категории хранятся в локальном кеше 30 дней. Сведения об устройстве, раскладка экрана «Домой» и история использования не отправляются.",
+    "Solo se envían a las tiendas de China y EE. UU. los identificadores de las apps sin reconocer o pendientes de revisión. Apple puede identificar estas apps. Las categorías encontradas se guardan en la caché local durante 30 días. No se envían datos del dispositivo, la disposición de la pantalla de inicio ni el historial de uso.",
+    "Apenas os identificadores dos apps não reconhecidos ou pendentes de revisão são enviados às lojas da China e dos EUA. A Apple pode identificar esses apps. As categorias encontradas ficam no cache local por 30 dias. Dados do dispositivo, layout da Tela de Início e histórico de uso não são enviados.",
+    "미확인 앱과 검토가 필요한 앱의 식별자만 중국 및 미국 스토어에 전송합니다. Apple은 이를 통해 어떤 앱인지 알 수 있습니다. 일치하는 분류는 이 컴퓨터에 30일간 캐시됩니다. 기기 정보, 홈 화면 배치, 사용 기록은 전송하지 않습니다.",
+    "確認が必要なアプリと未識別のアプリの識別子のみを中国と米国のストアに送信します。Apple はこれらのアプリを特定できます。一致したカテゴリはこのコンピュータに30日間キャッシュされます。デバイス情報、ホーム画面の配置、使用履歴は送信されません。"
+  ],
+  "正在查询 App Store…": ["Checking the App Store…", "正在查詢 App Store…", "Recherche dans l’App Store…", "Запрос в App Store…", "Consultando App Store…", "Consultando a App Store…", "App Store 조회 중…", "App Store に問い合わせ中…"],
+  "已从商店补全 {0} 款，保留原分类 {1} 款": [
+    "{0} updated from the store · {1} unchanged",
+    "已從商店補齊 {0} 個，保留原分類 {1} 個",
+    "{0} via l’App Store · {1} sans changement",
+    "Из магазина обновлено {0} · Без изменений {1}",
+    "{0} actualizadas desde la tienda · {1} sin cambios",
+    "{0} atualizados pela loja · {1} sem alterações",
+    "스토어에서 {0}개 보완 · 기존 분류 유지 {1}개",
+    "ストアから{0}件を補完、{1}件は元の分類を維持"
+  ],
+  "商店连接失败，请稍后再试": [
+    "Couldn’t connect to the store. Try again later.",
+    "無法連線至商店，請稍後再試。",
+    "Connexion à l’App Store impossible. Réessayez plus tard.",
+    "Не удалось подключиться к магазину. Повторите попытку позже.",
+    "No se pudo conectar con la tienda. Inténtalo más tarde.",
+    "Não foi possível conectar à loja. Tente novamente mais tarde.",
+    "스토어에 연결할 수 없습니다. 나중에 다시 시도하세요.",
+    "ストアに接続できません。しばらくしてからもう一度お試しください。"
+  ],
+  "分类缓存未保存": ["Category cache not saved", "分類快取未儲存", "Cache des catégories non enregistré", "Кеш категорий не сохранён", "No se guardó la caché de categorías", "O cache de categorias não foi salvo", "분류 캐시가 저장되지 않았습니다", "カテゴリのキャッシュを保存できませんでした"],
+  "无需补全": ["No missing categories", "無需補齊", "Rien à compléter", "Всё заполнено", "Nada que completar", "Nada a completar", "보완할 항목 없음", "補完は不要です"],
+  "含文件夹内应用，待确认的建议也会参与排版。": [
+    "Includes apps in folders. The layout also uses suggested categories awaiting review.",
+    "包含資料夾內的 App，排版也會採用待確認的分類建議。",
+    "Les apps des dossiers sont incluses. Les suggestions à vérifier sont aussi prises en compte.",
+    "Учтены приложения в папках. При размещении также используются неподтверждённые категории.",
+    "Incluye las apps de las carpetas. También se usan las categorías sugeridas pendientes de revisión.",
+    "Inclui apps em pastas. O layout também usa as categorias sugeridas que aguardam revisão.",
+    "폴더 안의 앱도 포함됩니다. 배치 시 아직 확인하지 않은 추천 분류도 사용합니다.",
+    "フォルダ内のアプリも含みます。確認前の分類候補も配置に使用します。"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+ "锁定第 {0} 屏":["Lock page {0}","鎖定第 {0} 屏","Verrouiller la page {0}","Закрепить экран {0}","Bloquear página {0}","Bloquear página {0}","{0}페이지 잠금","{0}ページをロック"],
+ "解锁第 {0} 屏":["Unlock page {0}","解鎖第 {0} 屏","Déverrouiller la page {0}","Открепить экран {0}","Desbloquear página {0}","Desbloquear página {0}","{0}페이지 잠금 해제","{0}ページのロック解除"],
+ "请先解锁此屏":["Unlock this page first","請先解鎖此屏","Déverrouillez cette page","Сначала открепите экран","Desbloquea esta página primero","Desbloqueie esta página primeiro","먼저 페이지 잠금을 해제하세요","先にロックを解除してください"],
+ "已锁定第 {0} 屏，重新生成时保持不变":["Page {0} locked for future previews","已鎖定第 {0} 屏，重新產生時保持不變","Page {0} verrouillée pour les aperçus","Экран {0} закреплён при перестроении","Página {0} bloqueada al reorganizar","Página {0} bloqueada ao reorganizar","재정렬 시 {0}페이지 유지","再整理時に{0}ページを維持します"],
+ "已解锁第 {0} 屏":["Page {0} unlocked","已解鎖第 {0} 屏","Page {0} déverrouillée","Экран {0} откреплён","Página {0} desbloqueada","Página {0} desbloqueada","{0}페이지 잠금 해제됨","{0}ページのロックを解除しました"],
+ "没有足够的图标保留锁定页码，请先解锁":["Not enough icons to keep the page number. Unlock first.","沒有足夠的圖示保留鎖定頁碼，請先解鎖","Pas assez d’icônes. Déverrouillez la page.","Недостаточно значков. Открепите экран.","Faltan iconos. Desbloquea la página.","Faltam ícones. Desbloqueie a página.","아이콘 부족으로 잠금 해제가 필요합니다","アイコンが足りません。ロックを解除してください"]
+}

@@ -1,0 +1,244 @@
+{
+ "无法确认 iPad 桌面规格，请重新读取": [
+  "Could not read the iPad grid. Read the device again.",
+  "無法確認 iPad 桌面規格，請重新讀取",
+  "Impossible de lire la grille de l’iPad. Réessayez.",
+  "Не удалось прочитать сетку iPad. Повторите чтение.",
+  "No se pudo leer la cuadrícula del iPad. Vuelve a intentarlo.",
+  "Não foi possível ler a grade do iPad. Tente novamente.",
+  "iPad 격자를 확인할 수 없습니다. 다시 읽어 주세요.",
+  "iPad の配置を確認できません。再度読み込んでください。"
+ ],
+ "小组件按设备网格预览，空位可拖入图标。": [
+  "Widgets use the device grid. Drag icons to free slots.",
+  "小工具依裝置網格預覽，空位可拖入圖示。",
+  "Faites glisser les icônes dans les cases libres de la grille.",
+  "Перетащите значки в свободные ячейки сетки.",
+  "Arrastra iconos a las celdas libres de la cuadrícula.",
+  "Arraste ícones para as células livres da grade.",
+  "기기 격자의 빈자리에 아이콘을 놓으세요.",
+  "端末のグリッドの空きにアイコンを移動できます。"
+ ],
+ "左夹右四": [
+  "Folder + 4",
+  "左夾右四",
+  "Dossier + 4",
+  "Папка + 4",
+  "Carpeta + 4",
+  "Pasta + 4",
+  "폴더 + 4",
+  "フォルダ＋4"
+ ],
+ "左侧文件夹，右侧四个应用，常用优先。": [
+  "Folder on the left, four apps on the right. Favorites first.",
+  "左側資料夾，右側四個 App，常用優先。",
+  "Dossier à gauche et quatre apps à droite, favoris en priorité.",
+  "Слева папка, справа четыре приложения. Сначала избранные.",
+  "Carpeta a la izquierda y cuatro apps a la derecha. Favoritos primero.",
+  "Pasta à esquerda e quatro apps à direita. Favoritos primeiro.",
+  "왼쪽 폴더와 오른쪽 앱 4개. 즐겨찾기 우선.",
+  "左にフォルダ、右に4個のアプリ。よく使う順に配置。"
+ ],
+ "左边一夹一图，右边一夹两图。两个以上常用优先放右边。": [
+  "Folder + 1 on the left, folder + 2 on the right. Categories with two favorites take priority on the right.",
+  "左邊一夾一圖，右邊一夾兩圖。兩個以上常用優先放右邊。",
+  "Dossier + 1 à gauche, dossier + 2 à droite. Priorité à droite dès deux favoris.",
+  "Слева папка + 1, справа папка + 2. Категории с двумя избранными идут вправо.",
+  "Carpeta + 1 a la izquierda, carpeta + 2 a la derecha. Se priorizan dos favoritos a la derecha.",
+  "Pasta + 1 à esquerda, pasta + 2 à direita. Prioridade à direita para dois favoritos.",
+  "왼쪽은 폴더 + 1개, 오른쪽은 폴더 + 2개입니다. 즐겨찾기가 2개 이상이면 오른쪽에 우선 배치합니다.",
+  "左はフォルダ＋1個、右はフォルダ＋2個。よく使うアプリが2個以上なら右を優先します。"
+ ],
+ "四个常用可独占一行。": [
+  "Four favorites can fill a row.",
+  "四個常用可獨佔一列。",
+  "Quatre favoris peuvent occuper une ligne.",
+  "Четыре избранных приложения могут занять строку.",
+  "Cuatro favoritos pueden ocupar una fila.",
+  "Quatro favoritos podem ocupar uma linha.",
+  "즐겨찾기 4개로 한 줄을 채울 수 있습니다.",
+  "よく使う4個で1行にできます。"
+ ],
+ "备忘录文件夹": [
+  "Notes folder",
+  "備忘錄檔案夾",
+  "Dossier de notes",
+  "Папка заметок",
+  "Carpeta de notas",
+  "Pasta de notas",
+  "메모 폴더",
+  "メモフォルダ"
+ ],
+ "日期与时间": [
+  "Date & time",
+  "日期與時間",
+  "Date et heure",
+  "Дата и время",
+  "Fecha y hora",
+  "Data e hora",
+  "날짜 및 시간",
+  "日付と時刻"
+ ],
+ "照片回忆": [
+  "Memories",
+  "照片回憶",
+  "Souvenirs",
+  "Воспоминания",
+  "Recuerdos",
+  "Memórias",
+  "추억",
+  "メモリー"
+ ],
+ "接下来的日程": [
+  "Up next",
+  "接下來的行程",
+  "À suivre",
+  "Ближайшие события",
+  "Próximos eventos",
+  "Próximos eventos",
+  "다음 일정",
+  "次の予定"
+ ],
+ "移入回收区": [
+  "Move to shelf",
+  "移入回收區",
+  "Déplacer vers la réserve",
+  "Переместить на полку",
+  "Mover al estante",
+  "Mover para a prateleira",
+  "보관함으로 이동",
+  "シェルフに移動"
+ ],
+ "移出堆栈": [
+  "Remove from stack",
+  "移出堆疊",
+  "Retirer de la pile",
+  "Убрать из стопки",
+  "Quitar de la pila",
+  "Remover da pilha",
+  "스택에서 제거",
+  "スタックから削除"
+ ],
+ "删除堆栈": [
+  "Delete stack",
+  "刪除堆疊",
+  "Supprimer la pile",
+  "Удалить стопку",
+  "Eliminar pila",
+  "Excluir pilha",
+  "스택 삭제",
+  "スタックを削除"
+ ],
+ "删除组件": [
+  "Delete widget",
+  "刪除小工具",
+  "Supprimer le widget",
+  "Удалить виджет",
+  "Eliminar widget",
+  "Excluir widget",
+  "위젯 삭제",
+  "ウィジェットを削除"
+ ],
+ "已从桌面移除": [
+  "Removed from Home Screen",
+  "已從主畫面移除",
+  "Retiré de l’écran d’accueil",
+  "Убрано с экрана «Домой»",
+  "Eliminado de la pantalla de inicio",
+  "Removido da tela de início",
+  "홈 화면에서 제거됨",
+  "ホーム画面から削除しました"
+ ],
+ "回收区保留配置。删除只移除桌面组件，不卸载应用。": [
+  "The shelf keeps widget settings on this computer. Deleting a widget keeps the app installed.",
+  "回收區在本機保留設定。刪除小工具不會解除安裝 App。",
+  "Les réglages sont conservés dans la réserve locale. Supprimer le widget conserve l’app.",
+  "Полка хранит настройки на этом компьютере. Удаление виджета сохраняет приложение.",
+  "El estante local guarda los ajustes. Eliminar el widget conserva la app.",
+  "A prateleira local guarda os ajustes. Excluir o widget mantém o app instalado.",
+  "보관함은 이 컴퓨터에 설정을 저장합니다. 위젯을 삭제해도 앱은 유지됩니다.",
+  "シェルフはこの端末に設定を保存します。ウィジェットを削除してもアプリは残ります。"
+ ],
+ "组件暂存未完成，请重新读取": [
+  "Read again to verify the widget shelf.",
+  "請重新讀取以確認小工具暫存。",
+  "Relisez l’appareil pour vérifier la réserve.",
+  "Повторите чтение для проверки полки.",
+  "Vuelve a leer para verificar el estante.",
+  "Leia novamente para verificar a prateleira.",
+  "다시 읽어 보관함을 확인하세요.",
+  "再度読み込んでシェルフを確認してください。"
+ ],
+ "组件移入回收区 {0} 个，删除 {1} 个，放回 {2} 个，移出堆栈 {3} 项。不卸载应用。": [
+  "Widgets shelved: {0}, deleted: {1}, restored: {2}. Stack entries removed: {3}. Apps stay installed.",
+  "小工具暫存 {0} 個，刪除 {1} 個，放回 {2} 個，移出堆疊 {3} 項。保留 App。",
+  "Widgets mis en réserve : {0}, supprimés : {1}, restaurés : {2}. Éléments retirés des piles : {3}. Apps conservées.",
+  "На полку: {0}, удалено: {1}, возвращено: {2}, из стопок убрано: {3}. Приложения сохраняются.",
+  "Widgets guardados: {0}, eliminados: {1}, restaurados: {2}. Elementos retirados de pilas: {3}. Se conservan las apps.",
+  "Widgets guardados: {0}, excluídos: {1}, restaurados: {2}. Itens removidos das pilhas: {3}. Apps mantidos.",
+  "보관 {0}개, 삭제 {1}개, 복원 {2}개, 스택에서 제거 {3}개. 앱은 유지됩니다.",
+  "保管 {0} 件、削除 {1} 件、復元 {2} 件、スタックから削除 {3} 件。アプリは残ります。"
+ ],
+ "保留当前新增图标，附在备份末尾。请核对后恢复。": [
+  "Extra icons are kept on new pages at the end. Review before restoring.",
+  "新增圖示保留在備份末尾。請核對後回復。",
+  "Les icônes ajoutées restent à la fin. Vérifiez avant de restaurer.",
+  "Новые значки добавлены в конец. Проверьте перед восстановлением.",
+  "Se conservan los iconos nuevos al final. Revisa antes de restaurar.",
+  "Novos ícones ficam no final. Confira antes de restaurar.",
+  "추가 아이콘은 끝에 유지됩니다. 확인 후 복원하세요.",
+  "追加アイコンを末尾に残します。確認してから復元してください。"
+ ],
+ "末尾新增 {0} 个图标、{1} 个组件。请核对后恢复。": [
+  "Added {0} icons and {1} widgets at the end. Review before restoring.",
+  "末尾新增 {0} 個圖示、{1} 個小工具。請核對後回復。",
+  "Ajouts à la fin : {0} icônes et {1} widgets. Vérifiez avant de restaurer.",
+  "В конце добавлено значков: {0}, виджетов: {1}. Проверьте перед восстановлением.",
+  "Se añadieron {0} iconos y {1} widgets al final. Revisa antes de restaurar.",
+  "Foram adicionados {0} ícones e {1} widgets no final. Confira antes de restaurar.",
+  "끝에 아이콘 {0}개와 위젯 {1}개를 추가했습니다. 복원 전에 확인하세요.",
+  "末尾にアイコン {0} 個とウィジェット {1} 個を追加しました。復元前に確認してください。"
+ ],
+ "已跳过 {0} 个缺失项，后续图标已前移。": [
+  "Skipped {0} missing items and moved the remaining icons forward. ",
+  "已略過 {0} 個缺失項目，後續圖示已前移。",
+  "{0} éléments absents ignorés. Les icônes suivantes ont été avancées. ",
+  "Пропущено элементов: {0}. Остальные значки сдвинуты вперёд. ",
+  "Se omitieron {0} elementos ausentes y se adelantaron los iconos siguientes. ",
+  "{0} itens ausentes foram ignorados e os ícones seguintes foram adiantados. ",
+  "없는 항목 {0}개를 건너뛰고 나머지 아이콘을 앞으로 옮겼습니다. ",
+  "見つからない項目を {0} 件スキップし、後続のアイコンを詰めました。"
+ ],
+ "检测到多台设备，请按名称选择后读取": ["Select a device by name, then read it.","偵測到多台裝置，請依名稱選擇後讀取","Choisissez un appareil par son nom avant la lecture.","Выберите устройство по имени перед чтением.","Selecciona el dispositivo por nombre antes de leerlo.","Selecione o dispositivo pelo nome antes de ler.","이름으로 기기를 선택한 후 읽으세요.","デバイス名を選んでから読み込んでください。"],
+ "↻ 刷新设备": ["↻ Refresh","↻ 重新整理","↻ Actualiser","↻ Обновить","↻ Actualizar","↻ Atualizar","↻ 새로고침","↻ 更新"],
+ "需手动隐藏": [
+  "Hide manually",
+  "需手動隱藏",
+  "À masquer",
+  "Скрыть вручную",
+  "Ocultar a mano",
+  "Ocultar à mão",
+  "직접 숨기기",
+  "手動で非表示"
+ ],
+ "写入后请在设备上打开「需手动隐藏」，逐个选择「从主屏幕移除」。": [
+  "After writing, open “Hide manually” on the device and choose “Remove from Home Screen” for each app.",
+  "寫入後請在裝置上打開「需手動隱藏」，逐一選擇「從主畫面移除」。",
+  "Après écriture, ouvrez « À masquer » et retirez chaque app de l’écran d’accueil.",
+  "После записи откройте «Скрыть вручную» и уберите каждое приложение с экрана «Домой».",
+  "Tras escribir, abre «Ocultar a mano» y quita cada app de la pantalla de inicio.",
+  "Após gravar, abra “Ocultar à mão” e remova cada app da Tela de Início.",
+  "적용 후 기기의 ‘직접 숨기기’에서 각 앱을 홈 화면에서 제거하세요.",
+  "書き込み後、端末の「手動で非表示」を開き、各アプリをホーム画面から取り除いてください。"
+ ],
+ "请重新生成预览，核对「需手动隐藏」文件夹。": [
+  "Generate a new preview and check “Hide manually”.",
+  "請重新產生預覽，核對「需手動隱藏」。",
+  "Regénérez l’aperçu et vérifiez « À masquer ».",
+  "Обновите просмотр и проверьте «Скрыть вручную».",
+  "Genera otra vista previa y revisa «Ocultar a mano».",
+  "Gere outra prévia e confira “Ocultar à mão”.",
+  "미리보기를 다시 생성하고 ‘직접 숨기기’를 확인하세요.",
+  "プレビューを再作成し「手動で非表示」を確認してください。"
+ ]
+}

@@ -1,0 +1,102 @@
+{
+  "App Store 自动补全": [
+    "Auto-fill from App Store",
+    "從 App Store 自動補齊",
+    "Complétion via l’App Store",
+    "Автозаполнение из App Store",
+    "Autocompletar con App Store",
+    "Autocompletar via App Store",
+    "App Store에서 자동 보완",
+    "App Store で自動補完"
+  ],
+  "为这台 iPhone 开启 App Store 自动补全？": [
+    "Auto-fill categories from the App Store for this iPhone?",
+    "要為這部 iPhone 開啟 App Store 自動補齊嗎？",
+    "Compléter automatiquement les catégories via l’App Store pour cet iPhone ?",
+    "Автоматически дополнять категории из App Store для этого iPhone?",
+    "¿Completar automáticamente las categorías de este iPhone con el App Store?",
+    "Preencher automaticamente as categorias deste iPhone pela App Store?",
+    "이 iPhone에서 App Store를 통해 앱 분류를 자동으로 보완할까요?",
+    "この iPhone で App Store によるカテゴリの自動補完をオンにしますか？"
+  ],
+  "每次读取这台 iPhone 时，仅将桌面上待确认或未识别应用的标识符发送给 Apple，查询中国和美国商店。Apple 可据此知道这些应用。手动指定的分类会保留。匹配结果在本机缓存 30 天。可随时在「应用分类」中关闭。": [
+    "Each time you read this iPhone, AoSorter sends Apple only the identifiers of Home Screen apps marked Review or Unknown to check the Chinese and US stores. Apple can tell which apps these are. Your manual categories stay unchanged. Matches are cached on this computer for 30 days. You can turn this off anytime in App categories.",
+    "每次讀取這部 iPhone 時，只會將主畫面上待確認或未辨識 App 的識別碼傳送給 Apple，以查詢中國和美國商店。Apple 可據此得知這些 App。手動指定的分類會保留。符合的結果會在這台電腦上快取 30 天。你可以隨時在「App 分類」中關閉此功能。",
+    "À chaque lecture de cet iPhone, AoSorter envoie à Apple uniquement les identifiants des apps de l’écran d’accueil à vérifier ou non reconnues pour consulter les boutiques chinoise et américaine. Apple peut ainsi identifier ces apps. Vos catégories manuelles sont conservées. Les résultats sont mis en cache sur cet ordinateur pendant 30 jours. Vous pouvez désactiver cette option à tout moment dans « Catégories ».",
+    "При каждом чтении данных с этого iPhone AoSorter отправляет Apple только идентификаторы приложений с экрана «Домой», которые не распознаны или требуют проверки. Поиск идёт в магазинах Китая и США. Apple может определить, какие это приложения. Категории, заданные вручную, сохраняются. Результаты хранятся в кеше на этом компьютере 30 дней. Функцию можно отключить в любой момент в разделе «Категории».",
+    "Cada vez que se lee este iPhone, AoSorter envía a Apple solo los identificadores de las apps de la pantalla de inicio que están por revisar o sin identificar para consultar las tiendas de China y EE. UU. Apple puede saber de qué apps se trata. Se conservan las categorías manuales. Las coincidencias se guardan en la caché de este equipo durante 30 días. Puedes desactivar esta opción en cualquier momento en «Categorías».",
+    "A cada leitura deste iPhone, o AoSorter envia à Apple apenas os identificadores dos apps da Tela de Início que precisam de revisão ou não foram identificados, para consultar as lojas da China e dos EUA. A Apple pode saber quais são esses apps. As categorias definidas manualmente são mantidas. Os resultados ficam em cache neste computador por 30 dias. Você pode desativar essa opção a qualquer momento em “Categorias”.",
+    "이 iPhone을 읽을 때마다 홈 화면에서 확인이 필요하거나 식별되지 않은 앱의 식별자만 Apple에 전송해 중국 및 미국 스토어에서 조회합니다. Apple은 이를 통해 어떤 앱인지 알 수 있습니다. 직접 지정한 분류는 유지됩니다. 일치하는 결과는 이 컴퓨터에 30일 동안 캐시됩니다. 언제든지 ‘앱 분류’에서 끌 수 있습니다.",
+    "この iPhone を読み込むたびに、ホーム画面で要確認または未識別のアプリの識別子だけを Apple に送信し、中国と米国のストアで照会します。Apple は対象のアプリを特定できます。手動で指定したカテゴリは保持されます。一致した結果はこのコンピュータに30日間キャッシュされます。「カテゴリ」でいつでもオフにできます。"
+  ],
+  "已开启 App Store 自动补全": [
+    "App Store auto-fill is on",
+    "已開啟 App Store 自動補齊",
+    "Complétion automatique via l’App Store activée",
+    "Автозаполнение из App Store включено",
+    "Autocompletado con App Store activado",
+    "Preenchimento automático pela App Store ativado",
+    "App Store 자동 보완이 켜졌습니다",
+    "App Store での自動補完をオンにしました"
+  ],
+  "已关闭 App Store 自动补全": [
+    "App Store auto-fill is off",
+    "已關閉 App Store 自動補齊",
+    "Complétion automatique via l’App Store désactivée",
+    "Автозаполнение из App Store выключено",
+    "Autocompletado con App Store desactivado",
+    "Preenchimento automático pela App Store desativado",
+    "App Store 자동 보완이 꺼졌습니다",
+    "App Store での自動補完をオフにしました"
+  ],
+  "自动补全设置未保存，请重试": [
+    "Couldn’t save the auto-fill setting. Try again.",
+    "未能儲存自動補齊設定，請再試一次。",
+    "Impossible d’enregistrer le réglage de complétion automatique. Réessayez.",
+    "Не удалось сохранить настройку автозаполнения. Повторите попытку.",
+    "No se pudo guardar el ajuste de autocompletado. Inténtalo de nuevo.",
+    "Não foi possível salvar o ajuste de preenchimento automático. Tente novamente.",
+    "자동 보완 설정을 저장하지 못했습니다. 다시 시도하세요.",
+    "自動補完の設定を保存できませんでした。もう一度お試しください。"
+  ],
+  "无法读取自动补全设置，本次未联网": [
+    "Couldn’t read the auto-fill setting. Skipped online lookup.",
+    "無法讀取自動補齊設定，本次未連網查詢。",
+    "Réglage de complétion automatique inaccessible. Aucune recherche en ligne cette fois.",
+    "Не удалось прочитать настройку автозаполнения. Поиск в сети пропущен.",
+    "No se pudo leer el ajuste de autocompletado. Se omitió la consulta en línea.",
+    "Não foi possível ler o ajuste de preenchimento automático. A consulta online foi ignorada.",
+    "자동 보완 설정을 읽지 못해 이번에는 온라인 조회를 건너뛰었습니다.",
+    "自動補完の設定を読み込めなかったため、今回はオンライン照会を行いませんでした。"
+  ],
+  "自动补全 {0} 款": [
+    "{0} auto-filled",
+    "已自動補齊 {0} 個",
+    "{0} via la complétion automatique",
+    "Автоматически заполнено {0}",
+    "{0} con autocompletado",
+    "{0} com preenchimento automático",
+    "{0}개 자동 보완",
+    "{0}件を自動補完"
+  ],
+  "暂未匹配，已保留原分类": [
+    "No matches found. Original categories kept.",
+    "尚無符合結果，已保留原分類。",
+    "Aucune correspondance. Catégories d’origine conservées.",
+    "Совпадений нет. Исходные категории сохранены.",
+    "Sin coincidencias. Se conservaron las categorías originales.",
+    "Nenhuma correspondência. As categorias originais foram mantidas.",
+    "일치하는 결과가 없어 기존 분류를 유지했습니다.",
+    "一致する結果がないため、元の分類を保持しました。"
+  ],
+  "正在读取布局并核对分类…": [
+    "Reading layout and checking categories…",
+    "正在讀取佈局並核對分類…",
+    "Lecture de la disposition et vérification des catégories…",
+    "Чтение раскладки и проверка категорий…",
+    "Leyendo el diseño y comprobando las categorías…",
+    "Lendo o layout e verificando as categorias…",
+    "배치를 읽고 앱 분류를 확인하는 중…",
+    "配置を読み込み、カテゴリを確認中…"
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "确定": [
+    "OK",
+    "確定",
+    "OK",
+    "ОК",
+    "Aceptar",
+    "OK",
+    "확인",
+    "OK"
+  ],
+  "取消": [
+    "Cancel",
+    "取消",
+    "Annuler",
+    "Отмена",
+    "Cancelar",
+    "Cancelar",
+    "취소",
+    "キャンセル"
+  ],
+  "语言设置无效": [
+    "Invalid language setting",
+    "語言設定無效",
+    "Choix de langue invalide",
+    "Некорректная настройка языка",
+    "Idioma no válido",
+    "Idioma inválido",
+    "언어 설정이 올바르지 않습니다",
+    "言語設定が無効です"
+  ],
+  "操作失败，请检查连接或权限 · {0}": [
+    "Operation failed. Check the connection and permissions · {0}",
+    "操作失敗，請檢查連線或權限 · {0}",
+    "Échec. Vérifiez la connexion et les autorisations · {0}",
+    "Ошибка. Проверьте подключение и разрешения · {0}",
+    "Error. Revisa la conexión y los permisos · {0}",
+    "Falha. Verifique a conexão e as permissões · {0}",
+    "작업 실패. 연결 및 권한을 확인하세요 · {0}",
+    "操作に失敗しました。接続と権限を確認してください · {0}"
+  ],
+  "操作已取消": [
+    "Canceled",
+    "操作已取消",
+    "Opération annulée",
+    "Действие отменено",
+    "Operación cancelada",
+    "Operação cancelada",
+    "취소됨",
+    "キャンセルしました"
+  ],
+  "已安装应用清单已变化，请重新读取": [
+    "Installed apps changed. Read the device again.",
+    "已安裝的 App 清單已變更，請重新讀取",
+    "Les apps installées ont changé. Relisez l’appareil.",
+    "Список установленных приложений изменился. Считайте данные заново.",
+    "Las apps instaladas han cambiado. Vuelve a leer el dispositivo.",
+    "Os apps instalados mudaram. Leia o dispositivo novamente.",
+    "설치된 앱 목록이 변경되었습니다. 기기를 다시 읽으세요.",
+    "インストール済みのアプリが変わりました。端末を再読み込みしてください。"
+  ],
+  "通道错误": [
+    "Invalid connection type",
+    "連線方式錯誤",
+    "Type de connexion incorrect",
+    "Неверный тип подключения",
+    "Tipo de conexión no válido",
+    "Tipo de conexão inválido",
+    "잘못된 연결 방식",
+    "接続方法が無効です"
+  ],
+  "请读取当前设备": [
+    "Read the connected device first.",
+    "請先讀取目前的裝置",
+    "Lisez d’abord l’appareil connecté.",
+    "Сначала считайте данные устройства.",
+    "Lee primero el dispositivo conectado.",
+    "Leia primeiro o dispositivo conectado.",
+    "먼저 연결된 기기를 읽으세요.",
+    "先に接続中の端末を読み込んでください。"
+  ],
+  "请重新读取当前桌面": [
+    "Read the Home Screen again.",
+    "請重新讀取目前的主畫面",
+    "Relisez l’écran d’accueil.",
+    "Считайте экран «Домой» заново.",
+    "Vuelve a leer la pantalla de inicio.",
+    "Leia a tela de início novamente.",
+    "홈 화면을 다시 읽으세요.",
+    "ホーム画面を再読み込みしてください。"
+  ],
+  "分类无效": [
+    "Invalid category",
+    "無效的分類",
+    "Catégorie incorrecte",
+    "Недопустимая категория",
+    "Categoría no válida",
+    "Categoria inválida",
+    "잘못된 카테고리",
+    "カテゴリが無効です"
+  ],
+  "此应用没有商店编号": [
+    "This app has no App Store ID.",
+    "此 App 沒有 App Store 編號",
+    "Cette app n’a pas d’identifiant App Store.",
+    "У приложения нет идентификатора App Store.",
+    "Esta app no tiene un ID de App Store.",
+    "Este app não tem ID da App Store.",
+    "이 앱에는 App Store ID가 없습니다.",
+    "このアプリには App Store ID がありません。"
+  ],
+  "查询 App Store 介绍？": [
+    "Look up the App Store description?",
+    "查詢 App Store 簡介？",
+    "Consulter la description sur l’App Store ?",
+    "Загрузить описание из App Store?",
+    "¿Consultar la descripción en App Store?",
+    "Consultar a descrição na App Store?",
+    "App Store 설명을 조회할까요?",
+    "App Store の説明を取得しますか？"
+  ],
+  "仅向 Apple 发送所选应用的公开商店编号，查询中国或美国商店。介绍仅在本次读取中用于分类。": [
+    "Only the selected app’s public ID is sent to Apple to check the Chinese or US store. Its description is used for classification only during this session.",
+    "僅向 Apple 傳送所選 App 的公開商店編號，查詢中國或美國商店。簡介僅用於本次讀取的分類。",
+    "Seul l’identifiant public de l’app choisie est envoyé à Apple pour consulter le store chinois ou américain. La description sert au classement pour cette session uniquement.",
+    "Apple получит только публичный ID выбранного приложения для поиска в магазине Китая или США. Описание используется для классификации только в этом сеансе.",
+    "Solo se enviará a Apple el ID público de la app elegida para consultar la tienda de China o EE. UU. La descripción solo se usará para clasificar en esta sesión.",
+    "Somente o ID público do app selecionado será enviado à Apple para consultar a loja da China ou dos EUA. A descrição será usada apenas para classificar nesta sessão.",
+    "선택한 앱의 공개 ID만 Apple에 전송하여 중국 또는 미국 스토어를 조회합니다. 설명은 이번 세션에서만 분류에 사용합니다.",
+    "選択したアプリの公開 ID のみを Apple に送信し、中国または米国のストアで検索します。説明は今回の分類にのみ使用します。"
+  ],
+  "桌面已更新，请重新读取": [
+    "The Home Screen changed. Read it again.",
+    "主畫面已更新，請重新讀取",
+    "L’écran d’accueil a changé. Relisez-le.",
+    "Экран «Домой» изменился. Считайте его заново.",
+    "La pantalla de inicio cambió. Vuelve a leerla.",
+    "A tela de início mudou. Leia novamente.",
+    "홈 화면이 변경되었습니다. 다시 읽으세요.",
+    "ホーム画面が変わりました。再読み込みしてください。"
+  ],
+  "仅 Mac 支持此操作": [
+    "Available only on Mac",
+    "僅支援 Mac",
+    "Disponible sur Mac uniquement",
+    "Доступно только на Mac",
+    "Solo disponible en Mac",
+    "Disponível apenas no Mac",
+    "Mac에서만 지원합니다",
+    "Mac のみ対応しています"
+  ],
+  "读取 28 天前台活动估算？": [
+    "Estimate app usage over 28 days?",
+    "估算近 28 天的前景活動？",
+    "Estimer l’utilisation des apps sur 28 jours ?",
+    "Оценить использование приложений за 28 дней?",
+    "¿Estimar el uso de apps en 28 días?",
+    "Estimar o uso dos apps nos últimos 28 dias?",
+    "28일간 앱 사용 빈도를 추정할까요?",
+    "過去28日間のアプリの使用頻度を推定しますか？"
+  ],
+  "仅在本 Mac 处理。按系统构建号匹配同步来源，可能对应其他设备。缺失不代表不常用。需 Mac 读取权限。": [
+    "Processed only on this Mac. Synced activity is matched by OS build and may come from another device. Missing records do not imply low usage. Requires read access on this Mac.",
+    "僅在此 Mac 處理。依系統組建編號比對同步來源，可能來自其他裝置。缺少記錄不代表不常用。需要 Mac 讀取權限。",
+    "Traitement sur ce Mac uniquement. Les données sont associées selon le numéro de build du système et peuvent provenir d’un autre appareil. Une app sans données peut être souvent utilisée. Accès en lecture requis.",
+    "Обработка только на этом Mac. Данные определяются по номеру сборки ОС и могут относиться к другому устройству. Отсутствие записей не означает редкого использования. Требуется доступ на чтение.",
+    "Procesamiento local en este Mac. La actividad se asocia por versión de compilación del sistema y podría ser de otro dispositivo. La falta de datos no indica poco uso. Se requiere permiso de lectura.",
+    "Processamento apenas neste Mac. A atividade sincronizada é associada à compilação do sistema e pode ser de outro dispositivo. A falta de registros não significa pouco uso. Requer permissão de leitura.",
+    "이 Mac에서만 처리합니다. 운영체제 빌드 번호로 동기화 출처를 확인하므로 다른 기기의 기록일 수 있습니다. 기록이 없어도 자주 쓰는 앱일 수 있습니다. Mac 읽기 권한이 필요합니다.",
+    "この Mac 上でのみ処理します。OS のビルド番号で照合するため、別の端末の記録が含まれる場合があります。記録がなくても使用頻度が低いとは限りません。Mac の読み取り権限が必要です。"
+  ],
+  "未匹配到记录，请手动标记常用": [
+    "No matching activity. Mark favorites manually.",
+    "找不到相符記錄，請手動標記常用 App",
+    "Aucune activité trouvée. Marquez vos favoris manuellement.",
+    "Нет подходящих записей. Отметьте избранное вручную.",
+    "Sin registros coincidentes. Marca tus favoritos manualmente.",
+    "Nenhum registro correspondente. Marque os favoritos manualmente.",
+    "일치하는 기록이 없습니다. 즐겨찾기를 직접 표시하세요.",
+    "一致する記録がありません。よく使うアプリを手動で指定してください。"
+  ],
+  "请重新选择备份": [
+    "Select a backup again.",
+    "請重新選擇備份",
+    "Sélectionnez à nouveau une sauvegarde.",
+    "Выберите резервную копию заново.",
+    "Vuelve a elegir una copia de seguridad.",
+    "Selecione um backup novamente.",
+    "백업을 다시 선택하세요.",
+    "バックアップを選び直してください。"
+  ],
+  "永久删除 {0} 份布局备份？": [
+    "Permanently delete {0} layout backup(s)?",
+    "永久刪除 {0} 份佈局備份？",
+    "Supprimer définitivement les sauvegardes sélectionnées ({0}) ?",
+    "Удалить выбранные резервные копии макета ({0}) безвозвратно?",
+    "¿Eliminar definitivamente las copias del diseño seleccionadas ({0})?",
+    "Excluir permanentemente os backups de layout selecionados ({0})?",
+    "레이아웃 백업 {0}개를 영구 삭제할까요?",
+    "レイアウトのバックアップを{0}件完全に削除しますか？"
+  ],
+  "仅删除本机所选备份，无法撤销。不会修改手机桌面。": [
+    "Only the selected local backups will be deleted. This cannot be undone. Your iPhone Home Screen will stay unchanged.",
+    "僅刪除本機所選備份，無法復原。不會變更手機主畫面。",
+    "Seules les sauvegardes locales sélectionnées seront supprimées. Cette action est irréversible. L’écran d’accueil de l’iPhone restera intact.",
+    "Будут удалены только выбранные локальные копии. Действие необратимо. Экран «Домой» на iPhone не изменится.",
+    "Solo se borrarán las copias locales seleccionadas. Esta acción es irreversible. La pantalla de inicio del iPhone no cambiará.",
+    "Somente os backups locais selecionados serão excluídos. A ação é irreversível. A tela de início do iPhone ficará intacta.",
+    "선택한 로컬 백업만 삭제하며 취소할 수 없습니다. iPhone 홈 화면은 변경되지 않습니다.",
+    "選択したローカルバックアップのみを削除します。この操作は取り消せません。iPhone のホーム画面は変更されません。"
+  ],
+  "与当前读取的桌面相同，无需恢复": [
+    "Matches the current Home Screen. No restore needed.",
+    "與目前讀取的主畫面相同，無須還原",
+    "Identique à l’écran actuel. Restauration inutile.",
+    "Макет совпадает с текущим. Восстановление не требуется.",
+    "Coincide con la pantalla actual. No hace falta restaurar.",
+    "Igual à tela atual. Não é necessário restaurar.",
+    "현재 홈 화면과 같습니다. 복원할 필요가 없습니다.",
+    "現在のホーム画面と同じため、復元は不要です。"
+  ],
+  "请先重新预览这份备份": [
+    "Preview this backup again first.",
+    "請先重新預覽此備份",
+    "Affichez à nouveau l’aperçu de cette sauvegarde.",
+    "Откройте предпросмотр этой копии заново.",
+    "Vuelve a previsualizar la copia primero.",
+    "Visualize este backup novamente.",
+    "이 백업을 다시 미리 보세요.",
+    "このバックアップをもう一度プレビューしてください。"
+  ],
+  "底栏也将更改。": [
+    "The Dock will also change.",
+    "Dock 也會變更。",
+    "Le Dock sera également modifié.",
+    "Панель Dock тоже изменится.",
+    "También cambiará el Dock.",
+    "O Dock também será alterado.",
+    "Dock도 변경됩니다.",
+    "Dock も変更されます。"
+  ],
+  "从桌面移除 {0} 个图标，添加 {1} 个图标。不会卸载应用。": [
+    "Home Screen icons removed: {0}. Icons added: {1}. No apps will be uninstalled.",
+    "從主畫面移除 {0} 個圖示，新增 {1} 個圖示。不會解除安裝 App。",
+    "Icônes retirées de l’écran d’accueil : {0}. Icônes ajoutées : {1}. Aucune app ne sera désinstallée.",
+    "С экрана «Домой» исчезнут значки ({0}) и появятся новые ({1}). Приложения останутся установленными.",
+    "Se quitarán {0} iconos de la pantalla de inicio y se añadirán {1}. No se desinstalarán apps.",
+    "Serão removidos {0} ícones da tela de início e adicionados {1}. Nenhum app será desinstalado.",
+    "홈 화면에서 아이콘 {0}개를 제거하고 {1}개를 추가합니다. 앱은 삭제되지 않습니다.",
+    "ホーム画面からアイコンを{0}個取り除き、{1}個追加します。アプリはアンインストールされません。"
+  ],
+  "恢复 {0} 的布局？": [
+    "Restore the layout from {0}?",
+    "還原 {0} 的佈局？",
+    "Restaurer la disposition du {0} ?",
+    "Восстановить макет от {0}?",
+    "¿Restaurar el diseño de {0}?",
+    "Restaurar o layout de {0}?",
+    "{0}의 레이아웃을 복원할까요?",
+    "{0} のレイアウトを復元しますか？"
+  ],
+  "写入 iPhone 桌面？": [
+    "Apply this layout to your iPhone?",
+    "套用到 iPhone 主畫面？",
+    "Appliquer cette disposition à l’iPhone ?",
+    "Применить макет на iPhone?",
+    "¿Aplicar este diseño al iPhone?",
+    "Aplicar este layout ao iPhone?",
+    "iPhone 홈 화면에 적용할까요?",
+    "iPhone のホーム画面に適用しますか？"
+  ],
+  "写入前和写入核对成功后各自动备份一份。此功能为实验版，iOS 可能重新排列留白和小组件。请保持解锁和连接。备份不包含 App 数据。": [
+    "Two automatic backups, before applying and after verification. This feature is experimental. iOS may rearrange empty spaces and widgets. Keep your iPhone unlocked and connected. Backups exclude app data.",
+    "寫入前和核對成功後各自動備份一份。此為實驗功能，iOS 可能重新排列空位和小工具。請保持解鎖及連線。備份不含 App 資料。",
+    "Deux sauvegardes automatiques, avant application et après vérification. Cette fonction est expérimentale. iOS peut réorganiser les espaces vides et les widgets. Gardez l’iPhone déverrouillé et connecté. Les données des apps sont exclues de la sauvegarde.",
+    "Две автокопии, до записи и после проверки. Функция экспериментальная. iOS может переместить виджеты и пустые места. Оставьте iPhone разблокированным и подключённым. Данные приложений в копию не входят.",
+    "Copias automáticas antes de aplicar y después de verificar. Esta función es experimental. iOS puede reorganizar espacios y widgets. Mantén el iPhone desbloqueado y conectado. La copia excluye los datos de las apps.",
+    "Cópias automáticas antes de aplicar e após verificar. Este recurso é experimental. O iOS pode reorganizar espaços vazios e widgets. Mantenha o iPhone desbloqueado e conectado. O backup não inclui dados dos apps.",
+    "적용 전과 확인 후에 각각 자동 백업됩니다. 실험 기능이므로 iOS가 빈 공간과 위젯을 재배치할 수 있습니다. iPhone의 잠금 해제 및 연결 상태를 유지하세요. 백업에는 앱 데이터가 포함되지 않습니다.",
+    "適用前と検証成功後に自動でバックアップします。この機能は試験運用中のため、iOS が空白やウィジェットを並べ替える場合があります。iPhone をロックせず、接続したままにしてください。バックアップにアプリのデータは含まれません。"
+  ],
+  "应用清单已变化，请重新读取": [
+    "The app list changed. Read the device again.",
+    "App 清單已變更，請重新讀取",
+    "La liste des apps a changé. Relisez l’appareil.",
+    "Список приложений изменился. Считайте данные заново.",
+    "La lista de apps cambió. Vuelve a leer el dispositivo.",
+    "A lista de apps mudou. Leia o dispositivo novamente.",
+    "앱 목록이 변경되었습니다. 기기를 다시 읽으세요.",
+    "アプリ一覧が変わりました。端末を再読み込みしてください。"
+  ],
+  "商店未返回匹配的应用，已保留本地分类": [
+    "No App Store match. Local category kept.",
+    "商店找不到相符 App，已保留本機分類",
+    "Aucune app trouvée. Catégorie locale conservée.",
+    "В магазине совпадений нет. Локальная категория сохранена.",
+    "No hubo coincidencias. Se mantuvo la categoría local.",
+    "Nenhum resultado na loja. Categoria local mantida.",
+    "스토어에 일치하는 앱이 없어 기존 분류를 유지합니다.",
+    "ストアで一致するアプリがなく、元の分類を維持しました。"
+  ],
+  "无法识别此布局": [
+    "Unrecognized layout",
+    "無法辨識此佈局",
+    "Disposition non reconnue",
+    "Неизвестный макет",
+    "Diseño desconocido",
+    "Layout desconhecido",
+    "인식할 수 없는 레이아웃",
+    "レイアウトを認識できません"
+  ],
+  "页数不匹配": [
+    "Page count mismatch",
+    "頁數不符",
+    "Nombre de pages différent",
+    "Количество страниц не совпадает",
+    "El número de páginas no coincide",
+    "Número de páginas diferente",
+    "페이지 수가 다릅니다",
+    "ページ数が一致しません"
+  ],
+  "空页面": [
+    "Empty page",
+    "空白頁面",
+    "Page vide",
+    "Пустая страница",
+    "Página vacía",
+    "Página vazia",
+    "빈 페이지",
+    "空のページです"
+  ],
+  "此页不支持合并": [
+    "Cannot merge this page.",
+    "此頁不支援合併",
+    "Fusion impossible sur cette page.",
+    "Эту страницу нельзя объединить.",
+    "No se puede combinar esta página.",
+    "Não é possível mesclar esta página.",
+    "이 페이지는 병합할 수 없습니다.",
+    "このページは統合できません。"
+  ],
+  "保护项已改变": [
+    "A protected item changed.",
+    "受保護的項目已變更",
+    "Un élément protégé a changé.",
+    "Защищённый элемент изменён.",
+    "Cambió un elemento protegido.",
+    "Um item protegido mudou.",
+    "보호된 항목이 변경되었습니다.",
+    "保護された項目が変更されました。"
+  ],
+  "图标不存在": [
+    "Icon not found",
+    "找不到圖示",
+    "Icône introuvable",
+    "Значок не найден",
+    "Icono no encontrado",
+    "Ícone não encontrado",
+    "아이콘을 찾을 수 없습니다",
+    "アイコンが見つかりません"
+  ],
+  "文件夹无效": [
+    "Invalid folder",
+    "無效的檔案夾",
+    "Dossier incorrect",
+    "Недопустимая папка",
+    "Carpeta no válida",
+    "Pasta inválida",
+    "잘못된 폴더",
+    "フォルダが無効です"
+  ],
+  "文件夹成员无效": [
+    "Invalid folder contents",
+    "檔案夾內容無效",
+    "Contenu du dossier incorrect",
+    "Недопустимое содержимое папки",
+    "Contenido de carpeta no válido",
+    "Conteúdo da pasta inválido",
+    "잘못된 폴더 내용",
+    "フォルダの内容が無効です"
+  ],
+  "图标重复或缺失": [
+    "Duplicate or missing icons",
+    "圖示重複或遺失",
+    "Icônes en double ou manquantes",
+    "Есть повторяющиеся или пропущенные значки",
+    "Hay iconos repetidos o ausentes",
+    "Ícones duplicados ou ausentes",
+    "아이콘이 중복되거나 누락되었습니다",
+    "アイコンが重複または不足しています"
+  ],
+  "底栏最多放四个应用": [
+    "The Dock holds up to four apps.",
+    "Dock 最多可放四個 App",
+    "Le Dock accepte quatre apps au maximum.",
+    "В Dock помещается до четырёх приложений.",
+    "El Dock admite hasta cuatro apps.",
+    "O Dock comporta até quatro apps.",
+    "Dock에는 앱을 최대 4개까지 놓을 수 있습니다.",
+    "Dock に置けるアプリは4個までです。"
+  ],
+  "请保留底栏特殊项目的位置": [
+    "Keep special Dock items in place.",
+    "請保留 Dock 特殊項目的位置",
+    "Laissez les éléments spéciaux du Dock en place.",
+    "Не перемещайте специальные элементы Dock.",
+    "Conserva la posición de los elementos especiales del Dock.",
+    "Mantenha os itens especiais do Dock no lugar.",
+    "Dock의 특수 항목은 제자리에 두세요.",
+    "Dock の特殊項目は元の位置に残してください。"
+  ],
+  "请仅连接一台已信任的 iPhone，解锁后再试。无线连接需先开启 Wi-Fi 同步。": [
+    "Connect just one trusted iPhone, unlock it and retry. For wireless access, enable Wi-Fi sync first.",
+    "請僅連接一部已信任的 iPhone，解鎖後再試。無線連線需先開啟 Wi-Fi 同步。",
+    "Connectez un seul iPhone de confiance, déverrouillez-le et réessayez. Pour une connexion sans fil, activez la synchronisation Wi-Fi.",
+    "Подключите один доверенный iPhone, разблокируйте его и повторите попытку. Для беспроводного доступа включите синхронизацию по Wi‑Fi.",
+    "Conecta un solo iPhone de confianza, desbloquéalo y vuelve a intentarlo. Para la conexión inalámbrica, activa la sincronización por Wi-Fi.",
+    "Conecte apenas um iPhone confiável, desbloqueie e tente de novo. Para acesso sem fio, ative a sincronização por Wi-Fi.",
+    "신뢰한 iPhone 한 대만 연결하고 잠금을 해제한 뒤 다시 시도하세요. 무선 연결은 Wi-Fi 동기화를 먼저 켜세요.",
+    "信頼済みの iPhone を1台だけ接続し、ロックを解除して再試行してください。ワイヤレス接続では先に Wi-Fi 同期を有効にしてください。"
+  ],
+  "设备已更换，请重新读取": [
+    "Device changed. Read it again.",
+    "裝置已更換，請重新讀取",
+    "Appareil différent. Relisez-le.",
+    "Устройство изменилось. Считайте данные заново.",
+    "El dispositivo cambió. Vuelve a leerlo.",
+    "O dispositivo mudou. Leia novamente.",
+    "기기가 바뀌었습니다. 다시 읽으세요.",
+    "端末が変わりました。再読み込みしてください。"
+  ],
+  "请先用数据线连接并在 iPhone 上确认信任": [
+    "Connect by cable and tap Trust on the iPhone first.",
+    "請先用傳輸線連接，並在 iPhone 上點選「信任」",
+    "Connectez le câble et touchez « Se fier » sur l’iPhone.",
+    "Подключите кабель и нажмите «Доверять» на iPhone.",
+    "Conecta el cable y toca Confiar en el iPhone.",
+    "Conecte o cabo e toque em Confiar no iPhone.",
+    "케이블로 연결하고 iPhone에서 신뢰를 탭하세요.",
+    "ケーブルで接続し、iPhone で「信頼」をタップしてください。"
+  ],
+  "布局不稳定，请解锁并退出编辑模式": [
+    "Layout still changing. Unlock the iPhone and exit edit mode.",
+    "佈局仍在變動，請解鎖並退出編輯模式",
+    "Disposition instable. Déverrouillez l’iPhone et quittez le mode édition.",
+    "Макет меняется. Разблокируйте iPhone и выйдите из режима правки.",
+    "El diseño está cambiando. Desbloquea el iPhone y sal de la edición.",
+    "O layout está mudando. Desbloqueie o iPhone e saia da edição.",
+    "레이아웃이 변경 중입니다. 잠금을 해제하고 편집 모드를 종료하세요.",
+    "レイアウトが変化しています。ロックを解除し、編集モードを終了してください。"
+  ],
+  "备份目录异常": [
+    "Invalid backup folder",
+    "備份目錄異常",
+    "Dossier de sauvegarde incorrect",
+    "Недопустимая папка копий",
+    "Carpeta de copias no válida",
+    "Pasta de backups inválida",
+    "잘못된 백업 폴더",
+    "バックアップフォルダが無効です"
+  ],
+  "备份校验失败": [
+    "Backup verification failed",
+    "備份驗證失敗",
+    "Échec de vérification de la sauvegarde",
+    "Ошибка проверки резервной копии",
+    "Error al verificar la copia",
+    "Falha ao verificar o backup",
+    "백업 검증 실패",
+    "バックアップの検証に失敗しました"
+  ],
+  "无效的保留数量": [
+    "Invalid retention count",
+    "保留數量無效",
+    "Nombre de copies à conserver incorrect",
+    "Неверное число сохраняемых копий",
+    "Cantidad de copias no válida",
+    "Quantidade inválida de backups",
+    "잘못된 보관 개수",
+    "保持する件数が無効です"
+  ],
+  "备份列表已变化，请重新打开": [
+    "The backup list changed. Reopen it.",
+    "備份列表已變更，請重新開啟",
+    "La liste des sauvegardes a changé. Rouvrez-la.",
+    "Список копий изменился. Откройте его заново.",
+    "La lista de copias cambió. Vuelve a abrirla.",
+    "A lista de backups mudou. Abra novamente.",
+    "백업 목록이 변경되었습니다. 다시 여세요.",
+    "バックアップ一覧が変わりました。開き直してください。"
+  ],
+  "备份不存在": [
+    "Backup not found",
+    "找不到備份",
+    "Sauvegarde introuvable",
+    "Копия не найдена",
+    "Copia no encontrada",
+    "Backup não encontrado",
+    "백업을 찾을 수 없습니다",
+    "バックアップが見つかりません"
+  ],
+  "备份损坏或无法读取": [
+    "Backup damaged or unreadable",
+    "備份損毀或無法讀取",
+    "Sauvegarde endommagée ou illisible",
+    "Копия повреждена или недоступна",
+    "Copia dañada o ilegible",
+    "Backup danificado ou ilegível",
+    "백업이 손상되었거나 읽을 수 없습니다",
+    "バックアップが破損しているか読み取れません"
+  ],
+  "图标或组件已变化，不能直接恢复": [
+    "Icons or widgets changed. Direct restore is unavailable.",
+    "圖示或小工具已變更，無法直接還原",
+    "Les icônes ou widgets ont changé. Restauration directe impossible.",
+    "Значки или виджеты изменились. Прямое восстановление невозможно.",
+    "Cambiaron iconos o widgets. No se puede restaurar directamente.",
+    "Ícones ou widgets mudaram. Restauração direta indisponível.",
+    "아이콘 또는 위젯이 변경되어 바로 복원할 수 없습니다.",
+    "アイコンまたはウィジェットが変わったため、直接復元できません。"
+  ],
+  "图标校验失败": [
+    "Icon verification failed",
+    "圖示驗證失敗",
+    "Échec de vérification des icônes",
+    "Ошибка проверки значков",
+    "Error al verificar los iconos",
+    "Falha ao verificar os ícones",
+    "아이콘 검증 실패",
+    "アイコンの検証に失敗しました"
+  ],
+  "手机布局已改变，请重新读取": [
+    "The iPhone layout changed. Read it again.",
+    "手機佈局已變更，請重新讀取",
+    "La disposition de l’iPhone a changé. Relisez-la.",
+    "Макет iPhone изменился. Считайте его заново.",
+    "El diseño del iPhone cambió. Vuelve a leerlo.",
+    "O layout do iPhone mudou. Leia novamente.",
+    "iPhone 레이아웃이 변경되었습니다. 다시 읽으세요.",
+    "iPhone のレイアウトが変わりました。再読み込みしてください。"
+  ],
+  "没有变化": [
+    "No changes",
+    "沒有變更",
+    "Aucun changement",
+    "Нет изменений",
+    "Sin cambios",
+    "Sem alterações",
+    "변경 사항 없음",
+    "変更なし"
+  ],
+  "备份期间布局改变，已取消": [
+    "Layout changed during backup. Canceled.",
+    "備份期間佈局變更，已取消",
+    "La disposition a changé pendant la sauvegarde. Opération annulée.",
+    "Макет изменился во время копирования. Действие отменено.",
+    "El diseño cambió durante la copia. Operación cancelada.",
+    "O layout mudou durante o backup. Operação cancelada.",
+    "백업 중 레이아웃이 변경되어 취소했습니다.",
+    "バックアップ中にレイアウトが変わったため、中止しました。"
+  ],
+  "写入后未能确认一致，原布局已备份。请重新读取并核对，勿重复写入。": [
+    "Could not verify the applied layout. The original is backed up. Read and check the device again. Do not repeat the write.",
+    "寫入後無法確認一致，原佈局已備份。請重新讀取並核對，勿重複寫入。",
+    "Disposition appliquée non vérifiée. L’original est sauvegardé. Relisez et vérifiez l’appareil sans répéter l’écriture.",
+    "Не удалось проверить запись. Исходный макет сохранён. Считайте и проверьте его заново. Не повторяйте запись.",
+    "No se pudo verificar el diseño aplicado. Se guardó el original. Vuelve a leerlo y comprobarlo. No repitas la escritura.",
+    "Não foi possível verificar a gravação. O original foi salvo. Leia e confira novamente. Não repita a gravação.",
+    "적용 결과를 확인할 수 없습니다. 원본은 백업되었습니다. 다시 읽어 확인하고 쓰기를 반복하지 마세요.",
+    "書き込み後に確認できませんでした。元の配置はバックアップ済みです。再読み込みして確認し、書き込みを繰り返さないでください。"
+  ],
+  "自动清理未完成，请检查备份列表": [
+    "Automatic cleanup incomplete. Check your backup list.",
+    "自動清理未完成，請檢查備份列表",
+    "Nettoyage automatique incomplet. Vérifiez les sauvegardes.",
+    "Автоочистка не завершена. Проверьте список копий.",
+    "Limpieza automática incompleta. Revisa las copias.",
+    "Limpeza automática incompleta. Verifique os backups.",
+    "자동 정리가 완료되지 않았습니다. 백업 목록을 확인하세요.",
+    "自動整理が完了しませんでした。バックアップ一覧を確認してください。"
+  ],
+  "未取得应用清单": [
+    "Could not read the app list",
+    "無法取得 App 清單",
+    "Liste des apps indisponible",
+    "Не удалось получить список приложений",
+    "No se pudo obtener la lista de apps",
+    "Não foi possível obter a lista de apps",
+    "앱 목록을 가져올 수 없습니다",
+    "アプリ一覧を取得できません"
+  ],
+  "macOS 拒绝读取本机活动记录。请检查 AoSorter 的完全磁盘访问权限，授权后重启 AoSorter。": [
+    "macOS denied access to activity. Check Full Disk Access for AoSorter and restart it after granting access.",
+    "macOS 拒絕讀取本機活動記錄。請檢查 AoSorter 的「完整磁碟取用權」，授權後重啟 AoSorter。",
+    "macOS a refusé l’accès à l’activité. Vérifiez l’accès complet au disque pour AoSorter et relancez l’app après autorisation.",
+    "macOS запретила доступ к данным активности. Предоставьте AoSorter полный доступ к диску и перезапустите приложение.",
+    "macOS denegó el acceso a la actividad. Comprueba el acceso total al disco de AoSorter y reinicia la app tras autorizarlo.",
+    "O macOS negou acesso à atividade. Confira o Acesso Total ao Disco do AoSorter e reinicie o app após autorizar.",
+    "macOS가 활동 기록 읽기를 거부했습니다. AoSorter에 전체 디스크 접근 권한을 부여한 후 앱을 재시작하세요.",
+    "macOS がアクティビティへのアクセスを拒否しました。AoSorter にフルディスクアクセスを許可してからアプリを再起動してください。"
+  ],
+  "本机未找到对应的活动记录，请检查设备同步状态。": [
+    "Activity records not found on this Mac. Check device sync.",
+    "本機找不到相符的活動記錄，請檢查裝置同步狀態。",
+    "Aucune activité trouvée sur ce Mac. Vérifiez la synchronisation de l’appareil.",
+    "На этом Mac нет записей активности. Проверьте синхронизацию устройства.",
+    "No se encontró actividad en este Mac. Revisa la sincronización.",
+    "Sem atividade correspondente neste Mac. Verifique a sincronização.",
+    "이 Mac에서 활동 기록을 찾을 수 없습니다. 동기화 상태를 확인하세요.",
+    "この Mac に該当する記録がありません。端末の同期状況を確認してください。"
+  ],
+  "本机活动数据库读取失败（{0}），请检查读取权限或稍后重试。": [
+    "Could not read the activity database ({0}). Check access or retry later.",
+    "本機活動資料庫讀取失敗（{0}），請檢查讀取權限或稍後重試。",
+    "Lecture de la base d’activité impossible ({0}). Vérifiez les droits ou réessayez plus tard.",
+    "Не удалось прочитать базу активности ({0}). Проверьте доступ или повторите позже.",
+    "No se pudo leer la base de actividad ({0}). Revisa los permisos o inténtalo más tarde.",
+    "Erro ao ler a base de atividade ({0}). Verifique as permissões ou tente mais tarde.",
+    "활동 데이터베이스 읽기 실패({0}). 읽기 권한을 확인하거나 나중에 다시 시도하세요.",
+    "アクティビティの読み取りに失敗しました（{0}）。読み取り権限を確認するか、後で再試行してください。"
+  ],
+  "未找到对应系统版本的同步设备。": [
+    "No synced device with this OS build.",
+    "找不到符合系統版本的同步裝置。",
+    "Aucun appareil synchronisé avec cette version du système.",
+    "Нет синхронизированных устройств с этой сборкой ОС.",
+    "No hay dispositivos sincronizados con esta versión del sistema.",
+    "Nenhum dispositivo sincronizado com esta versão do sistema.",
+    "같은 시스템 버전의 동기화된 기기가 없습니다.",
+    "同じ OS ビルドの同期端末が見つかりません。"
+  ],
+  "无法区分同步来源，请改用手动常用标记": [
+    "Multiple sync sources. Mark favorites manually.",
+    "無法區分同步來源，請手動標記常用 App",
+    "Plusieurs sources synchronisées. Marquez vos favoris manuellement.",
+    "Несколько источников синхронизации. Отметьте избранное вручную.",
+    "Varias fuentes de sincronización. Marca los favoritos manualmente.",
+    "Várias fontes de sincronização. Marque os favoritos manualmente.",
+    "동기화 출처를 구분할 수 없습니다. 즐겨찾기를 직접 표시하세요.",
+    "同期元を特定できません。よく使うアプリを手動で指定してください。"
+  ],
+  "回收区包含无效或固定项目": [
+    "The tray contains an invalid or pinned item.",
+    "回收區包含無效或固定項目",
+    "Le bac contient un élément incorrect ou fixe.",
+    "В корзине есть недопустимый или закреплённый элемент.",
+    "La bandeja contiene un elemento no válido o fijo.",
+    "A bandeja contém um item inválido ou fixo.",
+    "보관함에 잘못된 항목이나 고정된 항목이 있습니다.",
+    "トレイに無効な項目または固定項目が含まれています。"
+  ],
+  "请保留受保护的首屏并限制在 15 屏内": [
+    "Keep the protected first page and use at most 15 pages.",
+    "請保留受保護的首頁，總共不超過 15 頁",
+    "Conservez la première page protégée et limitez-vous à 15 pages.",
+    "Сохраните защищённую первую страницу. Максимум — 15 страниц.",
+    "Conserva la primera página protegida y usa hasta 15 páginas.",
+    "Preserve a primeira página protegida e use no máximo 15 páginas.",
+    "보호된 첫 페이지를 유지하고 15페이지 이내로 구성하세요.",
+    "保護された最初のページを維持し、15ページ以内に収めてください。"
+  ],
+  "不能生成空屏": [
+    "Pages cannot be empty.",
+    "頁面不能空白",
+    "Les pages ne peuvent pas être vides.",
+    "Страницы не могут быть пустыми.",
+    "No se permiten páginas vacías.",
+    "Não são permitidas páginas vazias.",
+    "빈 페이지를 만들 수 없습니다.",
+    "空のページは作成できません。"
+  ],
+  "文件夹来源无效": [
+    "Invalid source folder",
+    "檔案夾來源無效",
+    "Dossier source incorrect",
+    "Недопустимая исходная папка",
+    "Carpeta de origen no válida",
+    "Pasta de origem inválida",
+    "원본 폴더가 잘못되었습니다",
+    "元のフォルダが無効です"
+  ],
+  "文件夹名称无效": [
+    "Invalid folder name",
+    "檔案夾名稱無效",
+    "Nom de dossier incorrect",
+    "Недопустимое имя папки",
+    "Nombre de carpeta no válido",
+    "Nome de pasta inválido",
+    "잘못된 폴더 이름",
+    "フォルダ名が無効です"
+  ],
+  "固定位置已改变或图标无效": [
+    "Fixed position changed or invalid icon",
+    "固定位置已變更或圖示無效",
+    "Position fixe modifiée ou icône incorrecte",
+    "Смещён закреплённый элемент или неверный значок",
+    "Posición fija modificada o icono no válido",
+    "Posição fixa alterada ou ícone inválido",
+    "고정 위치가 변경되었거나 아이콘이 잘못되었습니다",
+    "固定位置が変わったか、アイコンが無効です"
+  ],
+  "超出屏幕容量": [
+    "Page capacity exceeded",
+    "超出頁面容量",
+    "Capacité de la page dépassée",
+    "Страница переполнена",
+    "Se superó la capacidad de la página",
+    "Capacidade da página excedida",
+    "페이지 용량 초과",
+    "ページの容量を超えています"
+  ],
+  "底栏图标无效": [
+    "Invalid Dock icon",
+    "Dock 圖示無效",
+    "Icône du Dock incorrecte",
+    "Недопустимый значок Dock",
+    "Icono del Dock no válido",
+    "Ícone do Dock inválido",
+    "잘못된 Dock 아이콘",
+    "Dock のアイコンが無効です"
+  ],
+  "底栏图标重复或无效": [
+    "Duplicate or invalid Dock icons",
+    "Dock 圖示重複或無效",
+    "Icônes du Dock en double ou incorrectes",
+    "Повторяющиеся или недопустимые значки Dock",
+    "Iconos del Dock duplicados o no válidos",
+    "Ícones do Dock duplicados ou inválidos",
+    "Dock 아이콘이 중복되었거나 잘못되었습니다",
+    "Dock に重複または無効なアイコンがあります"
+  ],
+  "此屏含未知尺寸的组件，请尝试保留首屏": [
+    "Unknown widget size. Try keeping the first page.",
+    "此頁含未知大小的小工具，請嘗試保留首頁",
+    "Taille du widget inconnue. Essayez de conserver la première page.",
+    "Неизвестный размер виджета. Попробуйте сохранить первую страницу.",
+    "Tamaño de widget desconocido. Prueba a conservar la primera página.",
+    "Tamanho de widget desconhecido. Tente manter a primeira página.",
+    "위젯 크기를 알 수 없습니다. 첫 페이지를 유지해 보세요.",
+    "サイズ不明のウィジェットがあります。最初のページを維持してみてください。"
+  ],
+  "应用不足以保留组件位置，请增加常用数量或改用保留首屏": [
+    "Too few apps to keep widgets in place. Add favorites or keep the first page.",
+    "App 不足以保留小工具位置，請增加常用 App 或保留首頁",
+    "Trop peu d’apps pour maintenir les widgets en place. Ajoutez des favoris ou conservez la première page.",
+    "Мало приложений для сохранения позиций виджетов. Добавьте избранные или сохраните первую страницу.",
+    "Faltan apps para mantener los widgets en su sitio. Añade favoritos o conserva la primera página.",
+    "Faltam apps para manter os widgets no lugar. Adicione favoritos ou mantenha a primeira página.",
+    "위젯 위치를 유지할 앱이 부족합니다. 즐겨찾기를 늘리거나 첫 페이지를 유지하세요.",
+    "ウィジェットの位置を維持するにはアプリが足りません。よく使うアプリを増やすか、最初のページを維持してください。"
+  ],
+  "首屏最多可指定 {0} 个应用": [
+    "First page limit: {0} apps.",
+    "首頁最多可指定 {0} 個 App",
+    "Première page limitée à {0} apps.",
+    "Лимит приложений на первой странице — {0}.",
+    "La primera página admite hasta {0} apps.",
+    "A primeira página aceita até {0} apps.",
+    "첫 페이지에 앱을 최대 {0}개 지정할 수 있습니다.",
+    "最初のページに指定できるアプリは{0}個までです。"
+  ],
+  "请至少留一个应用在首屏": [
+    "Keep at least one app on the first page.",
+    "請在首頁至少保留一個 App",
+    "Gardez au moins une app sur la première page.",
+    "Оставьте хотя бы одно приложение на первой странице.",
+    "Deja al menos una app en la primera página.",
+    "Mantenha pelo menos um app na primeira página.",
+    "첫 페이지에 앱을 하나 이상 남겨 두세요.",
+    "最初のページにアプリを1個以上残してください。"
+  ],
+  "无法保留原组件所在屏，请减少专页应用": [
+    "Cannot keep widgets on their original page. Use fewer apps on dedicated pages.",
+    "無法將小工具留在原頁面，請減少專頁 App",
+    "Impossible de conserver les widgets sur leur page. Réduisez les apps des pages dédiées.",
+    "Не удалось оставить виджеты на исходной странице. Уменьшите число приложений на отдельных страницах.",
+    "No se pueden mantener los widgets en su página. Reduce las apps en páginas dedicadas.",
+    "Não é possível manter os widgets na página original. Reduza os apps das páginas dedicadas.",
+    "위젯을 원래 페이지에 유지할 수 없습니다. 전용 페이지의 앱 수를 줄이세요.",
+    "ウィジェットを元のページに残せません。専用ページのアプリを減らしてください。"
+  ]
+}

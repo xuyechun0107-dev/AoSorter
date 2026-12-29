@@ -1,0 +1,442 @@
+{
+ "同色入夹": [
+  "Group by color",
+  "同色入夾",
+  "Grouper par couleur",
+  "По цветам",
+  "Agrupar por color",
+  "Agrupar por cor",
+  "색상별 폴더",
+  "色別フォルダ"
+ ],
+ "按图标主色命名，每夹最多 9 个应用。单个或未知颜色的应用平铺。": [
+  "Folders use the dominant icon color, up to 9 apps each. Singletons and unknown colors stay loose.",
+  "依圖示主色命名，每個資料夾最多 9 個 App。單一或未知顏色的 App 平鋪。",
+  "9 apps par dossier au maximum, par couleur dominante. Les couleurs uniques ou inconnues restent hors dossier.",
+  "До 9 приложений в папке по основному цвету. Уникальные и неизвестные цвета остаются отдельно.",
+  "Hasta 9 apps por carpeta según el color dominante. Los colores únicos o desconocidos quedan fuera.",
+  "Até 9 apps por pasta pela cor dominante. Cores únicas ou desconhecidas ficam fora.",
+  "대표 색상별로 폴더당 최대 9개입니다. 단독 또는 알 수 없는 색상은 따로 둡니다.",
+  "主な色ごとに最大9個まで。単独の色や不明な色はフォルダ外に置きます。"
+ ],
+ "红色": [
+  "Red",
+  "紅色",
+  "Rouge",
+  "Красный",
+  "Rojo",
+  "Vermelho",
+  "빨강",
+  "赤"
+ ],
+ "橙色": [
+  "Orange",
+  "橙色",
+  "Orange",
+  "Оранжевый",
+  "Naranja",
+  "Laranja",
+  "주황",
+  "オレンジ"
+ ],
+ "黄色": [
+  "Yellow",
+  "黃色",
+  "Jaune",
+  "Жёлтый",
+  "Amarillo",
+  "Amarelo",
+  "노랑",
+  "黄"
+ ],
+ "绿色": [
+  "Green",
+  "綠色",
+  "Vert",
+  "Зелёный",
+  "Verde",
+  "Verde",
+  "초록",
+  "緑"
+ ],
+ "青色": [
+  "Cyan",
+  "青色",
+  "Cyan",
+  "Бирюзовый",
+  "Cian",
+  "Ciano",
+  "청록",
+  "シアン"
+ ],
+ "蓝色": [
+  "Blue",
+  "藍色",
+  "Bleu",
+  "Синий",
+  "Azul",
+  "Azul",
+  "파랑",
+  "青"
+ ],
+ "紫色": [
+  "Purple",
+  "紫色",
+  "Violet",
+  "Фиолетовый",
+  "Morado",
+  "Roxo",
+  "보라",
+  "紫"
+ ],
+ "粉色": [
+  "Pink",
+  "粉紅色",
+  "Rose",
+  "Розовый",
+  "Rosa",
+  "Rosa",
+  "분홍",
+  "ピンク"
+ ],
+ "黑色": [
+  "Black",
+  "黑色",
+  "Noir",
+  "Чёрный",
+  "Negro",
+  "Preto",
+  "검정",
+  "黒"
+ ],
+ "灰色": [
+  "Gray",
+  "灰色",
+  "Gris",
+  "Серый",
+  "Gris",
+  "Cinza",
+  "회색",
+  "グレー"
+ ],
+ "白色": [
+  "White",
+  "白色",
+  "Blanc",
+  "Белый",
+  "Blanco",
+  "Branco",
+  "흰색",
+  "白"
+ ],
+ "起始颜色": [
+  "Start color",
+  "起始顏色",
+  "Couleur de départ",
+  "Первый цвет",
+  "Primer color",
+  "Primeira cor",
+  "시작 색상",
+  "開始色"
+ ],
+ "默认渐变": [
+  "Default gradient",
+  "預設漸層",
+  "Dégradé par défaut",
+  "По умолчанию",
+  "Degradado predeterminado",
+  "Gradiente padrão",
+  "기본 그라데이션",
+  "標準のグラデーション"
+ ],
+ "粉红": [
+  "Light red",
+  "粉紅",
+  "Rouge clair",
+  "Светло-красный",
+  "Rojo claro",
+  "Vermelho claro",
+  "연한 빨강",
+  "薄紅"
+ ],
+ "大红": [
+  "Red",
+  "大紅",
+  "Rouge vif",
+  "Ярко-красный",
+  "Rojo vivo",
+  "Vermelho vivo",
+  "빨강",
+  "鮮紅"
+ ],
+ "深红": [
+  "Deep red",
+  "深紅",
+  "Rouge foncé",
+  "Тёмно-красный",
+  "Rojo oscuro",
+  "Vermelho escuro",
+  "진한 빨강",
+  "深紅"
+ ],
+ "浅橙": [
+  "Light orange",
+  "淺橙",
+  "Orange clair",
+  "Светло-оранжевый",
+  "Naranja claro",
+  "Laranja claro",
+  "연한 주황",
+  "薄橙"
+ ],
+ "深橙": [
+  "Deep orange",
+  "深橙",
+  "Orange foncé",
+  "Тёмно-оранжевый",
+  "Naranja oscuro",
+  "Laranja escuro",
+  "진한 주황",
+  "濃い橙"
+ ],
+ "浅黄": [
+  "Light yellow",
+  "淺黃",
+  "Jaune clair",
+  "Светло-жёлтый",
+  "Amarillo claro",
+  "Amarelo claro",
+  "연노랑",
+  "薄黄"
+ ],
+ "明黄": [
+  "Bright yellow",
+  "明黃",
+  "Jaune vif",
+  "Ярко-жёлтый",
+  "Amarillo vivo",
+  "Amarelo vivo",
+  "노랑",
+  "鮮黄"
+ ],
+ "深黄": [
+  "Deep yellow",
+  "深黃",
+  "Jaune foncé",
+  "Тёмно-жёлтый",
+  "Amarillo oscuro",
+  "Amarelo escuro",
+  "진한 노랑",
+  "濃い黄"
+ ],
+ "浅绿": [
+  "Light green",
+  "淺綠",
+  "Vert clair",
+  "Светло-зелёный",
+  "Verde claro",
+  "Verde claro",
+  "연두",
+  "薄緑"
+ ],
+ "正绿": [
+  "Green",
+  "正綠",
+  "Vert",
+  "Зелёный",
+  "Verde",
+  "Verde",
+  "초록",
+  "緑"
+ ],
+ "深绿": [
+  "Deep green",
+  "深綠",
+  "Vert foncé",
+  "Тёмно-зелёный",
+  "Verde oscuro",
+  "Verde escuro",
+  "진한 초록",
+  "深緑"
+ ],
+ "浅青": [
+  "Light cyan",
+  "淺青",
+  "Cyan clair",
+  "Светло-бирюзовый",
+  "Cian claro",
+  "Ciano claro",
+  "연한 청록",
+  "淡いシアン"
+ ],
+ "深青": [
+  "Deep cyan",
+  "深青",
+  "Cyan foncé",
+  "Тёмно-бирюзовый",
+  "Cian oscuro",
+  "Ciano escuro",
+  "진한 청록",
+  "濃いシアン"
+ ],
+ "浅蓝": [
+  "Light blue",
+  "淺藍",
+  "Bleu clair",
+  "Голубой",
+  "Azul claro",
+  "Azul claro",
+  "하늘색",
+  "水色"
+ ],
+ "正蓝": [
+  "Blue",
+  "正藍",
+  "Bleu",
+  "Синий",
+  "Azul",
+  "Azul",
+  "파랑",
+  "青"
+ ],
+ "深蓝": [
+  "Deep blue",
+  "深藍",
+  "Bleu foncé",
+  "Тёмно-синий",
+  "Azul oscuro",
+  "Azul escuro",
+  "진한 파랑",
+  "紺青"
+ ],
+ "浅紫": [
+  "Light purple",
+  "淺紫",
+  "Violet clair",
+  "Светло-фиолетовый",
+  "Morado claro",
+  "Roxo claro",
+  "연보라",
+  "薄紫"
+ ],
+ "深紫": [
+  "Deep purple",
+  "深紫",
+  "Violet foncé",
+  "Тёмно-фиолетовый",
+  "Morado oscuro",
+  "Roxo escuro",
+  "진한 보라",
+  "深紫"
+ ],
+ "浅粉": [
+  "Light pink",
+  "淺粉",
+  "Rose clair",
+  "Светло-розовый",
+  "Rosa claro",
+  "Rosa claro",
+  "연분홍",
+  "薄桃"
+ ],
+ "玫粉": [
+  "Rose pink",
+  "玫粉",
+  "Rose vif",
+  "Ярко-розовый",
+  "Rosa vivo",
+  "Rosa vivo",
+  "장밋빛",
+  "ローズ"
+ ],
+ "深粉": [
+  "Deep pink",
+  "深粉",
+  "Rose foncé",
+  "Тёмно-розовый",
+  "Rosa oscuro",
+  "Rosa escuro",
+  "진분홍",
+  "濃いピンク"
+ ],
+ "墨黑": [
+  "Ink black",
+  "墨黑",
+  "Noir encre",
+  "Чернильный",
+  "Negro tinta",
+  "Preto tinta",
+  "먹색",
+  "墨黒"
+ ],
+ "炭黑": [
+  "Charcoal",
+  "炭黑",
+  "Anthracite",
+  "Угольный",
+  "Carbón",
+  "Carvão",
+  "차콜",
+  "炭黒"
+ ],
+ "深灰": [
+  "Dark gray",
+  "深灰",
+  "Gris foncé",
+  "Тёмно-серый",
+  "Gris oscuro",
+  "Cinza escuro",
+  "진회색",
+  "濃灰"
+ ],
+ "中灰": [
+  "Mid gray",
+  "中灰",
+  "Gris moyen",
+  "Серый",
+  "Gris medio",
+  "Cinza médio",
+  "회색",
+  "灰色"
+ ],
+ "浅灰": [
+  "Light gray",
+  "淺灰",
+  "Gris clair",
+  "Светло-серый",
+  "Gris claro",
+  "Cinza claro",
+  "연회색",
+  "薄灰"
+ ],
+ "灰白": [
+  "Off-white",
+  "灰白",
+  "Blanc grisé",
+  "Серо-белый",
+  "Blanco grisáceo",
+  "Branco acinzentado",
+  "회백색",
+  "灰白"
+ ],
+ "乳白": [
+  "Milky white",
+  "乳白",
+  "Blanc laiteux",
+  "Молочный",
+  "Blanco leche",
+  "Branco leitoso",
+  "유백색",
+  "乳白"
+ ],
+ "纯白": [
+  "Pure white",
+  "純白",
+  "Blanc pur",
+  "Чисто-белый",
+  "Blanco puro",
+  "Branco puro",
+  "순백",
+  "純白"
+ ]
+}

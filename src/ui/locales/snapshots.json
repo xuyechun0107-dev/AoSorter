@@ -1,0 +1,7 @@
+{
+"写入前":["Before","寫入前","Avant","До","Antes","Antes","적용 전","適用前"],
+"写入后":["After","寫入後","Après","После","Después","Depois","적용 후","適用後"],
+"写入前和写入核对成功后各自动备份一份。":["Two automatic backups, before applying and after verification.","寫入前和核對成功後各自動備份一份。","Deux sauvegardes automatiques, avant application et après vérification.","Две автокопии, до записи и после проверки.","Copias automáticas antes de aplicar y después de verificar.","Cópias automáticas antes de aplicar e após verificar.","적용 전과 확인 후에 각각 자동 백업됩니다.","適用前と検証成功後に自動でバックアップします。"],
+"已核对布局，写入前后两份备份均已保存":["Layout verified. Both backups saved.","已核對佈局，寫入前後兩份備份均已儲存","Disposition vérifiée. Les deux sauvegardes sont enregistrées.","Макет проверен. Обе копии сохранены.","Diseño verificado. Se guardaron ambas copias.","Layout verificado. As duas cópias foram salvas.","확인 완료. 두 백업이 저장되었습니다.","検証完了。両方のバックアップを保存しました。"],
+"已写入并核对，但写入后备份未完成。请手动备份，勿重复写入。":["Applied and verified. The second backup failed. Save manually without applying again.","已寫入並核對，第二份備份未完成。請手動備份，勿重複寫入。","Disposition vérifiée. Seconde sauvegarde incomplète. Sauvegardez manuellement sans réappliquer.","Запись проверена. Вторая копия не создана. Сохраните вручную, не повторяя запись.","Cambios verificados. Falló la segunda copia. Guárdala manualmente sin volver a aplicar.","Alterações verificadas. Falha na segunda cópia. Salve manualmente sem reaplicar.","적용 및 확인 완료. 두 번째 백업 실패. 다시 적용하지 말고 수동 백업하세요.","適用と検証は完了。2件目のバックアップに失敗しました。再適用せず手動で保存してください。"]
+}

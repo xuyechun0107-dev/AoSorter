@@ -2,7 +2,7 @@
   <img src="https://sorter.aoke.work/logo.svg" width="88" alt="AoSorter">
   <h1>AoSorter</h1>
   <p>在电脑上整理 iPhone 和 iPad 主屏幕。先看效果，再决定是否写入设备。</p>
-  <p><a href="https://sorter.aoke.work/"><strong>官网与下载</strong></a> · <a href="https://sorter.aoke.work/#windows">Windows 安装说明</a> · <a href="#从源码运行">从源码运行</a> · <a href="#english">English</a></p>
+  <p><a href="https://sorter.aoke.work/"><strong>官网与下载</strong></a> · <a href="https://sorter.aoke.work/#windows">Windows 安装说明</a> · <a href="android/">Android 桌面</a> · <a href="#从源码运行">从源码运行</a> · <a href="#english">English</a></p>
 </div>
 
 把常用应用留在手边，把其他应用按颜色或用途放进文件夹。AoSorter 在电脑上显示多页主屏幕，你可以拖动应用、交换整组图标，或锁定已经排好的页面，再比较不同方案。
@@ -10,6 +10,8 @@
 [![在 AoSorter 中选择渐变起始色并预览同色文件夹](https://sorter.aoke.work/colors052.webp)](https://sorter.aoke.work/)
 
 > **使用许可** · 本项目公开源码，禁止 Anthropic 及其直接或间接控制的实体使用。详见 [许可证](LICENSE)。
+
+**Android 手机**可使用独立的 [AoSorter 桌面 0.2.7](android/README.md)。它在手机上离线分类、预览和整理应用，保留原厂桌面布局。可先试用，再决定是否设为默认桌面。下文介绍电脑版。
 
 ## 第一次使用
 
@@ -75,6 +77,8 @@ python3.12 -m venv .venv
 ## English
 
 AoSorter is a desktop organizer for iPhone and iPad Home Screens. Preview layouts, sort apps by color or category, lock pages and keep named layout backups. Start with the demo and back up your layout before writing to a device. Layout backups do not include app data.
+
+The separate [Android launcher](android/README.md) runs on the phone and organizes apps offline. It keeps its own layout and leaves the manufacturer's launcher unchanged.
 
 [Official downloads and visual guides](https://sorter.aoke.work/) · [Report an issue](https://github.com/xuyechun0107-dev/AoSorter/issues)
 

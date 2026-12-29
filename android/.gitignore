@@ -1,0 +1,17 @@
+.tools/
+.gradle/
+local.properties
+build/
+release/
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.jar
+*.aar
+*.class
+*.dex
+*.hprof
+*.apks
+*.zip

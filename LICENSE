@@ -1,16 +1,39 @@
-MIT License
+AoSorter Source-Available License 1.0
 
 Copyright (c) 2026 AoSorter contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope and exclusion
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This license applies to the AoSorter software and accompanying documentation
+distributed under this license (the "Software"). "Anthropic" means Anthropic,
+PBC and any entity it directly or indirectly controls. Control means the
+power to direct the management or policies of an entity.
+
+No permission is granted to Anthropic. Anthropic may not use, copy, modify,
+merge, publish, distribute, sublicense, sell, or otherwise exploit any part
+of the Software for any purpose, including training, fine-tuning, testing,
+or evaluating artificial intelligence models.
+
+No person or entity may exercise the rights granted by this license on
+behalf of Anthropic or provide any part of the Software to Anthropic under
+this license. This exclusion applies to source and binary forms, modified
+versions, and portions of the Software included in other works.
+
+2. Permissions for others
+
+Subject to Sections 1 and 3, all other persons and entities obtaining a copy
+of the Software are granted permission, free of charge, to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software
+and to permit others to do so under these same conditions.
+
+3. Notice and redistribution
+
+The copyright notice and this entire license, including the Anthropic
+exclusion, must be included in all copies or substantial portions of the
+Software. No sublicense may remove or override the exclusion. Third-party
+components remain subject to their own licenses.
+
+4. Disclaimer
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

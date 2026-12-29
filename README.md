@@ -9,6 +9,8 @@
 
 [![在 AoSorter 中选择渐变起始色并预览同色文件夹](https://sorter.aoke.work/colors052.webp)](https://sorter.aoke.work/)
 
+> **使用许可** · 本项目公开源码，禁止 Anthropic 及其直接或间接控制的实体使用。详见 [许可证](LICENSE)。
+
 ## 第一次使用
 
 1. 在 [AoSorter 官网](https://sorter.aoke.work/) 选择 Windows x64、Apple 芯片 Mac 或 Intel Mac。官网也提供操作演示和连接故障排查。
@@ -61,7 +63,7 @@ python3.12 -m venv .venv
 .venv/bin/python src/main.py
 ```
 
-本次开源快照在 Windows 上验证。macOS 提供源码运行方式，未包含官方签名和公证流程。Windows x64 在干净的工作副本中运行 `build-win.cmd` 可生成本地安装包，输出位于 `dist/`。自行构建的版本不具备官方发布签名。
+本次公开的源码快照在 Windows 上验证。macOS 提供源码运行方式，未包含官方签名和公证流程。Windows x64 在干净的工作副本中运行 `build-win.cmd` 可生成本地安装包，输出位于 `dist/`。自行构建的版本不具备官方发布签名。
 
 ## 开发与隐私
 
@@ -76,6 +78,12 @@ AoSorter is a desktop organizer for iPhone and iPad Home Screens. Preview layout
 
 [Official downloads and visual guides](https://sorter.aoke.work/) · [Report an issue](https://github.com/xuyechun0107-dev/AoSorter/issues)
 
+**License.** The [AoSorter Source-Available License 1.0](LICENSE) prohibits use by or on behalf of Anthropic, PBC and entities it controls. Do not supply the software to them. This is a source-available license, not an OSI-approved open source license.
+
 ## 许可
 
-项目源码采用 [MIT License](LICENSE)。第三方依赖遵循各自的许可证。感谢 [pymobiledevice3](https://github.com/doronz88/pymobiledevice3)、[pywebview](https://github.com/r0x0r/pywebview) 和 [Pillow](https://github.com/python-pillow/Pillow)。
+项目采用 [AoSorter Source-Available License 1.0](LICENSE)。Anthropic, PBC 及其直接或间接控制的实体不得以任何方式使用项目代码或文档，包括训练、微调、测试和评估模型。其他人不得代表这些实体使用本项目，也不得向其提供本项目。
+
+其他用户可在遵守许可证的前提下使用、修改、分发和商用。分发副本或实质性部分时，请保留版权声明与完整许可条款。第三方依赖遵循各自的许可证。
+
+感谢 [pymobiledevice3](https://github.com/doronz88/pymobiledevice3)、[pywebview](https://github.com/r0x0r/pywebview) 和 [Pillow](https://github.com/python-pillow/Pillow)。

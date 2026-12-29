@@ -112,7 +112,8 @@ def test(tmp):
     # Robolectric's ParcelFileDescriptor shadow needs access to FileDescriptor on JDK 17.
     run(jdk("java"), "--add-opens=java.base/java.io=ALL-UNNAMED", "-Dfile.encoding=UTF-8", "-Duser.language=en", "-Drobolectric.offline=true",
         f"-Drobolectric.dependency.dir={TESTS}", "-cp", os.pathsep.join(map(str, [classes, deps / "*", platform()])),
-        "org.junit.runner.JUnitCore", "com.aosorter.home.TouchTest", "com.aosorter.home.UpdateTest")
+        "org.junit.runner.JUnitCore", "com.aosorter.home.TouchTest", "com.aosorter.home.UpdateTest",
+        "com.aosorter.home.SetupTest")
 
 
 if __name__ == "__main__":

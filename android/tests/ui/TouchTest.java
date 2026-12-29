@@ -493,6 +493,17 @@ public class TouchTest {
         pressAndRelease("demo1");go("整理");go("桌面设置");inPanel("使用说明");
         assertNotNull(find(panel(),"AoSorter 桌面 1.2.3-test"));
     }
+    @Test public void setupSheetIsManualDuringOrganizingAndLeavesChoicesIntact(){
+        String before=h.layout.snapshot();
+        pressAndRelease("demo1");go("整理");go("常用优先");go("双类并排");
+        go("桌面设置");inPanel("桌面运行设置");
+        assertNotNull(find(panel(),"系统后台运行"));
+        assertNotNull(find(panel(),"打开 AoSorter 应用信息"));
+        assertNull(Shadows.shadowOf(h).getNextStartedActivity());
+        inPanel("完成");get("预览布局");
+        assertTrue(get("常用优先").isSelected());assertTrue(get("双类并排").isSelected());
+        assertEquals(before,h.layout.snapshot());
+    }
     @Test public void sourceBuildUpdateSheetRemainsOfflineAndKeepsTheEditor(){
         String before=h.layout.snapshot();
         pressAndRelease("demo1");go("整理");go("桌面设置");inPanel("软件更新");

@@ -1,4 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.aosorter.home" android:versionCode="15" android:versionName="0.2.8">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.aosorter.home" android:versionCode="17" android:versionName="0.2.10">
  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
  <uses-permission android:name="android.permission.EXPAND_STATUS_BAR"/>
@@ -7,12 +7,25 @@
  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
  <queries>
   <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent>
+  <intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.HOME"/></intent>
+  <intent><action android:name="android.settings.HOME_SETTINGS"/></intent>
+  <intent><action android:name="android.settings.APPLICATION_DETAILS_SETTINGS"/><data android:scheme="package"/></intent>
+  <intent><action android:name="android.settings.SETTINGS"/></intent>
+  <package android:name="com.miui.securitycenter"/>
+  <package android:name="com.huawei.systemmanager"/>
+  <package android:name="com.hihonor.systemmanager"/>
+  <package android:name="com.coloros.safecenter"/>
+  <package android:name="com.oplus.safecenter"/>
+  <package android:name="com.smartisanos.security"/>
   <intent><action android:name="android.intent.action.DELETE"/><data android:scheme="package"/></intent>
   <intent><action android:name="android.intent.action.VIEW"/><data android:mimeType="application/vnd.android.package-archive"/></intent>
  </queries>
  <application android:theme="@style/HomeTheme" android:label="AoSorter 桌面" android:icon="@drawable/mark" android:roundIcon="@drawable/mark" android:allowBackup="false" android:usesCleartextTraffic="false" android:supportsRtl="true">
   <provider android:name=".UpdateProvider" android:authorities="com.aosorter.home.updates" android:exported="false" android:grantUriPermissions="true"/>
-  <activity android:name=".Home" android:exported="true" android:launchMode="singleTask" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize|stateAlwaysHidden">
+  <!-- Restore HOME from the saved layout even if the process dies without saved instance state. -->
+  <activity android:name=".Home" android:exported="true" android:launchMode="singleTask"
+      android:stateNotNeeded="true" android:excludeFromRecents="true"
+      android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize|stateAlwaysHidden">
    <intent-filter>
     <action android:name="android.intent.action.MAIN"/>
     <category android:name="android.intent.category.HOME"/>

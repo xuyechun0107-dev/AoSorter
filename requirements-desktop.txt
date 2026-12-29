@@ -1,0 +1,6 @@
+pymobiledevice3==11.78.1
+pywebview==6.2.1
+Pillow==13.0.0
+pyinstaller==6.22.3
+certifi==2026.11.20
+pypinyin==0.55.0

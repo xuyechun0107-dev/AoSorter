@@ -1,0 +1,1060 @@
+{
+  "AI 助手": {
+    "packages": [
+      "com.larus.nova", "com.tencent.hunyuan", "com.moonshot.kimichat", "com.openai.chatgpt",
+      "com.deepseek.chat", "ai.perplexity.app", "com.anthropic.claude", "com.google.android.apps.bard",
+      "ai.x.grok", "com.alibaba.tongyi", "com.microsoft.copilot", "com.baidu.newapp",
+      "com.quora.app.experts", "com.characterai.app", "com.iflytek.spark",
+      "com.tencent.hunyuan.app.chat",
+      "com.guangsuxie.aiwriting"
+    ],
+    "names": [
+      "豆包", "腾讯元宝", "元宝", "通义千问", "通义", "千问", "文心一言", "文小言",
+      "讯飞星火", "夸克AI", "智谱清言", "智谱", "GLM", "天工AI", "秘塔AI搜索",
+      "纳米AI搜索", "海螺AI", "夸克AI助手", "百度文心", "ChatGPT",
+      "OpenAI ChatGPT", "Claude", "Gemini", "Google Gemini", "Grok", "DeepSeek", "Kimi", "Kimi智能助手",
+      "Kimi智能助理", "Perplexity", "Qwen", "Copilot",
+      "Microsoft Copilot", "Poe", "Character.AI", "Pi AI", "Manus", "Meta AI", "元宝AI",
+      "秘塔AI", "智谱AI", "百度AI助手", "讯飞星火大模型", "夸克AI搜索",
+      "DeepSeek深度求索", "通义千问AI", "ChatBox AI", "ChatOn",
+      "光速写作"
+    ],
+    "tokens": [
+      "aichat", "chatbot", "chatgpt", "deepseek", "aiassistant"
+    ],
+    "descriptions": [
+      "大语言模型", "智能对话助手", "生成式人工智能", "AI assistant",
+      "large language model"
+    ]
+  },
+  "知识管理": {
+    "packages": [
+      "com.youdao.note", "com.yinxiang", "com.evernote", "notion.id", "md.obsidian",
+      "com.microsoft.office.onenote", "com.flomo.app", "com.google.android.keep", "net.cozic.joplin",
+      "com.xmind.doughnut", "com.simplemobiletools.notes.pro", "com.automattic.simplenote",
+      "com.zoho.notebook", "com.logseq.app", "com.shiqichuban.android", "com.dotools.note",
+      "com.auramarker.zine", "com.luyun.diary", "com.luyun.pinkdiary", "cn.wps.note",
+      "com.wujiteam.wuji", "com.angding.smartnote", "com.iflytek.vflynote", "cn.com.focus.migi",
+      "com.oh_name", "com.naisnotebj.cssq", "com.dodoyoweet.note",
+      "com.azautobiography.user"
+    ],
+    "names": [
+      "印象笔记", "有道云笔记", "笔记", "便签", "幕布", "闪念胶囊", "飞书妙记", "语雀",
+      "思源笔记", "为知笔记", "浮墨", "墨记", "幕布笔记", "幕布思维导图", "时光序", "卡片笔记",
+      "随手写", "印象时间", "XMind", "MindMaster", "flomo", "Notion",
+      "Logseq", "Obsidian", "Evernote", "OneNote", "Microsoft OneNote", "Google Keep", "Keep Notes",
+      "Joplin", "Simplenote", "Roam Research", "Readwise", "Bear", "Wolai", "Notein", "MarginNote",
+      "WPS便签", "吾记日记", "讯飞语记", "逸记", "每日记", "多多便签", "锤子便签", "华为笔记",
+      "小米笔记", "锤子阅读笔记",
+      "随手笔记", "你的日记", "速记便签", "锤子便笺", "锤子便利贴", "Smartisan Notes", "Idea Pills",
+      "Smartisan Idea Pills"
+    ],
+    "tokens": [
+      "notes", "notebook", "notepad", "memo", "diary", "mindmap",
+      "note", "journals", "mindmaps", "notetaking"
+    ],
+    "descriptions": [
+      "记录笔记", "记笔记", "管理笔记", "知识库管理", "思维导图", "笔记应用",
+      "note taking", "take notes",
+      "记录灵感", "记录日记", "记录生活点滴", "整理笔记", "写日记", "记录想法", "keep a diary",
+      "personal notebook"
+    ]
+  },
+  "开发": {
+    "packages": [
+      "com.github.android", "com.termux", "com.termux.api", "com.termux.widget", "com.termux.tasker",
+      "com.aide.ui", "io.spck", "com.replit.app", "com.foxdebug.acodefree", "com.foxdebug.acode",
+      "com.realvnc.viewer.android", "com.microsoft.rdc.androidx", "com.microsoft.rdc.android",
+      "com.teamviewer.teamviewer.market.mobile", "com.anydesk.anydeskandroid", "com.rustdesk.app",
+      "com.server.auditor.ssh.client", "com.sonelli.juicessh", "com.chisal.app_dev"
+    ],
+    "names": [
+      "Android Studio", "Termux", "GitLab", "GitHub", "Gitee", "AIDE", "VS Code", "Acode", "Replit",
+      "Pydroid 3", "IntelliJ IDEA", "Postman", "CSDN", "掘金",
+      "稀土掘金", "开源中国", "腾讯云", "华为云", "阿里云", "百度智能云", "TeamViewer",
+      "AnyDesk", "RustDesk", "JuiceSSH", "Termius", "向日葵远程控制",
+      "远程控制", "ToDesk", "远程协助"
+    ],
+    "tokens": [
+      "terminal", "ssh", "codeeditor", "ide", "developer", "programming"
+    ],
+    "descriptions": [
+      "编写代码", "编辑源代码", "代码编辑器", "开发者工具", "终端模拟器", "code editor",
+      "terminal emulator"
+    ]
+  },
+  "海外社交": {
+    "packages": [
+      "org.telegram.messenger", "org.telegram.messenger.web", "org.thunderdog.challegram",
+      "com.instagram.android", "com.instagram.lite", "com.instagram.barcelona", "com.whatsapp",
+      "com.whatsapp.w4b", "org.thoughtcrime.securesms", "com.discord", "com.twitter.android",
+      "com.snapchat.android", "com.linkedin.android", "com.facebook.katana", "com.facebook.orca",
+      "com.facebook.lite", "com.facebook.mlite", "com.reddit.frontpage", "com.pinterest", "com.tumblr",
+      "jp.naver.line.android", "com.kakao.talk", "com.viber.voip", "org.joinmastodon.android",
+      "xyz.blueskyweb.app", "com.skype.raider", "com.vkontakte.android", "com.badoo.mobile",
+      "com.tinder", "org.telegram.plus", "com.facebook.pages.app"
+    ],
+    "names": [
+      "WhatsApp", "WhatsApp Business", "Telegram", "Telegram X", "Facebook", "Messenger", "LINE",
+      "KakaoTalk", "Viber", "Instagram", "Instagram Lite", "Threads", "Twitter", "X", "Signal",
+      "Discord", "Reddit", "Snapchat", "Pinterest", "LinkedIn", "领英",
+      "Tinder", "Skype", "Messenger Lite", "Bluesky", "Mastodon", "VK", "Tumblr"
+    ],
+    "tokens": [
+      "telegram", "whatsapp", "instagram"
+    ]
+  },
+  "金融交易": {
+    "packages": [
+      "com.xueqiu.android", "com.hexin.plat.android", "com.eastmoney.android",
+      "com.eastmoney.android.berlin", "com.htsec.phone", "com.futu.trader", "com.futu.moomoo",
+      "com.guosen.android", "com.android.dazhihui", "com.tdx.AndroidNew", "com.haitong.stock",
+      "com.tradingview.tradingviewapp", "com.robinhood.android",
+      "com.yahoo.mobile.client.android.finance", "com.binance.dev", "com.coinbase.android",
+      "com.okinc.okex.gp", "com.webull.stock", "com.android36kr.investment",
+      "com.lanjinger.choiassociatedpress", "com.app.lanjing", "com.datayes.irr", "com.firstcapital",
+      "com.ez08.compass", "com.gf.client", "com.hwabao.hbstockwarning", "com.wenhua.bamboo",
+      "com.jrj.stock.level2", "com.jiuzhouqihuo.mhdxh", "com.swhysc.rongcheng",
+      "com.ss.android.caijing.stock", "com.qmxdata.stock", "com.sscf.investment"
+    ],
+    "names": [
+      "雪球", "同花顺", "同花顺炒股票", "东方财富", "东方财富网", "东方财富Choice", "通达信",
+      "大智慧", "涨乐财富通", "富途牛牛", "富途证券", "华泰证券", "国泰君安君弘", "中信证券",
+      "中信建投", "平安证券", "招商证券", "广发易淘金", "海通e海通财", "国信金太阳", "申万宏源赢家",
+      "老虎证券", "华尔街见闻", "财联社", "Moomoo", "TradingView", "Robinhood",
+      "Webull", "富途", "Binance", "币安", "欧易", "OKX", "Coinbase",
+      "指南针股票", "萝卜投研", "华宝智投", "一创智富通",
+      "金融界", "申万宏源融成", "股掌柜", "华源期货"
+    ],
+    "tokens": [
+      "stocks", "stocktrading", "securities", "stockmarket",
+      "stock", "investing", "stockquotes", "brokerage"
+    ],
+    "descriptions": [
+      "证券交易", "期货交易", "买卖股票", "股票行情", "stock trading",
+      "选股工具", "股票分析", "证券投资", "投资交易", "股票交易", "行情交易"
+    ]
+  },
+  "浏览网盘": {
+    "packages": [
+      "com.tencent.mtt", "com.baidu.netdisk", "com.baidu.searchbox", "com.baidu.searchbox.lite",
+      "com.quark.browser", "com.android.chrome", "com.chrome.beta", "com.chrome.dev",
+      "com.chrome.canary", "org.mozilla.firefox", "org.mozilla.fenix", "org.mozilla.firefox_beta",
+      "org.mozilla.focus", "com.microsoft.emmx", "com.microsoft.emmx.beta", "com.microsoft.skydrive",
+      "com.dropbox.android", "com.google.android.apps.docs", "com.google.android.googlequicksearchbox",
+      "com.ucmobile", "com.UCMobile.intl", "com.uc.browser.en", "com.lemurbrowser.exts",
+      "com.brave.browser", "com.opera.browser", "com.opera.mini.native", "com.vivaldi.browser",
+      "com.duckduckgo.mobile.android", "com.yandex.browser", "com.kiwibrowser.browser",
+      "com.sec.android.app.sbrowser", "com.mi.globalbrowser", "com.huawei.browser", "com.xbrowser.play",
+      "com.alicloud.databox", "com.tencent.weiyun", "com.chinamobile.mcloud", "com.nextcloud.client",
+      "nz.mega.android", "com.box.android", "com.pcloud.pcloud", "com.synology.dsdrive",
+      "com.mmbox.xbrowser.pro", "com.cat.readall",
+      "com.xnrtcxkc.doudoubrowserexpressedition"
+    ],
+    "names": [
+      "百度", "百度极速版", "夸克", "QQ浏览器", "360浏览器", "谷歌浏览器", "夸克网盘",
+      "百度网盘", "阿里云盘", "115生活", "115", "微云", "腾讯微云", "天翼云盘", "蓝奏云",
+      "迅雷云盘", "迅雷云", "百度搜索", "搜狗搜索", "Microsoft Edge", "Edge",
+      "Chrome", "Google Chrome", "Firefox", "Firefox Focus", "OneDrive", "Google Drive", "Google", "谷歌",
+      "云端硬盘", "Google云端硬盘", "Dropbox", "Nextcloud", "MEGA",
+      "Brave", "Opera", "Safari", "Via", "Kiwi Browser", "Vivaldi", "DuckDuckGo", "Bing", "必应",
+      "微软必应", "Yandex", "UC", "坚果云", "夸克浏览器", "百度云", "阿里云盘TV",
+      "123云盘", "百度云网盘", "中国移动云盘", "百度网盘青春版", "DuckDuckGo Browser",
+      "百度APP",
+      "欢喜云", "锤子欢喜云", "Smartisan Cloud", "锤子浏览器", "Smartisan Browser"
+    ],
+    "tokens": [
+      "browser", "webbrowser", "netdisk", "cloudstorage", "cloudrive"
+    ],
+    "descriptions": [
+      "网页浏览", "浏览网页", "云端存储", "网盘服务", "web browser",
+      "cloud storage"
+    ]
+  },
+  "安全隐私": {
+    "packages": [
+      "com.onepassword.android", "com.agilebits.onepassword", "com.x8bit.bitwarden",
+      "com.azure.authenticator", "com.google.android.apps.authenticator2", "com.authy.authy",
+      "com.duosecurity.duomobile", "com.kunzisoft.keepass.free", "com.android.keepass",
+      "com.beemdevelopment.aegis", "com.dashlane", "com.lastpass.lpandroid",
+      "com.avast.android.mobilesecurity", "com.avira.android", "com.qihoo360.mobilesafe",
+      "com.tencent.qqpimsecure", "com.lbe.security", "com.eset.ems2.gp", "proton.android.pass",
+      "com.thinkyeah.galleryvault"
+    ],
+    "names": [
+      "密码", "手机管家", "安全卫士", "安全中心", "火绒安全", "金山毒霸", "360手机卫士",
+      "腾讯手机管家", "安全令牌", "谷歌身份验证器", "1Password", "Bitwarden",
+      "Authy", "LastPass", "Dashlane", "KeePass", "KeePassDX", "KeePass2Android", "Aegis",
+      "Microsoft Authenticator", "Google Authenticator", "Duo Mobile", "Proton Pass",
+      "YubiKey Authenticator", "McAfee", "Avast", "Malwarebytes"
+    ],
+    "tokens": [
+      "authenticator", "passwordmanager", "passwords", "keyring", "antivirus"
+    ],
+    "descriptions": [
+      "密码管理器", "管理密码", "双重认证", "身份验证器", "password manager",
+      "two factor authenticator"
+    ]
+  },
+  "网络工具": {
+    "packages": [
+      "org.zwanoo.android.speedtest", "net.openvpn.openvpn", "de.blinkt.openvpn",
+      "com.wireguard.android", "com.cloudflare.onedotonedotonedotone", "com.tailscale.ipn",
+      "com.zerotier.one", "com.xiaomi.router", "com.tplink.tpm5", "com.tplink.tether",
+      "com.snda.wifilocating", "com.overlook.android.fing", "com.farproc.wifi.analyzer",
+      "com.vrem.wifianalyzer", "com.adguard.android", "com.nordvpn.android", "ch.protonvpn.android",
+      "org.torproject.android", "com.google.android.apps.wifi", "com.njh.biubiu",
+      "w2a.W2Awifi.wujika.cn", "com.wywifittl.wifidg"
+    ],
+    "names": [
+      "网络助手", "随身WiFi", "WiFi万能钥匙", "无线局域网", "路由管理", "小米路由器",
+      "Speedtest", "Speedtest by Ookla", "OpenVPN Connect", "WireGuard", "Tailscale", "Shadowrocket",
+      "Zerotier", "Cloudflare WARP", "1.1.1.1", "Proton VPN", "AdGuard", "Fing", "TP-Link Tether",
+      "华为路由", "biubiu加速器", "网易UU加速器", "UU加速器", "迅游加速器"
+    ],
+    "tokens": [
+      "vpn", "wireguard", "openvpn", "speedtest", "speedcheck", "wifianalyzer", "router",
+      "netmonitor", "nettools", "wifi", "wifitools", "vpnclient"
+    ],
+    "descriptions": [
+      "测试网速", "网络测速", "管理路由器", "网络诊断", "internet speed test",
+      "查看网速", "网络分析工具", "网络监测", "网速测试"
+    ]
+  },
+  "学习翻译": {
+    "packages": [
+      "com.duolingo", "com.jiongji.andriod.card", "cn.com.langeasy.LangEasyLexis", "com.baidu.homework",
+      "com.fenbi.android.solar", "com.fenbi.android.servant", "cn.xuexi.android", "com.youdao.dict",
+      "com.youdao.course", "com.baidu.baidutranslate", "com.google.android.apps.translate",
+      "com.deepl.mobiletranslator", "com.microsoft.translator", "com.shanbay.words",
+      "com.shanbay.sentence", "com.liulishuo.engzo", "com.able.wisdomtree", "com.chaoxing.mobile",
+      "com.netease.edu.ucmooc", "com.netease.edu.study", "com.netease.vopen",
+      "com.sinyee.babybus.recommendapp", "com.kuaiduizuoye.scan", "com.handsgo.jiakao.android",
+      "com.jxedt", "com.quizlet.quizletandroid", "com.ichi2.anki", "org.khanacademy.android",
+      "com.udemy.android", "com.coursera.android", "com.google.android.apps.classroom",
+      "com.busuu.android.enc", "com.memrise.android.memrisecompanion", "com.pleco.chinesesystem",
+      "com.zuoyebang.knowledge", "com.pcncn.jj", "com.zybang.parent", "com.eduyun.app.factory.ykt",
+      "com.zmzx.college.search", "com.world.compet", "com.mampod.ergedd", "air.com.gongfubb.wksz",
+      "com.tal.abctimelibrary", "com.drpanda.chineseacademy.mi", "com.jsfc.beicidaren", "com.hhdd.kada",
+      "com.haojiazhang.activity", "com.kidsplus.bobo", "com.putao.KidReading.bookbook",
+      "com.mytian.appstore.rz", "com.jkydt.app", "cn.com.langeasy.EasyListen", "com.xiaobanlong.main",
+      "com.sinyee.babybus.world", "com.towords", "com.xuexue.ai.english.android", "com.rj.syslearning",
+      "com.lutongnet.brainadventure.plugin", "com.guliguli.youxiao", "com.immusician.music",
+      "com.ihuman.english", "com.ihuman.pinyin", "com.ihuman.imath", "org.geekbang.geekTime",
+      "com.hongen.app.word", "com.qb.qtranslator", "com.sinyee.babybus.voicerecognition",
+      "com.duia.duiaapp", "com.sinyee.babybus.cake", "com.sinyee.babybus.cube",
+      "com.enhance.kmf.words.wordsapplication", "com.sinyee.babybus.abc", "com.eusoft.recite.de",
+      "com.sinyee.babybus.goodnight", "com.sinyee.babybus.season", "com.jskj.youxuetong",
+      "com.zhan.toefltom", "com.sinyee.babybus.fireman", "com.zhan.ieltstiku", "com.gfusoft.pls",
+      "com.sinyee.education.shape", "com.eagersoft.youzy.youzy", "air.com.bbfriend.ddtc",
+      "com.sinyee.babybus.babyhospital", "com.handsgo.jiakao.android.kehuo", "com.cdel.accmobile",
+      "com.caiyuninterpreter.activity", "com.dd.dingdonglive", "com.kid58.lianyong.park",
+      "com.dingyi.duowei",
+      "com.bb.zbwl", "com.sfszzk.app", "com.ikaoshi.ncre", "com.belly.cadavericatlas",
+      "com.yizhilu.zhuoyueparent", "com.jtyjy.jkxteacher", "com.xuandou.rtqc.qxc",
+      "com.berryee.train", "com.yafangwanhui.www", "com.jkzhiyun.aixueche",
+      "com.apicloud.A6999270760613", "com.hundun.yanxishe", "com.yuantiku.target",
+      "uni.app.UNIEF791D9", "com.weixun.studente_education", "com.jiakaobang",
+      "com.euler.math", "com.ytuymu", "com.yuantiku.husky", "uni.app.UNIF037081",
+      "com.cobocn.hdms.app", "com.perfectapp", "com.lingoq.letspeak",
+      "com.kuaicheng.ktjk", "cn.echolingo.appv2"
+    ],
+    "names": [
+      "多邻国", "百词斩", "百词斩爱阅读", "不背单词", "每日英语听力", "学习强国", "作业帮",
+      "小猿搜题", "猿辅导", "猿题库", "扇贝单词", "扇贝阅读", "墨墨背单词", "学而思",
+      "学而思网校", "网易有道词典", "有道", "有道翻译官", "金山词霸", "学习通", "慕课",
+      "中国大学MOOC", "网易公开课", "高途", "猿编程", "驾考宝典", "驾校一点通", "粉笔",
+      "雨课堂", "智慧树", "宝宝巴士", "小伴龙", "知到", "喜课", "斑马AI学", "猿口算",
+      "多邻国英语", "叫叫", "Duolingo", "DeepL", "Anki", "AnkiDroid",
+      "Quizlet", "Coursera", "Udemy", "Busuu", "Memrise", "Khan Academy", "TED", "Classroom",
+      "Google Classroom", "作业帮家长版", "作业帮口算", "作业精灵", "智慧中小学",
+      "快对AI", "快对作业", "极客时间", "小站托福", "小站雅思", "宝宝巴士世界", "洪恩识字",
+      "洪恩数学", "正保会计网校", "腾讯翻译君", "彩云小译", "叮咚乐园", "派对主题乐园",
+      "小猿专项学", "小猿优课", "小猿学练机", "米考试", "米考试四六级", "唯寻网校", "雅方咨询", "洋葱学园", "欧拉乐园", "奇言口语",
+      "不土不木规范", "EchoLingo", "贝乐虎拼音"
+    ],
+    "tokens": [
+      "dictionary", "translation", "translator", "flashcards", "vocabulary",
+      "education", "learning", "vocab", "exam", "math", "quiz", "schoolapp",
+      "englishlearning", "vocabularybuilder", "languagelearning"
+    ],
+    "families": [
+      "com.sinyee.babybus", "com.duolingo"
+    ],
+    "descriptions": [
+      "背单词", "语言学习", "在线学习", "学习英语", "翻译工具", "外语学习", "在线课程",
+      "早教启蒙", "learn languages", "language learning",
+      "language translator",
+      "英语口语", "在线教育", "教育培训", "在线课堂", "课程学习", "考试备考", "学科辅导", "错题整理", "早期教育", "翻译软件",
+      "背诵单词", "exam preparation"
+    ]
+  },
+  "阅读": {
+    "packages": [
+      "com.tencent.weread", "com.qq.reader", "com.ss.android.article.news",
+      "com.ss.android.article.lite", "com.tencent.news", "com.dragon.read", "com.amazon.kindle",
+      "com.netease.newsreader.activity", "com.sina.news", "com.sohu.newsclient", "com.ifeng.news2",
+      "com.thepaper.cn", "com.caixin.news", "com.peopleapp.people", "com.cctv.news",
+      "com.qidian.QDReader", "com.chaozh.iReaderFree", "com.duokan.reader", "com.shuqi.controller",
+      "com.jjwxc.reader", "com.douban.book.reader", "com.kuaikan.comic", "com.ac.qq", "com.dmzj.manhua",
+      "com.luojilab.player", "com.google.android.apps.books", "com.google.android.apps.magazines",
+      "org.wikipedia", "com.medium.reader", "com.nytimes.android", "com.feedly",
+      "com.noinnion.android.greader.reader", "com.flyersoft.moonreader", "com.flyersoft.moonreaderp",
+      "com.kobobooks.android", "com.linecorp.webtoon", "com.kmxs.reader", "com.qq.ac.android",
+      "com.yueyou.adreader", "com.sixrpg.opalyer", "com.faloo.BookReader4Android", "com.sfacg",
+      "com.tipsoon.android", "com.bikann.mfxssk", "com.chaozh.iReaderFree15", "com.dz.mfxsqj",
+      "com.duyao.poisonnovel", "com.duyao.poisonnovelgirl", "com.wbxm.icartoon", "com.cbnweekly",
+      "com.fengwo.reading", "com.huabenapp", "com.naver.linewebtoon.cn", "io.dushu.fandengreader",
+      "com.kuangxiang.novel", "com.cliff", "com.dudiangushi.dudiangushi", "com.insthub.voguemini",
+      "com.aikan", "com.itcode.reader", "com.martian.ttbook", "com.cnbizmedia.shangjie",
+      "com.rakutec.android.iweekly", "com.ishugui", "com.baidu.yuedu", "com.huxiu", "cn.youth.news",
+      "com.jifen.qukan", "news.cnr.cn", "cn.thecover.www.covermedia", "com.woshipm.news",
+      "cn.com.gxrb.client", "com.tysci.titan",
+      "com.cnki.pot", "com.migu.book.zhongxin", "com.eggflower.read",
+      "com.netease.a13.avg", "com.woodleaves.read", "com.pengyuzephon.epubreader",
+      "com.dt.maoyu", "com.ushaqi.zhuishushenqi.ninenine", "com.hy.hygsh",
+      "com.yxwujie.shenkongtu", "com.mumuyuedu.mmydreader", "app.zhendong.reamicro",
+      "net.edushu", "com.ppm.phoenix.book.pub", "com.zhihu.vip.android",
+      "com.songduyun.app", "com.zheli.zheliapp", "com.qlyjtec.dastantv",
+      "com.quhui.changkan.news", "com.xinxuan.fanshuzhinengban",
+      "com.niulasong.wristtale", "com.sanlian.zhongdu"
+    ],
+    "names": [
+      "微信读书", "QQ阅读", "番茄免费小说", "得到", "澎湃新闻", "财新", "财新网", "光明日报",
+      "人民日报", "新华社", "央视新闻", "南方周末", "起点读书", "掌阅", "书旗小说",
+      "晋江小说阅读", "多看阅读", "微信听书", "七猫免费小说", "腾讯动漫", "快看漫画", "今日头条",
+      "知乎日报", "搜狐新闻", "网易新闻", "百度文库", "豆瓣阅读", "少数派", "36氪", "虎嗅",
+      "IT之家", "钛媒体", "知网", "中国知网", "维基百科", "看理想", "博客园", "简书",
+      "Kindle", "Amazon Kindle", "Google Play 图书", "Moon+ Reader",
+      "Pocket", "Medium", "Flipboard", "Feedly", "Inoreader", "Wikipedia", "哔哩哔哩漫画",
+      "轻芒阅读", "KOReader", "樊登读书", "帆书", "有书", "简讯", "藏书馆", "央广网",
+      "起点中文网", "轻读", "免费小说大全", "锤子阅读", "乐读", "一点资讯", "ZAKER",
+      "凤凰新闻", "环球时报",
+      "易次元", "盐言故事", "三联中读", "凤凰书苑", "帆书智能版", "少年越读", "蛋花免费小说", "常读免费小说", "咪咕书香", "黑岩品悦",
+      "Smartisan Reader"
+    ],
+    "tokens": [
+      "news", "reader", "ebook", "ebooks", "ebookreader", "novel", "comics", "manga",
+      "bookreader", "epubreader", "newsreader", "epub", "bookstore", "newspaper",
+      "magazine"
+    ],
+    "descriptions": [
+      "新闻客户端", "小说阅读", "电子书阅读", "阅读小说", "每日新闻", "阅读漫画",
+      "ebook reader", "news reader",
+      "阅读图书", "数字阅读", "图书阅读", "阅读平台", "小说平台", "看小说", "分级阅读", "手机阅读", "漫画平台", "在线阅读",
+      "read books"
+    ]
+  },
+  "智能生活": {
+    "packages": [
+      "com.xiaomi.smarthome", "com.huawei.smarthome", "com.tuya.smart", "com.tuya.smartlife",
+      "com.videogo", "com.google.android.apps.chromecast.app", "com.samsung.android.oneconnect",
+      "io.homeassistant.companion.android", "com.jd.smart", "com.gree.greesmarthome",
+      "com.midea.ai.appliances", "com.haier.uhome.uplus", "com.lumiunited.aqarahome",
+      "com.roborock.smart", "com.amazon.dee.app", "com.xiaomi.mico", "com.tplink.iot",
+      "com.eufylife.smarthome", "com.philips.lighting.hue2",
+      "com.cylan.yueban", "com.lujan.app", "com.pingwang.elink", "com.lssh.tesna",
+      "com.mxchip.philips", "com.elejometa.obtuneai.obtune_ai",
+      "com.yaoshibao.smartcommunity", "com.tek.merry.globalpureone",
+      "com.juji.technology"
+    ],
+    "names": [
+      "米家", "小爱同学", "小度", "小度音箱", "华为智慧生活", "智慧生活", "涂鸦智能", "海尔智家",
+      "美的美居", "格力+", "华为智能家居", "萤石云视频", "乔安智联", "石头智能", "云鲸智能",
+      "Aqara Home", "Mi Home", "Xiaomi Home", "Tuya Smart", "Smart Life", "Google Home",
+      "Home Assistant", "SmartThings", "Alexa", "Amazon Alexa", "Tapo", "Roborock", "Philips Hue",
+      "小爱音箱", "美居", "萤石云", "小布助手", "小艺", "小艺助手", "小米音箱", "华为智慧屏",
+      "添可生活", "飞利浦水健康", "涂鸦智能生活", "格力加", "小京鱼", "科沃斯机器人"
+    ],
+    "tokens": [
+      "smarthome", "homeautomation", "smartlife",
+      "smarthouse", "smarthub", "smartcamera", "homecontrol"
+    ],
+    "descriptions": [
+      "智能家居", "控制家电", "控制智能设备", "smart home",
+      "管理智能设备", "智能设备管理", "智能硬件管理", "智能设备中枢", "控制家用电器", "家庭安防", "管理智能家居", "智能照明系统",
+      "蓝牙耳机配套"
+    ]
+  },
+  "政务服务": {
+    "packages": [
+      "com.hicorenational.antifraud", "com.tmri.app.main", "cn.gov.tax.its", "cn.gov.zwfw.pub",
+      "com.digitalgd.dgyss",
+      "com.runsdata.socialsecurity.shanxi"
+    ],
+    "names": [
+      "交管12123", "国家反诈中心", "国家政务服务平台", "个人所得税", "云上办税", "掌上12333",
+      "电子社保卡", "国家社会保险公共服务平台", "国家移民管理局", "浙里办", "随申办市民云", "随申办",
+      "粤省事", "粤商通", "京通", "闽政通", "皖事通", "江苏政务服务", "苏服办", "穗好办",
+      "川渝通", "天府通办", "渝快办", "苏周到", "豫事办", "爱山东", "蒙速办", "鄂汇办",
+      "吉事办", "冀时办", "秦务员", "贵人服务", "赣服通", "湘易办", "云南办事通",
+      "民生山西", "北京通", "龙江人社"
+    ],
+    "tokens": [
+      "egov", "govservice",
+      "socialsecurity", "egovernment", "governmentservices"
+    ],
+    "descriptions": [
+      "政务服务", "政务办事", "社保查询", "公积金查询", "办税服务"
+    ]
+  },
+  "医疗健康": {
+    "packages": [
+      "com.gotokeep.keep", "com.mi.health", "cn.hsa.app", "com.jd.jdhealth", "com.huawei.health",
+      "com.xiaomi.hm.health", "com.xiaomi.wearable", "com.huawei.bone",
+      "com.huami.watch.hmwatchmanager", "com.samsung.android.app.shealth",
+      "com.google.android.apps.fitness", "com.google.android.apps.healthdata",
+      "com.fitbit.fitbitmobile", "com.strava", "com.garmin.android.apps.connectmobile",
+      "com.nike.plusgps", "com.nike.ntc", "com.haodf.android", "com.dxy.dxyer", "com.dxy.consumer",
+      "com.guahao.app", "com.boohee.one", "com.codoon.gps", "com.myfitnesspal.android",
+      "com.headspace.android", "com.calm.android", "com.urbandroid.sleep", "com.dailyyoga.cn",
+      "com.sportq.fit", "com.hnjc.dl", "im.xingzhe", "gz.lifesense.weidong", "com.fxkj.huabei",
+      "com.smilodontech.iamkicker", "com.gosport", "com.yetu.appliction", "cn.ledongli.ldl",
+      "com.justjump.loop",
+      "uni.UNICC04ABA", "com.wuhan.ayl", "com.wqrehab.agent",
+      "com.anguomob.decompression"
+    ],
+    "names": [
+      "Keep", "国家医保服务平台", "小米运动健康", "平安好医生", "京东健康", "丁香园", "丁香妈妈",
+      "丁香医生", "好大夫在线", "春雨医生", "微医", "医鹿", "药师帮", "用药助手", "薄荷健康",
+      "咕咚", "悦动圈", "叮当快药", "百度健康", "药房网商城", "Zepp", "Zepp Life",
+      "Mi Fitness", "Huawei Health", "Google Fit", "Fitbit", "Garmin Connect", "Strava",
+      "Samsung Health", "Nike Run Club", "NRC", "MyFitnessPal", "Headspace", "Calm", "Sleep Cycle",
+      "美柚", "大姨妈", "宝宝树孕育", "薄荷", "体重小本", "乐动力", "乐心健康", "每日瑜伽",
+      "滑呗", "多锐", "华为运动健康"
+    ],
+    "tokens": [
+      "health", "healthcare", "fitness", "workout", "pedometer", "hospital", "pharmacy",
+      "heartrate", "bloodpressure", "sleeptracker", "fitnesstracker", "runningtracker",
+      "meditation"
+    ],
+    "descriptions": [
+      "预约挂号", "健康管理", "运动记录", "记录运动", "在线问诊", "健身训练",
+      "workout tracker", "fitness tracker",
+      "医疗服务", "陪诊服务", "健康记录", "体重管理", "在线医疗", "互联网医院", "记录睡眠", "计步工具", "运动健身", "健身计划"
+    ]
+  },
+  "跨境电商": {
+    "packages": [
+      "com.amazon.mShop.android.shopping", "com.ebay.mobile", "com.alibaba.aliexpresshd",
+      "com.einnovation.temu", "com.shopee.sg", "com.shopee.my", "com.shopee.tw", "com.shopee.id",
+      "com.shopee.ph", "com.shopee.th", "com.shopee.vn", "com.lazada.android", "com.zzkko",
+      "com.alibaba.intl.android.apps.poseidon", "com.amazon.sellermobile.android", "com.etsy.android",
+      "ru.ozon.app.android", "com.contextlogic.wish", "com.walmart.android", "com.borderxlab.bieyang",
+      "com.wonderfull.mobileshop",
+      "jumei.soulnest.com.cn"
+    ],
+    "names": [
+      "Amazon", "Amazon Shopping", "Amazon Seller", "亚马逊", "亚马逊购物",
+      "亚马逊卖家", "速卖通", "全球速卖通", "AliExpress", "Shopee", "虾皮购物",
+      "虾皮", "Lazada", "Temu", "eBay", "Ozon", "Wish", "SHEIN",
+      "希音", "考拉海购", "Alibaba.com", "Etsy", "Walmart", "Costco",
+      "考拉海购国际", "拼多多海外版"
+    ],
+    "tokens": [
+      "aliexpress"
+    ],
+    "descriptions": [
+      "跨境电商", "跨境购物", "海淘购物"
+    ]
+  },
+  "游戏": {
+    "packages": [
+      "com.tencent.tmgp.sgame", "com.tencent.tmgp.pubgmhd", "com.miHoYo.Yuanshen", "com.netease.party",
+      "com.netease.x19", "com.hypergryph.arknights", "com.tencent.tmgp.supercell.clashofclans",
+      "com.tencent.lolm", "com.tencent.tmgp.speedmobile", "com.tencent.tmgp.cf", "com.tencent.tmgp.cod",
+      "com.tencent.tmgp.dfm", "com.miHoYo.hkrpg", "com.miHoYo.Nap", "com.miHoYo.enterprise.NGHertz",
+      "com.miHoYo.GenshinImpact", "com.HoYoverse.hkrpgoversea", "com.HoYoverse.Nap", "com.netease.dwrg",
+      "com.netease.onmyoji", "com.netease.my", "com.netease.h75na", "com.netease.hyxd",
+      "com.happyelements.AndroidAnimal", "com.kiloo.subwaysurf", "com.mojang.minecraftpe",
+      "com.roblox.client", "com.supercell.clashofclans", "com.supercell.clashroyale",
+      "com.supercell.brawlstars", "com.king.candycrushsaga", "com.nianticlabs.pokemongo",
+      "com.tencent.ig", "com.pubg.krmobile", "com.activision.callofduty.shooter", "com.mobile.legends",
+      "com.riotgames.league.wildrift", "com.valvesoftware.android.steam.community", "com.taptap.tds",
+      "com.play.taptap", "com.google.android.play.games", "com.tencent.KiHan",
+      "com.sqw.yxmys.yxmys_gdt3", "com.tencent.tmgp.party", "com.twqj.sbqj9",
+      "com.tencent.tmgp.yyslscn", "com.xianyud.qs.cn", "com.tencent.tmgp.dwrg",
+      "com.tencent.tmgp.bairimeng.dmmdzz", "com.xjskp.gztv1.hnsc", "com.tencent.nrc",
+      "com.tencent.tmgp.pvz2hdtxyyb", "com.tencent.tmgp.qjnn", "com.lilithgames.samo.android.cn",
+      "com.tencent.tmgp.aceracer", "com.tencent.jkchess", "com.meta.box",
+      "com.minitech.miniworld.TMobile.mi", "com.tencent.gamehelper.smoba", "com.bairimeng.dmmdzz.mi",
+      "com.outfit7.talkingtomgoldrun.mi", "com.tencent.gamereva", "com.tencent.gamehelper.speed",
+      "com.tencent.qt.qtl", "com.dalongtech.cloud", "com.bbqstudio.bbqq.mi", "com.tencent.shootgame",
+      "com.wooduan.ssjj.mi", "com.volvapps.ef3.x.mi", "com.ilongyuan.implosion.mi",
+      "com.coolfishgames.ironforce.mi", "com.crisisfire.android.mi", "com.hottagames.hotta.mi",
+      "com.yyxx.qyj2.mi", "com.bilibili.priconne.mi", "com.gbits.atm.mi", "com.pkwan.op.mi",
+      "com.papegames.nn4.mi", "com.youzu.snsgz2.mi", "com.denachina.g13002010.mi",
+      "com.galasports.championsfc.mi", "com.sy.ydcs.mi", "com.xyjx.hardtime.mi",
+      "com.shandagames.shelter.mi", "com.playcrab.kos.mi", "com.shiyue.sszg.mi",
+      "com.q1.LWSY.android.mi", "com.pwrd.hhz.mi", "com.sy.jlsd.mi", "com.tencent.hyrzol",
+      "com.ycgame.smsy.mi", "com.sj3975.rxcsm.mi", "com.ssjd.mi", "com.zlongame.mhmnz.mi",
+      "com.ledou.mhjy.mi", "com.tencent.tmgp.sskgame", "com.tencent.tmgp.mt4", "com.jedigames.p16s.mi",
+      "com.droidhang.ad.mi", "com.bingougame.tgsw.mi", "com.pwrd.wlwz.mi", "com.tencent.hxgame",
+      "com.tencent.tmgp.qqx5", "com.playcrab.dazhangmen2.mi", "com.seasun.jxsj2.mi",
+      "com.tencent.tmgp.tmsk.qj2", "com.xishanju.mysy.mi", "com.GF.apcgcncn.hwyad.mi",
+      "com.jiguang.dtszj.mi", "com.tencent.tmgp.wec", "com.tencent.tmgp.xxsy",
+      "com.tencent.tmgp.xymobile", "com.m37.yhjyj.mi", "com.anzhuojpzmg.ckhd.mi", "com.wanda.sdyxz.mi",
+      "com.hoolai.hlsg2.mi", "com.bilibili.blhx.mi", "com.aiyagames.snwzx.mi", "com.joym.legendhero.mi",
+      "com.hungrydragon.ylxj.mi", "com.kunpo.myhome.mi", "com.outfit7.mytalkingtom2.mi",
+      "com.playrix.township.chukong.mi", "com.leiting.gumballs.mi", "com.cmplay.dancingline.mi",
+      "com.fgol.hsw.mi", "com.wepie.snake.new.mi", "com.tencent.tmgp.jnbg2", "com.ledou.mhhy.mi",
+      "com.cmcm.arrowio_cn.mi", "com.happyelements.AndroidClover.mob", "com.bairimeng.snake.mi",
+      "com.wb.gzsj2.mi", "com.yodo1.rodeo.mi", "com.wyd.hero.dandandao.mi", "cn.ultralisk.balala4.wali",
+      "com.martian.RoomEscape1.mi", "com.zplay.migupopstar.mi", "com.ikoalabear.x5ol.mi",
+      "com.ilongyuan.deemo.mi", "com.ustwo.monumentvalleyzz", "com.fgol.xiaomi",
+      "com.outfit7.mytalkingtomfree", "com.mfp.jelly.xiaomi", "com.yodo1.ctr2.XIAOMI_01",
+      "com.happyelements.happyfishandroidmi", "com.outfit7.talkingtom", "com.brianbaek.popstar",
+      "com.outfit7.talkingtom2free", "com.tencent.pao", "com.ddianle.lovedance.mi", "com.tencent.peng",
+      "com.popcap.pvz2cthdxm", "com.tencent.game.rhythmmaster", "com.game.universeatm.mi",
+      "com.joym.armorbear.mi", "com.joym.xiongdakuaipao", "com.yodo1.SkiSafari.XIAOMI_01",
+      "com.yodo1.skisafari2.mi", "com.imangi.templerun2", "com.yuetu.shentu.longzhi",
+      "com.tencent.letsgo", "com.tencent.tmgp.jx3m", "com.taiyouxi.ifsanguo.mi",
+      "com.tencent.tmgp.dpcq", "com.baitian.szx.lxywq.mi", "com.tencent.tmgp.hjol",
+      "com.tencent.zqry2018", "com.shenghe.wzcq.mi", "com.youzu.g36.mi", "com.youzu.nsttd.mi",
+      "com.next.netcraft.mi",
+      "com.nd.he.mi", "com.wanmei.zhuxian.mi", "com.hero.sm.mi", "com.gaea.aotu1.mi",
+      "com.hermes.ygame.mi", "com.qidian.dldl.mi", "com.qqgame.mic", "com.jsqq.alsp.mi",
+      "com.pokemon.awakening.mi", "com.tencent.tmgp.wuxia", "com.cqzzdlq.mi",
+      "org.cocos2dx.zmxy.mi", "com.r2games.myhero.mi", "com.tencent.tmgp.djsy",
+      "com.kurogame.haru.mi", "com.jumpw.mobile300.mi", "com.shyw.yzy.mi",
+      "com.ltgame.atmcard.mi", "com.taiyouxi.tk2.mi", "com.tomato.wbqj.mi",
+      "com.windforce.wjxt.mi", "com.lywl.xbxxz.mi", "com.leniu.xlwy.mi",
+      "com.tanwan.yscq.mi"
+    ],
+    "names": [
+      "王者荣耀", "和平精英", "原神", "我的世界", "蛋仔派对", "明日方舟", "开心消消乐",
+      "崩坏：星穹铁道", "崩坏3", "星穹铁道", "绝区零", "英雄联盟手游", "部落冲突", "皇室战争",
+      "荒野乱斗", "金铲铲之战", "第五人格", "阴阳师", "元气骑士", "重返未来1999", "王者营地",
+      "掌上英雄联盟", "三角洲行动", "穿越火线", "QQ飞车", "QQ炫舞", "梦幻西游", "逆水寒",
+      "地铁跑酷", "迷你世界", "光遇", "重生细胞", "炉石传说", "天天酷跑", "球球大作战",
+      "无尽冬日", "恋与深空", "鸣潮", "和平营地", "TapTap", "Steam",
+      "Steam Link", "Roblox", "PUBG Mobile", "Genshin Impact", "Honkai Star Rail", "Clash of Clans",
+      "Clash Royale", "Pokémon GO", "Minecraft", "Epic Games", "迷你世界手游",
+      "火影忍者", "英雄没有闪", "神兵奇迹", "燕云十六声", "仙遇", "逃跑吧！少年", "向僵尸开炮",
+      "洛克王国：世界", "植物大战僵尸2", "奇迹暖暖", "万龙觉醒", "王牌竞速", "233乐园",
+      "汤姆猫跑酷", "幻塔", "明日之后", "暗区突围", "无畏契约", "无畏契约源能行动", "永劫无间",
+      "使命召唤手游", "贪吃蛇大作战", "饥饿鲨世界", "割绳子2", "铁锈战争", "疯狂动物园", "放置奇兵",
+      "纪念碑谷", "纪念碑谷2", "纪念碑谷3", "节奏大师", "神庙逃亡", "神庙逃亡2", "梦幻花园",
+      "梦幻家园", "梦想城镇", "天天爱消除", "乱世王者", "消灭星星", "碧蓝航线", "光与夜之恋",
+      "少女前线", "腾讯先锋", "掌上飞车", "鸣潮国际服", "暴雪战网", "战网", "元梦之星",
+      "王者传奇", "极无双", "剑网3指尖江湖", "斗破苍穹异火重燃", "全民冠军足球", "三国杀",
+      "螺旋圆舞曲", "奶块", "龙之神途", "三国志战略版", "猫和老鼠", "欢乐钓鱼大师", "红警OL",
+      "派对之星", "忍者必须死3", "阴阳师百闻牌", "梦幻西游手游", "部落冲突皇室战争", "率土之滨",
+      "穿越火线枪战王者", "绝地求生", "绝地求生刺激战场", "蔚蓝档案", "世界之外", "百战天虫",
+      "保卫萝卜", "保卫萝卜4", "迷你枪战精英", "剑与远征", "和平精英体验服", "游戏空间", "游戏中心",
+      "游戏盒子",
+      "英魂之刃", "创造与魔法", "花亦山心之月", "新斗罗大陆", "英雄杀", "爱琳诗篇", "口袋觉醒", "天涯明月刀世界", "造梦西游4",
+      "我的勇者", "妄想山海", "战双帕弥什", "奥特曼王者传奇", "极无双2", "我本千金", "无极仙途", "想不想修真", "驯龙物语", "原始传奇",
+      "300大作战"
+    ],
+    "tokens": [
+      "aligames", "game", "games", "gaming", "sudoku", "solitaire", "chess",
+      "cocos2dx", "gameplay", "mobilegame", "mobilegames", "gamecenter"
+    ],
+    "descriptions": [
+      "角色扮演游戏", "休闲游戏", "策略游戏", "动作游戏", "益智游戏", "一款游戏", "手机游戏",
+      "角色扮演手游", "role playing game", "puzzle game",
+      "strategy game", "arcade game",
+      "正版手游", "竞技手游", "冒险手游", "策略手游", "仙侠手游", "回合制手游", "网络手游", "开放世界手游", "卡牌对战", "多人在线游戏",
+      "动作冒险游戏", "模拟经营游戏", "休闲益智", "动作闯关", "沙盒游戏", "角色扮演类游戏", "塔防游戏", "RPG游戏",
+      "adventure game", "casual game", "multiplayer game", "simulation game"
+    ]
+  },
+  "社交": {
+    "packages": [
+      "com.tencent.mm", "com.tencent.mobileqq", "com.tencent.qqlite", "com.tencent.mobileqqi",
+      "com.tencent.mobileqqhd", "com.qzone", "com.sina.weibo", "com.sina.weibolite", "com.xingin.xhs",
+      "com.zhihu.android", "com.immomo.momo", "cn.soulapp.android", "com.ruguoapp.jike",
+      "com.baidu.tieba", "com.p1.mobile.putong", "com.douban.frodo", "com.yy.hiyo", "com.yy.yymobile",
+      "com.android.contacts", "com.android.dialer", "com.android.mms", "com.android.messaging",
+      "com.google.android.dialer", "com.google.android.apps.messaging", "com.google.android.contacts",
+      "me.ddkj.cp", "com.xiaoenai.app", "com.tongzhuo.tongzhuogame", "com.duitang.main",
+      "com.weimi.mzg.ws", "com.weico.international", "com.shougongke.crafter", "com.taihe.fans",
+      "com.wodi.who", "com.yy.ourtimes", "com.mosheng", "com.xyhui", "com.yyk.knowchat", "com.yiyou.ga",
+      "com.lanjingren.ivwen", "com.iqiyi.qixiu", "com.hupu.games", "com.suanaiyanxishe.loveandroid",
+      "com.scenesocial.scene_social", "com.kouxinapp.mobile", "com.tie520",
+      "com.shengji.mskj", "com.novon.amelink", "com.qianfei.shujian", "com.qiyuan.sky",
+      "com.zeroclub.all", "com.luckywine.shop", "com.yuanyin.app", "cn.iclans.yang",
+      "com.qzywl.musi", "com.seek.app", "com.eqiday.yled", "mlcapp.cn.jeoma",
+      "com.fangju.dabu", "com.shb.dau", "com.woyue.batchat", "com.yuanye.rentfriends",
+      "com.yindong.voice"
+    ],
+    "names": [
+      "微信", "QQ", "手机QQ", "QQ轻聊版", "QQ空间", "QQ国际版", "微博", "小红书",
+      "知乎", "百度贴吧", "贴吧", "探探", "陌陌", "即刻", "微博轻享版", "豆瓣", "TT语音",
+      "飞聊", "比心", "虎扑", "米聊", "多闪", "易信", "LOFTER", "最右", "皮皮虾",
+      "探探交友", "信息", "聊天", "电话", "联系人", "拨号", "通讯录", "微信电话本", "消息",
+      "短信", "QQ频道", "新浪微博", "WeChat", "Weixin", "REDnote",
+      "Xiaohongshu", "Weibo", "Soul", "Momo", "QQi", "Google Messages", "Duo", "FaceTime",
+      "微信 for Android", "QQ HD", "微博国际版", "MOMO陌陌", "爱聊", "玩吧",
+      "美篇", "堆糖", "小恩爱", "小米社区", "花粉俱乐部", "荣耀俱乐部", "vivo社区",
+      "OPPO社区", "锤子科技论坛", "一加社区",
+      "随时约", "慕斯星球", "锤子科技社区", "锤子论坛", "子弹短信", "聊天宝"
+    ],
+    "tokens": [
+      "messenger", "dialer", "messages", "contacts", "messaging", "sms", "chat",
+      "mms", "phonebook", "phonecontacts", "socialchat", "dating", "messagingapp"
+    ],
+    "descriptions": [
+      "即时通讯", "即时通信", "语音交友", "社交平台", "聊天工具", "instant messaging",
+      "messenger app",
+      "同城交友", "聊天交友", "兴趣交友", "社交软件", "约会交友", "交友平台", "交友社区", "交友聊天", "社交应用", "群组聊天",
+      "即时聊天"
+    ]
+  },
+  "影音": {
+    "packages": [
+      "com.tencent.qqmusic", "com.netease.cloudmusic", "com.kugou.android", "com.kugou.android.lite",
+      "cn.kuwo.player", "com.tencent.qqlive", "com.hunantv.imgo.activity", "tv.danmaku.bili",
+      "com.bilibili.app.in", "com.bilibili.app.blue", "com.ss.android.ugc.aweme",
+      "com.ss.android.ugc.aweme.lite", "com.ss.android.ugc.live", "com.smile.gifmaker",
+      "com.kuaishou.nebula", "com.ss.android.article.video", "com.ximalaya.ting.android",
+      "app.podcast.cosmos", "com.luna.music", "com.qiyi.video", "com.qiyi.video.lite",
+      "com.youku.phone", "com.tencent.karaoke", "com.tencent.weishi", "com.sohu.sohuvideo",
+      "com.cctv.yangshipin.app", "com.cctv.cntv", "com.pplive.androidphone", "com.cmcc.cmvideo",
+      "com.duowan.kiwi", "air.tv.douyu.android", "com.yibasan.lizhifm", "fm.qingting.qtradio",
+      "com.xs.fm", "com.google.android.youtube", "com.google.android.apps.youtube.music",
+      "com.google.android.youtube.tv", "com.google.android.apps.podcasts", "com.spotify.music",
+      "org.videolan.vlc", "com.mxtech.videoplayer.ad", "com.mxtech.videoplayer.pro",
+      "com.netflix.mediaclient", "com.amazon.avod.thirdpartyclient", "com.amazon.mp3",
+      "com.audible.application", "com.apple.android.music", "com.apple.atve.androidtv",
+      "com.disney.disneyplus", "com.zhiliaoapp.musically", "com.ss.android.ugc.trill",
+      "tv.twitch.android.app", "com.soundcloud.android", "com.bambuna.podcastaddict",
+      "au.com.shiftyjelly.pocketcasts", "de.danoeh.antennapod", "org.schabi.newpipe",
+      "com.maxmpz.audioplayer", "com.bandcamp.android", "com.google.android.videos",
+      "com.plexapp.android", "com.phoenix.read", "cn.cntv", "com.cctv.yangshipin.app.androidp",
+      "com.happyteam.dubbingshow", "bubei.tingshu.pro", "com.touchtv.touchtv",
+      "com.tencent.tmgp.sixrooms", "com.baidu.video", "com.qihakeji.videoparsemusic", "com.ss.readpoem",
+      "com.funshion.video.mobile", "com.zq.live", "com.miui.video", "com.babycloud.hanju",
+      "com.bokecc.dance", "com.baidu.haokan", "com.hiresmusic", "com.wondertek.miguaikan",
+      "com.gtan.church", "com.hualumedia.opera", "com.tencent.nbagametime", "com.audio.tingting",
+      "com.huajiao", "com.meelive.ingkee", "com.wasu.wasuvideoplayer", "cn.v6.sixrooms",
+      "com.m1905.mobilefree", "com.chinablue.tv", "com.mw2c.guitartabsearch", "com.vv51.mvbox",
+      "com.ovelin.guitartuna", "com.clov4r.android.nil", "com.wandoujia.eyepetizer",
+      "nilbounds.app.ringagent", "com.duoduo.cailing", "net.joydao.nba.live", "com.tencent.qqsports",
+      "com.cctv.cctv5ultimate", "com.pplive.androidphone.sport",
+      "com.eroeyaocxk.anaudiomusicmaster", "com.yangle.xiaoyuzhou", "bubei.tingshu",
+      "com.fanjiao", "com.unzar.quxkar", "com.fengniao.njxy",
+      "com.patience.mfypsrbfq.mzcv", "com.kwai.hisense", "com.viscentsoft.coolbeat",
+      "com.boxef.mfkdjqj.xpjt", "com.lanyoupaidui.youyou", "com.zzqweb.lightplayer",
+      "com.dayuaner.erhupractice", "com.eqaqxeupl.bbylbfmf", "app.allergic.musicfactory",
+      "com.shalou.TimelyNews", "com.up.liberlive_c1", "org.ajmd", "com.scjy.piano.jinyin",
+      "com.youpai.live", "cn.yydzx.app", "com.dddd.bofangq", "com.xiaolu.dongjianpu",
+      "com.akan.jz"
+    ],
+    "names": [
+      "QQ音乐", "网易云音乐", "汽水音乐", "酷狗音乐", "酷我音乐", "全民K歌", "QQ影音",
+      "腾讯视频", "爱奇艺", "优酷", "芒果TV", "哔哩哔哩", "哔哩哔哩动画", "抖音", "抖音火山版",
+      "快手", "西瓜视频", "喜马拉雅", "喜马拉雅FM", "懒人听书", "小宇宙", "蜻蜓FM", "荔枝",
+      "荔枝FM", "央视影音", "央视频", "央视体育", "咪咕视频", "咪咕音乐", "虎牙直播", "斗鱼",
+      "虎牙", "AcFun", "畅听", "番茄畅听", "豆瓣FM", "唱吧", "YY", "风行",
+      "PPTV", "人人视频", "百度视频", "优酷视频", "搜狐视频", "快看影视", "电影天堂",
+      "波点音乐", "QQ Music", "NetEase Cloud Music", "YouTube",
+      "YouTube Music", "Spotify", "Netflix", "Prime Video", "Amazon Prime Video", "Amazon Music",
+      "Apple Music", "Apple TV", "TikTok", "VLC", "VLC for Android", "MX Player", "AIMP", "Poweramp",
+      "Plex", "Kodi", "Twitch", "SoundCloud", "Audible", "Pocket Casts", "AntennaPod", "Disney+",
+      "Disney Plus", "TIDAL", "Castbox", "Shazam", "iQIYI", "Douyin", "B站",
+      "红果免费短剧", "红果短剧", "酷狗概念版", "韩小圈", "韩剧TV", "百搜视频", "六间房秀场",
+      "小米视频", "开眼", "斗鱼直播", "腾讯体育", "花椒直播", "吉他谱搜索", "PP体育",
+      "掌上NBA", "华为视频", "音乐", "乐视", "爱奇艺随刻", "视频", "多媒体", "电影",
+      "快手小剧场", "QQ音乐听书", "腾讯视频HD",
+      "回森", "LiberLive", "玩酷电音", "比心直播", "阿基米德FM", "全民爱看", "烬音钢琴模拟器", "锤子音乐",
+      "Smartisan Music"
+    ],
+    "tokens": [
+      "music", "musicplayer", "video", "videoplayer", "podcast", "podcasts", "fmradio", "audio",
+      "audioplayer", "movies", "tvplayer",
+      "podcastplayer", "mediaplayer", "musicservice", "radio", "fm", "tvguide",
+      "audiobooks", "musicstudio", "videoplayerpro"
+    ],
+    "families": [
+      "com.netease.cloudmusic", "com.tencent.qqmusic", "com.google.android.apps.youtube"
+    ],
+    "descriptions": [
+      "音乐播放", "在线听歌", "播放音乐", "视频播放", "观看视频", "影视播放", "在线观影",
+      "music player", "video player", "podcast player",
+      "在线播放", "在线听书", "在线听音乐", "广播节目", "音乐制作", "播放视频", "短视频平台", "音频播放", "电影播放", "在线追剧",
+      "语音直播", "播放本地视频", "media player"
+    ]
+  },
+  "办公": {
+    "packages": [
+      "com.tencent.wework", "com.tencent.tim", "com.ss.android.lark", "com.larksuite.suite",
+      "com.alibaba.android.rimet", "cn.wps.moffice_eng", "cn.wps.moffice_i18n",
+      "com.tencent.wemeet.app", "com.tencent.androidqqmail", "com.tencent.docs",
+      "com.tencent.weworklocal", "com.google.android.gm", "com.Slack", "us.zoom.videomeetings",
+      "com.microsoft.teams", "com.microsoft.office.officehubrow", "com.microsoft.office.word",
+      "com.microsoft.office.excel", "com.microsoft.office.powerpoint", "com.microsoft.office.outlook",
+      "com.microsoft.office.officelens", "com.microsoft.office.planner", "com.microsoft.todos",
+      "com.google.android.apps.docs.editors.docs", "com.google.android.apps.docs.editors.sheets",
+      "com.google.android.apps.docs.editors.slides", "com.google.android.calendar",
+      "com.google.android.apps.tasks", "com.google.android.apps.tachyon",
+      "com.google.android.apps.meetings", "com.google.android.apps.dynamite", "com.android.email",
+      "com.android.calendar", "com.adobe.reader", "com.adobe.scan.android", "com.adobe.fillandSign",
+      "com.netease.mail", "com.netease.mobimail", "com.ticktick.task", "cn.ticktick.task",
+      "com.todoist", "com.trello", "com.asana.app", "com.atlassian.android.jira.core",
+      "com.atlassian.android.confluence.core", "com.cisco.webex.meetings", "com.huawei.welink",
+      "com.kingsoft.email", "com.yozo.office", "com.shimo.app", "com.readdle.spark",
+      "ch.protonmail.android", "com.yahoo.mobile.client.android.mail", "com.to8to.renovationcompany",
+      "com.dmooo.resumeone", "com.foxit.mobile.pdf.edit", "com.adinnet.financialwaiter",
+      "com.pdswp.su.smartcalendar", "com.alibaba.cloudmail", "com.drakeet.purewriter",
+      "cn.com.vxia.vxia", "com.zoho.books", "com.zoho.crm", "com.android.kysoft", "com.eluyun.android",
+      "com.qinsilk.appUniverse", "com.forward.eip", "chuxin.shimo.shimowendang", "com.woqu.attendance",
+      "com.android.icredit", "com.irenshi.personneltreasure", "com.cloudpense", "com.nj.wellsign",
+      "com.taobao.kepler", "com.hmz.koudaiwriting", "com.hose.ekuaibao", "net.cheoo.littleboy",
+      "com.daowangtech.park",
+      "com.alipay.m.portal", "com.zhuchao.master", "lhss.life", "com.beiw.yyda",
+      "com.yixiangtong.juxianapp", "com.ajly.flow.app.uni", "com.ysg.recorder",
+      "com.q2q.tech", "com.todoor.providers.android.app",
+      "com.app.lanshifu.revenuetreasure", "com.liushi.wudada.merchant", "com.xtj.person",
+      "com.huaneng.zbcg", "com.tongpinim.im", "com.netease.enterprise.waimao",
+      "com.runawaystar.wittybill.xiaomi", "uni.UNID3E8EFD", "com.tcyl.master",
+      "com.hexin.yuqing", "com.duoguan.town.yunying", "com.mxbc.omp", "com.bertadata.qxb",
+      "com.ynrczx.merchant", "uni.UNI1083B91", "com.dev.fireengine",
+      "com.cloudgrasp.checkin", "com.zcb.tuanzhu", "cn.jiustech.myworker", "com.jy.mos",
+      "cn.com.itink.superfleet.leader", "com.doron.xueche.school",
+      "com.kefangmofang.attendant"
+    ],
+    "names": [
+      "企业微信", "企业QQ", "钉钉", "飞书", "WPS", "WPS Office", "腾讯会议",
+      "腾讯文档", "QQ邮箱", "石墨文档", "邮箱大师", "网易邮箱大师", "阿里邮箱", "网易邮箱",
+      "云之家", "华为云会议", "纷享销客", "滴答清单", "番茄ToDo", "番茄钟", "专注清单",
+      "飞项", "轻雀协作", "百度如流", "日程管理", "石墨", "Zoom", "Zoom Workplace",
+      "Skype for Business", "Slack", "Teams", "Microsoft Teams", "Microsoft 365",
+      "Microsoft 365 Copilot", "Office", "Microsoft Office", "Word", "Microsoft Word",
+      "Microsoft Excel", "Outlook", "Microsoft Outlook", "PowerPoint", "Gmail", "Foxmail", "Mail",
+      "Yahoo Mail", "Google Meet", "Google Chat", "Google Docs", "Google Sheets", "Google Slides",
+      "Google Calendar", "Google Tasks", "Meeting", "Webex", "Cisco Webex Meetings", "Trello", "Asana",
+      "Todoist", "DingTalk", "Lark", "Feishu", "WeCom", "TIM", "Adobe Acrobat", "Acrobat",
+      "Acrobat Reader", "Proton Mail", "TickTick", "Pages", "Numbers", "Keynote", "阿里钉钉",
+      "印象办公", "会议", "腾讯开会", "会议室", "企查查", "天眼查", "启信宝", "纯纯写作",
+      "福昕PDF", "Zoho Books", "Zoho CRM", "口袋写作", "有道云协作", "乐建宝",
+      "秦丝生意通",
+      "华能采购", "开单鸭", "同程管家", "蜜雪通", "多多驾管", "阿里本地通", "管家婆云辉煌"
+    ],
+    "tokens": [
+      "email", "mail", "webmail", "calendar", "office", "spreadsheet", "todo", "tasks", "pdfreader",
+      "documents", "documenteditor", "docviewer", "businessmail", "inventory", "merchant",
+      "workbench", "projectmanager", "timesheet"
+    ],
+    "families": [
+      "com.google.android.apps.docs.editors", "com.microsoft.office"
+    ],
+    "descriptions": [
+      "移动办公", "协同办公", "编辑文档", "文档编辑", "待办事项", "日程管理", "电子邮件",
+      "邮件客户端", "视频会议", "office suite", "email client",
+      "task manager",
+      "企业办公", "进销存", "企业管理", "商家管理", "库存管理", "协作办公", "经营工作台", "门店经营", "订单管理", "销售管理",
+      "考勤管理", "企业内部OA", "线上办公", "移动工作台", "办公工具", "协作平台"
+    ]
+  },
+  "购物": {
+    "packages": [
+      "com.taobao.taobao", "com.tmall.wireless", "com.jingdong.app.mall", "com.xunmeng.pinduoduo",
+      "com.sankuai.meituan", "com.sankuai.meituan.takeoutnew", "com.taobao.idlefish", "me.ele",
+      "com.wudaokou.hippo", "com.achievo.vipshop", "com.shizhuang.duapp", "com.yaya.zone",
+      "com.sankuai.mall", "com.alibaba.wireless", "com.taobao.litetao", "com.suning.mobile.ebuy",
+      "com.dangdang.buy", "com.netease.yanxuan", "com.kaola", "com.xiaomi.youpin", "com.xiaomi.shop",
+      "com.vmall.client", "com.jd.jdlite", "com.smzdm.client.android", "com.taobao.live",
+      "com.jingdong.pdj", "com.dmall.dmall", "com.walmart.android.cn", "com.walmart.samsclub.customer",
+      "com.taobao.qianniu", "com.mogujie", "com.taobao.etao", "com.wuba.zhuanzhuan", "com.hupu.shihuo",
+      "com.android.benlailife.activity", "com.icloudoor.bizranking", "com.dangdang.buy2",
+      "com.inditex.zara", "com.watsons.mobile", "com.vipshop.vswxk", "cn.lifemg.union",
+      "com.arvato.sephora.app", "com.wbiao.wbapp", "com.crland.mixc", "com.kidswant.ss",
+      "com.sharetwo.goods", "com.happigo.activity", "com.meiyou.youzijie", "aihuishou.aihuishouapp",
+      "com.wm.dmall", "cc.kaipao.dongjia", "com.ttxg.fruitday", "com.istone.activity",
+      "com.alimama.moon", "com.vipshop.vshhc", "cn.rainbow.westore", "com.lifevc.shop", "com.aimer.auto",
+      "com.sungivenplus.app", "com.zdu.zduaaab", "com.sym.sym",
+      "com.puxiangshenghuo.user", "com.huixiangjia.dysmedia", "com.xiangyueqinghe.njxqy"
+    ],
+    "names": [
+      "淘宝", "手机淘宝", "淘特", "天猫", "手机天猫", "京东", "京东到家", "京喜", "拼多多",
+      "多多买菜", "美团", "美团外卖", "闲鱼", "饿了么", "盒马", "盒马鲜生", "唯品会", "得物",
+      "小象超市", "叮咚买菜", "叮咚", "京东秒送", "苏宁易购", "转转", "爱回收", "当当",
+      "什么值得买", "天猫超市", "淘宝特价版", "淘宝直播", "云集", "每日优鲜", "一淘", "小米有品",
+      "小米商城", "华为商城", "山姆会员商店", "喜茶GO", "永辉生活", "朴朴超市", "胖东来",
+      "千牛", "1688", "阿里巴巴", "网易严选", "蘑菇街", "好特卖", "多点", "淘鲜达",
+      "东方甄选", "识货", "JD", "Taobao", "Tmall", "Pinduoduo",
+      "Meituan", "Ele.me", "淘宝闪购", "高德扫街榜", "闲鱼二手", "山姆会员店", "点淘",
+      "丝芙兰", "屈臣氏", "孩子王", "ZARA", "优衣库", "迪卡侬", "海澜之家", "盖得排行",
+      "淘宝联盟", "荣耀商城", "OPPO商城", "vivo商城", "三星商城", "苏宁", "屈臣氏中国",
+      "元初食品", "惠享佳"
+    ],
+    "tokens": [
+      "shopping", "shoppingmall", "grocery", "groceries",
+      "onlineshop", "shoppinglist", "shopper", "coupon"
+    ],
+    "descriptions": [
+      "网上购物", "在线购物", "电商平台", "点外卖", "购物平台", "online shopping",
+      "online marketplace",
+      "精选好物", "生鲜团购", "网上商城", "商品购买", "购物商城", "线上购物", "优惠购物"
+    ]
+  },
+  "出行": {
+    "packages": [
+      "com.autonavi.minimap", "com.baidu.BaiduMap", "com.tencent.map", "com.sdu.didi.psnger",
+      "com.MobileTicket", "ctrip.android.view", "com.taobao.trip", "com.Qunar", "com.jingyao.easybike",
+      "com.didapinche.booking", "com.huolala.client", "com.ygkj.chelaile.standard",
+      "com.umetrip.android.msky.app", "com.ubercab", "com.tongcheng.android", "com.flightmanager.view",
+      "com.zh.flightmanager", "com.airchina", "com.csair.mbp", "com.hna.hnair", "com.china3s.android",
+      "com.booking", "com.airbnb.android", "com.trivago", "com.tripadvisor.tripadvisor",
+      "com.google.android.apps.maps", "com.google.android.apps.mapslite", "com.waze", "net.osmand",
+      "net.osmand.plus", "app.organicmaps", "com.sankuai.meituan.taxi", "com.sdu.didi.gsui",
+      "com.didi.bike", "com.mobike.mobikeapp", "com.huaxiaozhu.rider", "com.caocaokeji.passenger",
+      "com.yongche.android", "com.szzc", "com.mfw.roadbook", "com.hcom.android", "com.trip.android",
+      "com.grabtaxi.passenger", "com.gojek.app", "com.lyft.android", "com.shmetro",
+      "com.ruubypay.subway", "cn.eclicks.wzsearch", "com.wlqq", "com.gtgj.view",
+      "com.tommy.mjtt_an_pro", "com.zhinanmao.app", "com.klook", "com.miu360.feidi.passenger",
+      "com.china3s.strip", "com.baidu.carlife", "com.pandavisa", "com.atour.atourlife",
+      "com.kddaoyou.android", "com.bcb.carmaster", "com.dingda.app", "com.lolaage.tbulu.tools",
+      "com.xinlukou.metroman", "com.t20000.lvji", "com.baojiazhijia.qichebaojia", "com.zuzuChe",
+      "com.jiaoyinbrother.monkeyking", "com.liurenyou.im", "consumer.ttpc.com.consumer",
+      "com.ibike.publicbicycle.activity", "com.tiamaes.busassistant", "com.ffgamestudio.fast12306",
+      "com.hugboga.custom", "com.rytong.airchina", "com.agoda.mobile.consumer", "com.plateno.botaoota",
+      "com.wuba.huoyun", "com.ichinait.gbpassenger", "com.iznet.thailandtong", "com.bw30.zsch",
+      "com.qyer.android.qyerguide", "com.chebada", "com.szchmtech.parkingfee", "com.ziipin.homeinn",
+      "com.fan.app", "com.maitao.mtqzy", "com.tencent.easyearn",
+      "com.burnish.jmcapp", "com.mcoe.fblc", "com.huoyun", "com.gaxrwlj.ubghooc",
+      "com.jcxny.jcapp", "com.honghusaas.shunwoxing.driver", "bus.realtime.cxlxgjcx",
+      "sijibaodian.UNI5460F38", "com.jhkj.parking", "com.meituan.qcs.c.android",
+      "com.example.yunmeibao.yunmeibao", "com.zyyx.yixingetc", "cn.com.zrent.app",
+      "com.gwmzk.ccvehicle", "com.office.line", "com.zhongren.metronanjing",
+      "com.zhl.drivingmeter", "com.caes.supercharge", "com.ziyazhiyun.driver",
+      "cn.ydf.service", "com.nandaolvju.app", "com.aa.sxcx.driver", "com.UQCheDrv",
+      "com.money.mapleleaftrip", "com.sinoiov.zy.wccyr.huitong",
+      "www.joycard.org.lhqrcodebus", "com.wanbangauto.chargepile", "com.jumstc.driver"
+    ],
+    "names": [
+      "高德地图", "百度地图", "腾讯地图", "滴滴", "滴滴出行", "12306", "铁路12306",
+      "携程", "携程旅行", "去哪儿", "去哪儿旅行", "飞猪", "飞猪旅行", "哈啰", "哈啰出行",
+      "哈啰单车", "嘀嗒出行", "货拉拉", "车来了", "航旅纵横", "航班管家", "同程旅行", "飞常准",
+      "国航", "中国国航", "中国东航", "中国南方航空", "汽车之家", "懂车帝", "易车", "首汽约车",
+      "曹操出行", "T3出行", "高德打车", "花小猪打车", "一嗨租车", "神州租车", "马蜂窝",
+      "美团打车", "途家民宿", "百度CarLife", "途牛", "爱彼迎", "智行火车票", "巴士管家",
+      "途虎养车", "蔚来", "理想汽车", "小鹏汽车", "比亚迪汽车", "摩拜单车", "Maps",
+      "Google Maps", "Amap", "DiDi", "Trip.com", "Uber", "Lyft", "Agoda", "Airbnb", "Booking.com",
+      "Waze", "Grab", "Moovit", "Tesla", "OsmAnd", "Tripadvisor", "Citymapper", "亚朵",
+      "华住会", "锦江荟", "首旅如家", "穷游", "穷游锦囊", "永安行", "汽车大师", "买车宝典",
+      "快狗打车", "高铁管家", "Agoda安可达", "麦淘亲子", "两步路", "神州专车", "智行",
+      "天天拍车",
+      "星星充电", "神行超充", "小强停车", "长城重卡", "滴滴车主", "枫叶租车", "哈啰顺风车"
+    ],
+    "tokens": [
+      "maps", "navigation", "taxi", "ridehailing", "metro", "travel", "flights", "hotels", "transit",
+      "map", "taxidriver", "rideshare", "chargepile", "parking", "transportation",
+      "routeplanner", "bus", "flighttracker", "transport", "hotel", "tourism", "railway"
+    ],
+    "descriptions": [
+      "出行路线", "公交查询", "交通出行", "机票预订", "预订机票", "酒店预订", "预订酒店",
+      "打车软件", "地图导航", "实时公交", "地铁换乘", "route planner",
+      "public transit", "flight booking",
+      "道路救援", "车主服务", "车队管理", "行程规划", "出行助手", "通行费查询", "汽车充电", "网约车司机", "司机接单", "货运平台",
+      "旅游出行", "出行服务", "找停车场", "公交出行", "航班查询", "offline maps"
+    ]
+  },
+  "财务": {
+    "packages": [
+      "com.eg.android.AlipayGphone", "com.unionpay", "cmb.pb", "com.icbc", "com.icbc.im",
+      "com.cmbchina.ccd.pluto", "com.chinamworld.main", "com.android.bankabc",
+      "com.chinamworld.bocmbci", "com.bankcomm.Bankcomm", "com.yitong.mbank.psbc",
+      "com.pingan.paces.ccms", "com.cib.cibmb", "com.cmbc.cc.mbank", "com.spdb.bccc", "com.spdbccc.app",
+      "com.ecitic.bank.mobile", "com.cgbchina.xpt", "com.cebbank.mobile.cemb",
+      "com.bankofbeijing.mobilebanking", "com.jd.jrapp", "com.antfortune.wealth", "com.mymoney",
+      "com.wacai365", "com.huawei.wallet", "com.mipay.wallet", "com.samsung.android.spay",
+      "com.google.android.apps.walletnfcrel", "com.google.android.apps.nbu.paisa.user",
+      "com.paypal.android.p2pmobile", "com.venmo", "com.squareup.cash", "com.revolut.revolut",
+      "com.transferwise.android", "cn.gov.pbc.dcep", "com.bestrie.aa", "com.jz.youyu",
+      "cn.com.spdb.mobilebank.per", "net.ffrj.pinkwallet", "com.shark.jizhang", "com.licai.gslicai",
+      "com.youcash.ZYWallet", "com.zl.fqbao", "com.chinatelecom.bestpayclient", "com.fx678.finace",
+      "com.xhqb.app", "com.thfund.client", "cn.com.cmbc.newmbank", "com.pingan.lifeinsurance",
+      "com.yt.sz.szbank", "com.paic.yl.health", "com.lufax.android", "com.paem",
+      "com.dodoyoweet.coco", "io.dcloud.H5B892C49", "com.HuaXiaBank.HuaCard",
+      "com.sq.jzx", "com.yangqian.team", "com.wihaohao.account", "com.mutangtech.qianji",
+      "com.hcc.app", "com.chinaamc.MainActivityAMC"
+    ],
+    "names": [
+      "支付宝", "云闪付", "招商银行", "掌上生活", "中国工商银行", "工银融e联", "工银融e行",
+      "中国农业银行", "中国银行", "中国建设银行", "交通银行", "中国邮政储蓄银行", "邮储银行",
+      "平安口袋银行", "平安金管家", "京东金融", "蚂蚁财富", "蚂蚁基金", "天天基金", "中信动卡空间",
+      "买单吧", "随手记", "微信支付", "银联商务", "翼支付", "数字人民币", "钱迹", "鲨鱼记账",
+      "支付宝商家版", "招联金融", "浦发信用卡", "交行买单吧", "微信收款助手", "农行掌银",
+      "工行手机银行", "建行生活", "发现精彩", "缤纷生活", "中国人寿寿险", "支付宝钱包", "银联云闪付",
+      "Alipay", "PayPal", "Google Wallet", "Samsung Wallet", "Google Pay", "GPay", "Wise", "Revolut",
+      "Venmo", "Cash App", "好福利", "平安融易", "中邮钱包", "邮储手机银行", "陆金所",
+      "京东钱包", "天弘基金", "光大银行",
+      "华彩生活", "中国人保", "捷账芯", "备用钱罐", "新华财经"
+    ],
+    "tokens": [
+      "bank", "bankapp", "banking", "mobilebank", "mobilebanking", "ebank", "wallet", "finance",
+      "payment",
+      "expenses", "payments", "ebanking", "budget", "budgeting", "accounting",
+      "personalfinance", "moneymanager"
+    ],
+    "descriptions": [
+      "手机银行", "记账软件", "收支记录", "收支管理", "管理账单", "mobile banking",
+      "expense tracker",
+      "信用卡管理", "信用卡服务", "自动记账", "在线记账", "个人理财", "记录收支", "记账工具", "银行服务", "手机支付", "消费贷款"
+    ]
+  },
+  "摄影": {
+    "packages": [
+      "com.lemon.lv", "com.xt.retouch", "com.mt.mtxx.mtxx", "com.gorgeous.lite",
+      "com.niksoftware.snapseed", "com.adobe.lrmobile", "com.vsco.cam", "com.meitu.meiyancamera",
+      "com.meitu.meipaimv", "com.meitu.wheecam", "com.campmobile.snowcamera",
+      "com.linecorp.b612.android", "com.frontrow.vlog", "com.picsart.studio", "com.adobe.psmobile",
+      "com.adobe.photoshopmix", "com.adobe.premiererush.videoeditor", "com.adobe.spark.post",
+      "com.canva.editor", "com.lemon.lvoverseas", "com.camerasideas.instashot",
+      "com.camerasideas.trimmer", "videoeditor.videorecorder.screenrecorder",
+      "com.cyberlink.powerdirector.DRA140225_01", "com.google.android.apps.photos",
+      "com.google.android.apps.photosgo", "com.google.android.GoogleCamera",
+      "net.sourceforge.opencamera", "com.android.camera", "com.android.camera2",
+      "com.android.gallery3d", "com.miui.gallery", "com.simplemobiletools.gallery.pro",
+      "com.sec.android.gallery3d", "com.instagram.layout", "com.dji.gomimo", "com.kwai.videoeditor",
+      "cn.fjnu.edu.paint", "com.ifeimo.videoeditor", "com.shineyie.aijianji", "com.uedzen.autophoto",
+      "com.smkj.zzj", "com.godimage.knockout.free.cn", "com.biggerlens.photoretouch", "com.leyian.spkx",
+      "photo.editor.polarr", "com.quvideo.xiaoying", "com.linecorp.foodcamcn.android", "hetu.xphoto.cc",
+      "com.leqi.IDPhotoVerify", "cn.wondershare.filmorago", "com.benqu.wuta",
+      "com.tencent.gallerymanager", "cn.poco.pMix", "com.baoyun.babycloud", "com.ss.android.tuchong",
+      "us.pinguo.april_collage", "com.quvideo.slideplus", "com.lemon.faceu", "com.okmyapp.liuying",
+      "com.sdx.airepair", "com.texiaozhushou.panshi", "com.jemdo.capturestudio"
+    ],
+    "names": [
+      "剪映", "醒图", "美图秀秀", "轻颜相机", "美颜相机", "黄油相机", "无他相机", "一甜相机",
+      "秒剪", "快影", "必剪", "水印相机", "相册", "图库", "相片", "照片", "图片", "美拍",
+      "美图设计室", "稿定设计", "可画", "泼辣修图", "巧影", "妙鸭相机", "VSCO",
+      "Snapseed", "Lightroom", "Adobe Lightroom", "Photoshop", "Photoshop Express", "Adobe Express",
+      "Canva", "Picsart", "Lightroom Mobile", "CapCut", "InShot", "VN", "B612", "SNOW", "Google Photos",
+      "Google相册", "Camera", "Camera360", "Lensa", "Meitu", "Quik",
+      "Camera FV-5", "Fotor", "Retouch", "Dazz Cam", "轻颜", "涂鸦画图",
+      "小影", "万兴喵影", "Foodie", "图虫", "Faceu激萌", "一闪", "模卡", "极相机",
+      "画质修复大师", "Jemdo Studio"
+    ],
+    "tokens": [
+      "camera", "gallery", "photos", "photoeditor", "videoeditor", "screenrecorder",
+      "photogallery", "videomaker", "imageeditor", "imageviewer", "photocollage",
+      "screenshot", "camcorder", "photostudio"
+    ],
+    "descriptions": [
+      "照片编辑", "图片编辑", "视频剪辑", "视频编辑", "照片美化", "修图工具",
+      "photo editor", "video editor",
+      "制作视频", "视频制作", "照片处理", "图片处理", "图片美化", "修复照片", "编辑照片", "照片修复", "拍摄照片", "相机应用"
+    ]
+  },
+  "生活": {
+    "packages": [
+      "com.dianping.v1", "com.lucky.luckyclient", "com.starbucks.cn", "com.greenpoint.android.mc10086",
+      "com.sinovatech.unicom.ui", "com.ct.client", "com.sf.activity", "com.Kingdee.Express",
+      "com.cainiao.wireless", "com.hpbr.bosszhipin", "com.moji.mjweather", "com.anjuke.android.app",
+      "com.homelink.android", "com.lianjia.beike", "com.wuba", "com.zhaopin.social", "com.job.android",
+      "com.xiachufang", "com.douguo.recipe", "com.sankuai.movie", "com.taobao.movie.android",
+      "cn.damai", "com.yek.android.kfc.activitys", "com.mcdonalds.gma.cn", "com.tianqi2345",
+      "com.weather.Weather", "com.accuweather.android", "com.indeed.android.jobsearch",
+      "com.ubercab.eats", "com.greenpoint.android.mc10086.activity", "com.soufun.app",
+      "cn.etouch.ecalendar", "com.ziroom.ziroomcustomer", "com.xiangha", "com.ipiaoniu.android",
+      "com.songheng.weatherexpress", "com.haimai.baletu", "cn.com.greatchef", "com.to8to.zxtyg",
+      "com.gewara", "com.mtime", "cn.etouch.ecalendar.life", "com.youloft.calendar",
+      "com.yxhjandroid.uhouzz", "com.mrocker.aunt", "com.jiaming.qiming", "com.octinn.birthdayplus",
+      "com.taou.maimai",
+      "com.yuanli.soerecruitpass", "wowqu.distribution.android", "com.zhaozuxiong.app",
+      "com.shengongmao.mall", "app.chefcal", "com.sengine.sengineaiapp",
+      "uni.tongxiepingtai.user", "com.bluec.peizhuanbao", "cn.hengyuanconstruction.pjzw",
+      "com.fanpinpin.customerapp", "com.xzh.uzdjsfd", "com.hbanghu.master",
+      "com.lgmjjz.cy", "com.haoma.distribution", "com.shangmen.user",
+      "com.zjrzhong.lawer"
+    ],
+    "names": [
+      "大众点评", "瑞幸咖啡", "星巴克", "中国移动", "中国联通", "中国电信", "掌上营业厅",
+      "安居客", "链家", "贝壳找房", "自如", "58同城", "赶集网", "赶集直招", "顺丰速运",
+      "菜鸟", "菜鸟裹裹", "京东快递", "快递100", "京东物流", "BOSS直聘", "猎聘",
+      "前程无忧", "智联招聘", "拉勾", "拉勾招聘", "墨迹天气", "大麦", "大麦网", "猫眼",
+      "猫眼电影", "淘票票", "下厨房", "豆果美食", "美食天下", "饿了么骑手", "移动惠生活",
+      "国家电网", "网上国网", "南网在线", "特来电", "汉堡王", "麦当劳", "肯德基", "必胜客",
+      "茶百道", "蜜雪冰城", "古茗", "奈雪的茶", "喜茶", "美团众包", "中国广电", "交费易",
+      "小日常", "万年历", "黄历", "顺丰同城", "Starbucks", "Uber Eats",
+      "McDonald's", "KFC", "Indeed", "AccuWeather", "DoorDash", "网上营业厅",
+      "手机营业厅", "51job", "闲时光", "麦当劳中国", "脉脉", "房天下", "房多多", "香哈菜谱",
+      "票牛", "格瓦拉生活", "微鲤万年历", "中华万年历", "生日管家",
+      "大厨日历", "窝趣分销", "offer职达", "蓝领直聘", "七步社区"
+    ],
+    "tokens": [
+      "weather", "forecast", "recipes", "jobsearch", "delivery", "courier",
+      "jobs", "recruitment", "recipe", "cooking", "fooddelivery", "weatherforecast",
+      "realestate", "propertyservice"
+    ],
+    "descriptions": [
+      "天气预报", "快递查询", "外卖配送", "求职招聘", "房屋租赁", "家政服务",
+      "weather forecast", "job search",
+      "到家服务", "上门服务", "上门维修", "家政维修", "房源管理", "家常菜谱", "本地生活", "天气查询", "同城生活", "同城服务",
+      "查快递", "查天气", "天气信息", "租房服务", "找工作"
+    ]
+  },
+  "工具": {
+    "packages": [
+      "com.intsig.camscanner", "com.sohu.inputmethod.sogou", "bin.mt.plus", "com.baidu.input",
+      "com.android.vending", "ru.zdevs.zarchiver", "com.google.android.inputmethod.latin",
+      "com.iflytek.inputmethod", "com.tencent.qqpinyin", "com.touchtype.swiftkey",
+      "com.tencent.android.qqdownloader", "com.xiaomi.market", "com.huawei.appmarket",
+      "com.heytap.market", "com.bbk.appstore", "com.sec.android.app.samsungapps", "com.coolapk.market",
+      "com.wandoujia.phoenix", "org.fdroid.fdroid", "com.aurora.store", "com.apkpure.aegon",
+      "com.google.android.apps.nbu.files", "com.android.documentsui", "com.estrongs.android.pop",
+      "com.estrongs.android.pop.pro", "com.lonelycatgames.Xplore", "pl.solidexplorer2",
+      "com.rarlab.rar", "com.speedsoftware.rootexplorer", "com.ghisler.android.TotalCommander",
+      "com.mixplorer", "com.android.settings", "com.android.deskclock", "com.android.calculator2",
+      "com.google.android.deskclock", "com.google.android.calculator",
+      "com.google.android.apps.recorder", "com.sec.android.app.myfiles", "com.android.fileexplorer",
+      "com.xiaomi.midrop", "com.lenovo.anyshare.gps", "com.xunlei.downloadprovider",
+      "com.android.thememanager", "com.teslacoilsw.launcher", "com.microsoft.launcher",
+      "com.amazon.venezia", "com.google.android.apps.wallpaper",
+      "com.simplemobiletools.filemanager.pro", "net.dinglisch.android.taskerm",
+      "com.joaomgcd.autotools", "org.localsend.localsend_app", "com.samsung.android.app.smartcapture",
+      "com.android.providers.downloads.ui", "com.jeejen.family", "com.yz.studio.tts",
+      "com.yz.studio.pysq", "com.android.peiyin.mfpyzs", "com.pleasure.trace_wechat",
+      "cn.danatech.xingseapp", "com.iflytek.uvoice", "com.baidu.input_mi", "com.ecartek.kd",
+      "com.sspai.cuto.android", "com.sina.heimao",
+      "klsfd.com", "com.xiaomiao.studyprint", "com.jkxuewei.XWIsLand.android",
+      "com.shinian.app", "com.qnsssmiap.wd", "com.mix.upup", "com.yixing.audioformat",
+      "live.lixisheng"
+    ],
+    "names": [
+      "文件", "文件管理器", "下载", "下载管理", "下载内容", "计算器", "录音机", "时钟",
+      "查找", "查找设备", "查找手机", "应用商店", "软件商店", "应用市场", "商店", "工具箱",
+      "实用工具", "主题", "壁纸", "一步", "大爆炸", "图钉", "快传", "手机搬家", "手机克隆",
+      "系统更新", "备份", "数据备份", "恢复", "便捷工具", "控制中心", "搜索", "服务中心",
+      "手电筒", "扫描全能王", "MT管理器", "ES文件浏览器", "鲁大师", "联想应用商店", "应用宝",
+      "酷安", "豌豆荚", "小米应用商店", "华为应用市场", "小米换机", "蓝牙", "计算", "画屏",
+      "压缩", "解压专家", "百度输入法", "搜狗输入法", "讯飞输入法", "迅雷", "AoLinke",
+      "Google Play", "Google Play Store", "Google Play 商店",
+      "Play 商店", "Files", "Files by Google", "LocalSend",
+      "ZArchiver", "WinZip", "RAR", "Solid Explorer", "X-plore", "Total Commander", "Tasker", "F-Droid",
+      "Aurora Store", "Play Store", "Gboard", "SwiftKey", "CamScanner", "360手机助手",
+      "谷歌商店", "服务", "手电", "加速清理", "Microsoft SwiftKey", "手机助手",
+      "CCleaner", "AirDroid", "黑猫投诉", "锤子应用商店", "换机助手", "小米互传",
+      "华为分享", "华为手机助手", "我的华为", "我的荣耀", "小米服务与反馈", "服务与反馈",
+      "智能侧边栏", "手机分身", "应用分身", "双开助手", "主题商店", "快捷启动", "语音助手",
+      "快捷中心", "无障碍", "手机服务", "手机搬家助手", "应用安装程序", "手机备份", "一键清理",
+      "手写输入", "查找我的手机", "万能小组件", "我的服务", "设备连接服务", "谷歌服务框架",
+      "格式工厂", "应用汇", "谷歌服务助手", "Smartisan One Step",
+      "Smartisan Big Bang", "Samsung Members", "Phone Clone",
+      "锤子工具箱", "Smartisan App Store", "锤子桌面", "Smartisan Launcher", "锤子文件管理器", "小喵学习打印",
+      "喵学王", "Android System WebView", "Android Auto", "小米换机助手"
+    ],
+    "tokens": [
+      "calculator", "clock", "deskclock", "compass", "recorder", "flashlight", "keyboard", "ime",
+      "filemanager", "fileexplorer", "launcher", "wallpapers", "wallpaper", "scanner", "barcode",
+      "qrcode", "utilities",
+      "widgets", "widget", "alarmclock", "backup", "filebrowser", "files", "printer",
+      "voicekeyboard", "voicerecorder", "qrscanner", "timer", "stopwatch",
+      "barcodescanner", "filetransfer", "torch", "texttospeech", "screenmirror",
+      "screencast", "iconpack"
+    ],
+    "families": [
+      "com.android.inputmethod", "com.google.android.inputmethod"
+    ],
+    "descriptions": [
+      "文件管理器", "管理文件", "扫描二维码", "计算器应用", "输入法软件", "file manager",
+      "qr code scanner",
+      "应用管理器", "文件传输", "数据备份", "备份通讯录", "手机换机", "手机清理", "桌面小组件", "桌面时钟", "文件浏览器", "语音输入法",
+      "文档打印", "屏幕投射"
+    ]
+  }
+}

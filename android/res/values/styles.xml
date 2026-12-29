@@ -1,0 +1,7 @@
+<resources>
+    <!-- Request the real wallpaper before the first frame, including a cold launcher start. -->
+    <style name="HomeTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowShowWallpaper">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>

@@ -681,7 +681,7 @@ final class Workspace extends FrameLayout {
     @Override public boolean dispatchTouchEvent(MotionEvent e){
         int what=e.getActionMasked();
         if(what==MotionEvent.ACTION_DOWN){
-            h.hideUpdateHint();
+            h.hideHints();
             if(tracking)cancelTouch();
             x=x0=e.getX();y=y0=e.getY();
             if(grid==null||inside(header,x,y)||inside(indicator,x,y))return super.dispatchTouchEvent(e);

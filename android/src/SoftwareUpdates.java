@@ -23,6 +23,7 @@ final class SoftwareUpdates {
     private final ExecutorService io=Executors.newSingleThreadExecutor();
     private final Runnable checkWhenDue=this::automatic;
     private final Runnable hideNotice=this::dismissHint;
+    private final Runnable retryNotice=this::hint;
     private boolean active,closed,checking,downloading,loaded,manual,ready;
     private UpdateFeed next;
     private String problem;
@@ -56,7 +57,7 @@ final class SoftwareUpdates {
         if(sheet!=null)draw();
         schedule(3000);
     }
-    void pause(){active=false;main.removeCallbacks(checkWhenDue);dismissHint();}
+    void pause(){active=false;main.removeCallbacks(checkWhenDue);main.removeCallbacks(retryNotice);dismissHint();}
     void close(){
         closed=true;pause();cancelTransfer();
         main.removeCallbacksAndMessages(null);
@@ -119,9 +120,12 @@ final class SoftwareUpdates {
     }
     String label(){return next==null?"软件更新":"软件更新  ·  "+next.version+" 可用";}
     private void seen(){prefs.edit().putInt("seen",next.code).apply();}
+    boolean showingHint(){return notice!=null;}
     private void hint(){
         if(next==null||!auto()||!active||notice!=null||sheet!=null||prefs.getInt("seen",0)>=next.code)return;
-        if(!h.updateHintAllowed())return;
+        main.removeCallbacks(retryNotice);
+        if(h.setupVisible()){main.postDelayed(retryNotice,12000);return;}
+        if(!h.idleForHint())return;
         LinearLayout view=h.row(false);
         view.setBackground(h.box(Home.WHITE,18));view.setElevation(h.dp(9));
         view.setPadding(h.dp(12),0,h.dp(4),0);

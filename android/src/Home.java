@@ -6,7 +6,6 @@ import android.content.pm.*;
 import android.graphics.*;
 import android.graphics.drawable.*;
 import android.os.*;
-import android.provider.Settings;
 import android.text.*;
 import android.view.*;
 import android.view.inputmethod.InputMethodManager;
@@ -64,6 +63,7 @@ public class Home extends Activity {
     private int revision;
     private BroadcastReceiver updates;
     private SoftwareUpdates releases;
+    private HomeSetup setup;
     private final Set<Dialog> panels=new LinkedHashSet<>();
     AlertDialog.Builder alert(){
         return new AlertDialog.Builder(this){
@@ -119,6 +119,7 @@ public class Home extends Activity {
         counts=getSharedPreferences("launches",MODE_PRIVATE);
         archive=new Archive(this);
         releases=new SoftwareUpdates(this);
+        setup=new HomeSetup(this);
         try{layout.restore(prefs.getString("current","{}"));}
         catch(JSONException|IllegalArgumentException badData){layout=new Layout();toast("无法读取已有布局，已临时使用自动排列");}
         if(Build.VERSION.SDK_INT>=28){
@@ -172,7 +173,7 @@ public class Home extends Activity {
         else registerReceiver(updates,f);
     }
     @Override protected void onStart(){super.onStart();started=true;status.monitor(customStatus());wallpaper.watch(true);}
-    @Override public void onResume(){super.onResume();status.update();refresh();releases.resume();}
+    @Override public void onResume(){super.onResume();status.update();refresh();setup.resume();releases.resume();}
     @Override protected void onStop(){
         started=false;cancelPanelPull();status.removeCallbacks(hideControls);
         status.monitor(false);wallpaper.watch(false);super.onStop();
@@ -181,17 +182,18 @@ public class Home extends Activity {
         super.onWindowFocusChanged(focused);
         cancelPanelPull();
         status.removeCallbacks(hideControls);
-        if(focused)applyNavigation(getWindow());
+        if(focused){applyNavigation(getWindow());setup.ready();}
     }
-    @Override public void onPause(){releases.pause();cancelPanelPull();workspace.cancelTouch();super.onPause();}
+    @Override public void onPause(){setup.pause();releases.pause();cancelPanelPull();workspace.cancelTouch();super.onPause();}
     @Override public void onDestroy(){
-        status.monitor(false);imageRequest=null;releases.close();
+        status.monitor(false);imageRequest=null;setup.pause();releases.close();
         closePanels();
         revision++;worker.shutdownNow();if(updates!=null)unregisterReceiver(updates);
         if(archive!=null)archive.close();super.onDestroy();
     }
     @Override protected void onNewIntent(Intent i){
         super.onNewIntent(i);setIntent(i);
+        hideHints();
         closePanels();
         if(planner!=null)planner.dismissSheet();
         showDesktop(0);
@@ -454,23 +456,23 @@ public class Home extends Activity {
         }catch(PackageManager.NameNotFoundException ignored){}
         return title;
     }
-    boolean updateHintAllowed(){
-        return !loading&&planner==null&&workspace.idleDesktop()&&panels.isEmpty()&&hasWindowFocus();
+    boolean idleForHint(){
+        return !loading&&planner==null&&workspace.idleDesktop()&&panels.isEmpty()&&hasWindowFocus()&&!releases.showingHint();
     }
-    void hideUpdateHint(){releases.dismissHint();}
+    boolean setupVisible(){return setup.visible();}
+    void hideHints(){setup.dismiss();releases.dismissHint();}
     void settings(){
-        String[] items={"布局备份与恢复","撤销上次整理","重做上次整理","刷新应用列表","选择默认桌面","使用说明",releases.label()};
+        String[] items={"布局备份与恢复","撤销上次整理","重做上次整理","刷新应用列表","选择默认桌面","桌面运行设置","使用说明",releases.label()};
         Panels.choose(this,isDefault()?"AoSorter · 默认桌面":"AoSorter · 预览模式",items,-1,n->{
                 if(n==0)new BackupPanel(this).open();
                 if(n==1||n==2)confirmHistory(n==1);
                 if(n==3)refreshInventory();
-                if(n==4){
-                    try{startActivity(new Intent(Settings.ACTION_HOME_SETTINGS));}
-                    catch(ActivityNotFoundException e){toast("请在系统默认应用里选择桌面");}
-                }
-                if(n==6)releases.open();
-                if(n==5)alert().setTitle(helpTitle()).setIcon(getApplicationInfo().icon)
+                if(n==4)setup.chooseHome();
+                if(n==5)setup.open();
+                if(n==7)releases.open();
+                if(n==6)alert().setTitle(helpTitle()).setIcon(getApplicationInfo().icon)
                     .setMessage("每屏 6 行 4 列，底栏独立。从屏幕底边向上滑可临时调出系统导航键。\n\n"
+                        +"清理后台后回到原厂桌面时，可在「整理」右上角菜单打开「桌面运行设置」，检查默认桌面并查看本机的自启动或后台设置。\n\n"
                         +"长按空白处或图标进入编辑。点「外观」，也可以进入「整理」，点「多选」左侧的「桌面外观」。选择「系统壁纸」「清晰」并把调暗设为 0%，即可显示手机主屏壁纸。底栏、文件夹和状态栏可单独调整。\n\n"
                         +"iPhone 风格下，"+DesktopStatus.pullHint()+"若设备限制直接下拉，请将状态栏改为「系统原生」。从桌面中间下滑仍是搜索。\n\n"
                         +"轻点带减号的应用可移入回收区或申请卸载。移出桌面可撤销，系统确认卸载后无法用布局备份恢复应用。\n\n"
@@ -573,6 +575,7 @@ public class Home extends Activity {
                     if(changed&&workspace.editing())workspace.alignInventory();
                     if(planner!=null)planner.refresh(changed);
                     else workspace.refresh(layout.board,changed);
+                    setup.ready();
                 });
             }catch(Exception error){runOnUiThread(()->{
                 if(generation==revision){loading=false;toast("未能读取应用，请重新打开桌面");}
